@@ -105,7 +105,7 @@
   - `ch14` (الانكسار والانعكاس الكلي الداخلي — 2-9): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch14-refraction-total-internal-reflection.md`
   - `ch15` (العدسات والصور — 2-10): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch15-lenses-and-images.md`
   - `ch16` (تجربة الشق المزدوج ليونج — 2-11): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch16-youngs-double-slit.md`
-  - ملاحظة: فصول كمية التحرك والحركة الدائرية والجاذبية (خارج مقرر الترم الأول 2027 وفق الكتاب الوزاري) موجودة في `out-of-scope/` وليست ضمن المنهج وتُستخدم فقط للرجوع.
+  - ملاحظة: فصول كمية التحرك والحركة الدائرية والجاذبية وغيرها — **غير مثبتة في «الجزء الأول» فقط** (الجزء الثاني غير متوفر)؛ **محتفظ بها كاملة** في `out-of-scope/` من `main` وموسومة `needs_source` — لا تُدرس قبل تأكيد مقررها.
 
 ---
 
