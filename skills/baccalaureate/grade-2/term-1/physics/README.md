@@ -6,20 +6,20 @@
 |---|---|---|---|
 | **نظام البكالوريا المصرية** | **الصف الثاني بكالوريا (`grade-2`)** | **الفصل الدراسي الأول — الترم الأول (`term-1`)** | **الفيزياء (`physics`)** |
 
-مهارة تعليمية ومرجعية مهيكلة بالكامل لمنهج **الفيزياء لنظام البكالوريا المصرية — الصف الثاني بكالوريا — الفصل الدراسي الأول (الترم الأول)** تغطي الـ 14 فصلًا المقررة. تضم جميع التعريفات العلمية («المصطلح العلمي»)، القوانين والعلاقات الرياضية بوحداتها، الأمثلة المحلولة خطوة بخطوة، **وبنك أسئلة ومسائل متكاملًا في نهاية كل فصل مرتبًا حسب الصعوبة (سهل $\leftarrow$ متوسط $\leftarrow$ متقدم/مستويات عليا) مع الحل النموذجي وتفسير سبب صحة الإجابة وسبب خطأ باقي البدائل، وحل المسائل الحسابية خطوة بخطوة ببساطة**.
+> **ملاحظة المصدر (2026-12-29):** أُعيدت هيكلة هذه المهارة لتطابق كتاب وزارة التربية والتعليم «الأداءات والتقييمات — الفيزياء — الفصل الدراسي الأول (الجزء الأول) — الصف الثاني — البكالوريا المصرية» (مقرر 2027). الهيكل: **الفصل الأول** (درس 1 — 1 إلى 1 — 6: المتجهات والمقذوفات والعزم والاتزان والقدرة) + **الفصل الثاني** (دروس 2 — 1 إلى 2 — 11: الحركة التوافقية البسيطة، البندول البسيط، الموجات الجيبية، التداخل والموجات الموقوفة، انكسار الموجات، تداخل موجات الصوت، تأثير دوبلر، الانكسار والانعكاس الكلي الداخلي، العدسات والصور، تجربة يونج). الفصول السابقة التي لم تكن مقررة نُقلت إلى `out-of-scope/` ولم تُحذف.
+
+مهارة تعليمية ومرجعية مهيكلة بالكامل لمنهج **الفيزياء لنظام البكالوريا المصرية — الصف الثاني بكالوريا — الفصل الدراسي الأول (الترم الأول)** تغطي **١٧ فصلًا** (`ch00`–`ch16`). تضم التعريفات العلمية، القوانين بوحداتها، الأمثلة المحلولة خطوة بخطوة، وبنوك أسئلة مرتبة حسب الصعوبة مع الحل وتفسير سبب صحة الإجابة وسبب خطأ البدائل.
 
 ---
 
 ## ⚡ برومبت معلم الفيزياء الذكي (انسخه والصقه في أي AI)
-
-إذا كنت تريد مذاكرة **الفيزياء (الترم الأول — ٢ بكالوريا)** مع أي ذكاء اصطناعي (ChatGPT، Claude، Gemini، Grok، Perplexity، DeepSeek)، انسخ هذا البرومبت القصير والصقه في المحادثة:
 
 ```text
 أنت معلمي الخصوصي لمادة الفيزياء لنظام البكالوريا المصرية — الصف الثاني بكالوريا — الفصل الدراسي الأول (الترم الأول).
 اقرأ أولًا فهرس الفصول وبروتوكول الحل من هذا الرابط النصي المباشر (Raw):
 https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/SKILL.md
 
-عندما أسألك عن أي درس أو مسألة، افتح رابط الـ Raw الخاص بالفصل المطلوب (من ch00 إلى ch13) أو ملف الأنماط (patterns.md) أو الملخص (cheatsheet.md)، والتزم برموز وقوانين المنهج المصري والخطوات السبع لحل المسائل دون تقريب مبكر.
+عندما أسألك عن أي درس أو مسألة، افتح رابط الـ Raw الخاص بالفصل المطلوب (من ch00 إلى ch16) أو ملف الأنماط (patterns.md) أو الملخص (cheatsheet.md)، والتزم برموز وقوانين المنهج المصري والخطوات السبع لحل المسائل دون تقريب مبكر.
 رحّب بي الآن واسألني: أي فصل أو مسألة فيزياء نبدأ بها اليوم؟
 ```
 
@@ -30,49 +30,61 @@ https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/ba
 | الملف | الوظيفة والمحتوى | تصفح الملف | رابط `Raw` المباشر للذكاء الاصطناعي |
 |---|---|---|---|
 | **`SKILL.md`** | الفهرس الرئيسي + بروتوكول الحل (الخطوات السبع) + الأخطاء الشائعة + توجيه المسائل | [`SKILL.md`](SKILL.md) | [`Raw`](https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/SKILL.md) |
-| **`glossary.md`** | قاموس المصطلحات العلمية مرتبًا أبجديًا | [`glossary.md`](glossary.md) | [`Raw`](https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/glossary.md) |
-| **`patterns.md`** | 12 قالبًا قياسيًا لحل جميع أنماط مسائل المنهج خطوة بخطوة | [`patterns.md`](patterns.md) | [`Raw`](https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/patterns.md) |
-| **`cheatsheet.md`** | الملخص السريع، قواعد الإشارات والزوايا، وجداول النسب والتناسبات لأسئلة `MCQ` | [`cheatsheet.md`](cheatsheet.md) | [`Raw`](https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/cheatsheet.md) |
+| **`glossary.md`** | قاموس المصطلحات العلمية مرتبًا أبجديًا (`needs_source`) | [`glossary.md`](glossary.md) | [`Raw`](https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/glossary.md) |
+| **`patterns.md`** | قوالب قياسية لحل مسائل المنهج خطوة بخطوة (`needs_source`) | [`patterns.md`](patterns.md) | [`Raw`](https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/patterns.md) |
+| **`cheatsheet.md`** | الملخص السريع وقواعد الإشارات (`needs_source`) | [`cheatsheet.md`](cheatsheet.md) | [`Raw`](https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/cheatsheet.md) |
+| **`out-of-scope/`** | فصول من خارج مقرر الترم الأول (كمية التحرك، الحركة الدائرية، كبلر…) — للرجوع فقط | [`out-of-scope/`](out-of-scope/README.md) | — |
 
 ---
 
-## 📖 فهرس فصول المنهج التفصيلية (`chapters/ch00` – `ch13`)
+## 📖 فهرس فصول المنهج التفصيلية (`chapters/ch00` – `ch16`)
 
-| الكود | عنوان الفصل | الموضوعات والقوانين المحورية | تصفح الفصل | رابط `Raw` للـ AI |
-|---|---|---|---|---|
-| **`ch00`** | الكميات والوحدات والمتجهات | الكميات القياسية والمتجهة، الأساسية والمشتقة، بادئات النظام الدولي `SI`، الصيغة المعيارية، المسافة والإزاحة، جمع وتحليل المتجهات | [`ch00`](chapters/ch00-intro-quantities-units-vectors.md) | [`Raw`](https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch00-intro-quantities-units-vectors.md) |
-| **`ch01`** | متجهات السرعة والسرعة النسبية | محصلة سرعتين (نفس الاتجاه، عكس الاتجاه، متعامدتان)، السرعة النسبية $\vec{v}_{AB}=\vec{v}_A-\vec{v}_B$، مسائل عبور النهر، القطار والمطر | [`ch01`](chapters/ch01-velocity-vectors-relative-velocity.md) | [`Raw`](https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch01-velocity-vectors-relative-velocity.md) |
-| **`ch02`** | العجلة ومعادلات الحركة | العجلة المنتظمة $a=\Delta v/\Delta t$، معادلات الحركة الأربع، السقوط الحر والقذف الرأسي، ميل ومساحة منحنيات $(d\text{–}t, v\text{–}t, a\text{–}t)$ | [`ch02`](chapters/ch02-acceleration-equations-of-motion.md) | [`Raw`](https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch02-acceleration-equations-of-motion.md) |
-| **`ch03`** | المقذوفات الأفقية | استقلالية الحركة الأفقية والرأسية، زمن السقوط $t=\sqrt{2h/g}$، المدى الأفقي $x=v_0 t$، سرعة وزاوية الاصطدام، الحل بمعادلات الطاقة | [`ch03`](chapters/ch03-horizontal-projectiles.md) | [`Raw`](https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch03-horizontal-projectiles.md) |
-| **`ch04`** | المقذوفات بزاوية | زمن الصعود $t_{\text{up}}$، زمن التحليق $T$، أقصى ارتفاع $h_{\max}$، المدى الأفقي $R$، الزاويتان المتتامتان $(\theta_1+\theta_2=90^\circ)$، المقذوف من مبنى لمنصة | [`ch04`](chapters/ch04-angled-projectiles.md) | [`Raw`](https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch04-angled-projectiles.md) |
-| **`ch05`** | عزم القوة والاتزان الدوراني | عزم القوة $M = Fd = FL\sin\theta$، قاعدة الإشارات (عكس عقارب الساعة $+$ ومعها $-$)، شرط الاتزان الدوراني $\sum M = 0$ وتطبيقات الروافع | [`ch05`](chapters/ch05-torque.md) | [`Raw`](https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch05-torque.md) |
-| **`ch06`** | اتزان القوى وقانون نيوتن الأول | شرطا الاتزان الانتقالي $\sum F_x=0, \sum F_y=0$، رسم المخطط الحر، الشد في حبلين متماثلين ومختلفين، قوة مرونة النابض $F_e=-kx$ | [`ch06`](chapters/ch06-force-equilibrium.md) | [`Raw`](https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch06-force-equilibrium.md) |
-| **`ch07`** | الشغل والقدرة والكفاءة | الشغل $W=Fd\cos\theta$، الحالات الخاصة للشغل، القدرة $P=W/t=Fv\cos\theta$، الكفاءة الميكانيكية $\eta$، مخطط سانكي (`Sankey Diagram`) والقدرة المهدرة | [`ch07`](chapters/ch07-work-power-efficiency.md) | [`Raw`](https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch07-work-power-efficiency.md) |
-| **`ch08`** | كمية التحرك والدفع | كمية التحرك الخطية $P=mv$، الدفع $J=\bar{F}\Delta t=\Delta P$، مسائل الارتداد عن حائط أو أرضية، تطبيقات زمن التصادم والوسائد الهوائية | [`ch08`](chapters/ch08-momentum-impulse.md) | [`Raw`](https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch08-momentum-impulse.md) |
-| **`ch09`** | حفظ كمية التحرك | النظام المعزول، قانون بقاء كمية التحرك، التصادم غير المرن كليًا (الالتحام)، التصادم المرن، الانفجار والارتداد، التصادم في بُعدين | [`ch09`](chapters/ch09-conservation-momentum.md) | [`Raw`](https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch09-conservation-momentum.md) |
-| **`ch10`** | الطاقة الحركية ومعامل الارتداد | طاقة الحركة $E_k=\frac{1}{2}mv^2$، العلاقة $E_k=P^2/(2m)$، الطاقة المفقودة $\Delta E_k$، معامل الارتداد $e=-\frac{v_B'-v_A'}{v_B-v_A}$ وأنواع التصادمات | [`ch10`](chapters/ch10-momentum-mechanical-energy.md) | [`Raw`](https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch10-momentum-mechanical-energy.md) |
-| **`ch11`** | الحركة الدائرية المنتظمة والقوة المركزية | الزمن الدوري $T$، التردد $f$، السرعة الزاوية $\omega=2\pi f$، القوس $l=r\theta$، السرعة الخطية $v=\omega r$، العجلة المركزية $a_C=v^2/r=r\omega^2$، القوة المركزية $F_C$ | [`ch11`](chapters/ch11-circular-motion-centripetal.md) | [`Raw`](https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch11-circular-motion-centripetal.md) |
-| **`ch12`** | الدائرية الرأسية والأفقية والبندول المخروطي | الشد في الدائرة الرأسية (القمة، القاع، الجانب)، السرعة الحرجة $v_{\min}=\sqrt{gr}$، البندول المخروطي، الكرة داخل مخروط أملس، حلقة الملاهي | [`ch12`](chapters/ch12-vertical-horizontal-circular.md) | [`Raw`](https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch12-vertical-horizontal-circular.md) |
-| **`ch13`** | قوانين كبلر والجاذبية الكونية | قوانين كبلر الثلاثة ($r_1v_1=r_2v_2$, $T^2\propto a^3$)، قانون الجذب العام لنيوتن، السرعة المدارية، شدة مجال الجاذبية $g$، المدار الجغرافي الثابت | [`ch13`](chapters/ch13-kepler-gravitation.md) | [`Raw`](https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch13-kepler-gravitation.md) |
+### الفصل الأول — الميكانيكا
+
+| الكود | عنوان الفصل | الموضوعات والقوانين المحورية | تصفح الفصل |
+|---|---|---|---|
+| **`ch00`** | الكميات والوحدات والمتجهات (مدخل) | الكميات القياسية والمتجهة، بادئات النظام الدولي، جمع وتحليل المتجهات | [`ch00`](chapters/ch00-intro-quantities-units-vectors.md) |
+| **`ch01`** | متجهات السرعة والسرعة النسبية (1-1) | $\vec{v}_{AB}=\vec{v}_A-\vec{v}_B$، مسائل عبور النهر، القطار والمطر | [`ch01`](chapters/ch01-velocity-vectors-relative-velocity.md) |
+| **`ch02`** | حركة المقذوفات الأفقية (1-2) | $t=\sqrt{2h/g}$، $x=v_0 t$، استقلالية المحورين | [`ch02`](chapters/ch02-horizontal-projectiles.md) |
+| **`ch03`** | حركة المقذوفات بزاوية (1-3) | زمن الصعود، زمن التحليق، أقصى ارتفاع، المدى الأفقي | [`ch03`](chapters/ch03-angled-projectiles.md) |
+| **`ch04`** | عزم القوة (1-4) | $M=Fd=FL\sin\theta$، قاعدة الإشارات، شرط الاتزان الدوراني $\sum M=0$ | [`ch04`](chapters/ch04-torque.md) |
+| **`ch05`** | اتزان القوى (1-5) | $\sum F_x=0$، $\sum F_y=0$، المخطط الحر، الشد في حبلين | [`ch05`](chapters/ch05-force-equilibrium.md) |
+| **`ch06`** | القدرة والكفاءة (1-6) | $P=W/t=Fv\cos\theta$، الكفاءة الميكانيكية $\eta$ (القدرة والكفاءة فقط) | [`ch06`](chapters/ch06-work-power-efficiency.md) |
+
+### الفصل الثاني — الاهتزازات والموجات والبصريات
+
+| الكود | عنوان الفصل | الموضوعات والقوانين المحورية | تصفح الفصل |
+|---|---|---|---|
+| **`ch07`** | الحركة التوافقية البسيطة وتابعها (2-1) | $F=-kx$، $T=2\pi\sqrt{m/k}$، $x=A\sin\omega t$، $v_{max}=A\omega$ | [`ch07`](chapters/ch07-simple-harmonic-motion.md) |
+| **`ch08`** | البندول البسيط (2-3) | $T=2\pi\sqrt{L/g}$، زوايا صغيرة، T لا يعتمد على m | [`ch08`](chapters/ch08-simple-pendulum.md) |
+| **`ch09`** | الموجات الجيبية (2-4) | $v=f\lambda$، $f=1/T$، مستعرضة/طولية | [`ch09`](chapters/ch09-sinusoidal-waves.md) |
+| **`ch10`** | تداخل الموجات والموجات الموقوفة (2-5) | Δd = mλ بناء، Δd = (2m+1)λ/2 هدام، مبدأ التراكب | [`ch10`](chapters/ch10-wave-interference-standing-waves.md) |
+| **`ch11`** | انكسار الموجات (2-6) | v ∝ λ عند f ثابتة، موجات البحر نحو الشاطئ، جبهة الموجة، n = c/v | [`ch11`](chapters/ch11-refraction-of-waves.md) |
+| **`ch12`** | تداخل موجات الصوت (2-7) | أنبوبة كوينك، أول حد أدنى عند X = λ/2، إلغاء الضوضاء | [`ch12`](chapters/ch12-sound-wave-interference.md) |
+| **`ch13`** | تأثير دوبلر — للصوت وللضوء (2-8) | f′ ظاهري، لحظة المرور f′ = f، إزاحة حمراء/زرقاء | [`ch13`](chapters/ch13-doppler-effect.md) |
+| **`ch14`** | الانكسار والانعكاس الكلي الداخلي (2-9) | $n=c/v$، الزاوية الحرجة، الألياف الضوئية | [`ch14`](chapters/ch14-refraction-total-internal-reflection.md) |
+| **`ch15`** | العدسات والصور (2-10) | محدبة/مقعرة، البؤرة الرئيسية، مواقع الصورة، $M=\|v/u\|$ | [`ch15`](chapters/ch15-lenses-and-images.md) |
+| **`ch16`** | تجربة الشق المزدوج ليونج (2-11) | الأهداب، $\Delta y = \lambda L/d$ | [`ch16`](chapters/ch16-youngs-double-slit.md) |
 
 ---
 
-## 🧠 منهجية حل مسائل الفيزياء المعتمدة في المرجع (الخطوات السبع)
+## 🧠 منهجية حل مسائل الفيزياء المعتمدة (الخطوات السبع)
 
-يلتزم المعلم الذكي عند حل أي مسألة بالخطوات السبع القياسية للمنهج:
+يلتزم المعلم الذكي عند حل أي مسألة بالخطوات السبع:
 1. **استخراج المعطيات والمطلوب** بالرموز المعتمدة.
-2. **توحيد الوحدات إلى النظام الدولي (`SI`)** قبل التعويض ($\text{km/h} \div 3.6 \to \text{m/s}$، $\text{rpm} \times \frac{2\pi}{60} \to \text{rad/s}$).
-3. **تحديد المحاور والإشارات** (خاصة في السقوط الحر، القذف الرأسي، والارتداد في كمية التحرك).
-4. **رسم المخطط الحر (`Free-Body Diagram`)** لعزل الجسم وتحديد القوى المؤثرة عليه.
+2. **توحيد الوحدات إلى النظام الدولي (`SI`)** قبل التعويض.
+3. **تحديد المحاور والإشارات** (خاصة في السقوط الحر والقذف الرأسي).
+4. **رسم المخطط الحر** في مسائل القوى والاتزان.
 5. **كتابة القانون الرياضي المباشر** وتوضيح دلالة رموزه.
-6. **التعويض الرقمي دون تقريب مبكر** في الخطوات الوسيطة ($g = 9.8\text{ m/s}^2$ ما لم يُذكر $g = 10$).
-7. **كتابة الناتج النهائي مع الوحدة الفيزيائية الصحيحة** ومراجعة منطقية الإجابة.
+6. **التعويض الرقمي دون تقريب مبكر** في الخطوات الوسيطة.
+7. **الناتج النهائي مع الوحدة** ومراجعة منطقية الإجابة.
 
 ---
 
 ## 💡 أمثلة لأسئلة يمكنك تجربتها مع المعلم الذكي
 
-- *"اشرح لي الفرق بين الحركة الدائرية الرأسية والبندول المخروطي من حيث ثبات السرعة وقوانين الشد في الخيط."*
-- *"قُذفت كرة من أعلى مبنى ارتفاعه 20m بسرعة 25m/s بزاوية 30° مع الأفقي لتسقط على منصة ارتفاعها 5m. احسب زمن التحليق وأقصى ارتفاع والمدى الأفقي."*
-- *"أنا حليت مسألة ارتداد كرة كتلتها 2kg بسرعة 15m/s عن حائط بنفس السرعة وطلعت التغير في كمية التحرك صفر، ليه إجابتي غلط؟"*
-- *"اعمل لي اختبار قصير من 5 أسئلة اختيار من متعدد ومسألتين على الفصل 13 (قوانين كبلر والجاذبية) وصحح لي إجاباتي."*
+- *"بندول بسيط طول خيطه 0.4 m وعجلة الجاذبية 9.8 m/s² — احسب الزمن الدوري."*
+- *"قارن بين التداخل البناء والتداخل الهدام في موجات مترابطة."*
+- *"سيارة تقترب مني بسرعة 25 m/s وتصدر صوتًا 600 Hz — احسب التردد الظاهري الذي أسمعه (v = 340 m/s)."*
+- *"في تجربة يونج: λ = 600 nm، d = 0.3 mm، L = 1.2 m — احسب المسافة بين هدبتين متتاليتين."*
+- *"ما الفرق بين الانكسار البسيط والانعكاس الكلي الداخلي؟ متى يحدث؟"*

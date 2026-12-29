@@ -5,7 +5,9 @@
 **المرحلة / النظام التعليمي (`baccalaureate` البكالوريا المصرية | `general-secondary` الثانوية العامة | `preparatory` الإعدادية | `primary` الابتدائية) $\leftarrow$ الصف الدراسي (`grade-1` | `grade-2` | `grade-3`) $\leftarrow$ الفصل الدراسي / الترم (`term-1` الترم الأول | `term-2` الترم الثاني) $\leftarrow$ المادة الدراسية.**
 
 القسم المكتمل والنشط حاليًا هو:
-**نظام البكالوريا المصرية (`skills/baccalaureate/`) $\leftarrow$ الصف الثاني بكالوريا (`grade-2/`) $\leftarrow$ الفصل الدراسي الأول / الترم الأول (`term-1/`)**، ويضم أربع مواد كاملة: **اللغة العربية، الفيزياء، التاريخ الوطني، واللغة الإنجليزية**.
+**نظام البكالوريا المصرية (`skills/baccalaureate/`) $\leftarrow$ الصف الثاني بكالوريا (`grade-2/`) $\leftarrow$ الفصل الدراسي الأول / الترم الأول (`term-1/`)**، ويضم أربع مواد: **اللغة العربية، الفيزياء، التاريخ الوطني، واللغة الإنجليزية**.
+
+> **أمانة المصدر (2026-12-29):** هذه المواد الأربع **مفحوصة بنيةً** مقابل الكتب الوزارية «الأداءات والتقييمات — الجزء الأول»؛ لكن التفاصيل العلمية في كثير من الملفات ما تزال `needs_source` حتى مقابلتها بالكتاب المدرسي الوزاري (غير متوفر في النسخ المتاحة). راجع `source-map.md` في كل مادة. باقي أقسام المستودع لم تُراجع وليست معتمدة.
 
 ---
 
@@ -18,7 +20,7 @@
 
 2. **قواعد الشرح والحل حسب المادة (الصف الثاني بكالوريا — الفصل الدراسي الأول `term-1`):**
    - **اللغة العربية (`arabic`):** اشرح النصوص المعلوماتية والنثرية والشعرية من خلال البنية الفكرية والحجاجية (الأطروحة، الزعم، التفنيد، العلاقات الضمنية، الصور الحسية والبيانية والكلية والممتدة)، وفي أسئلة النحو والبلاغة والإملاء التزم بعرض **خطوات الحل ببساطة (تحديد نوع الجملة وموقع الكلمة $\leftarrow$ فحص الشروط $\leftarrow$ الحكم الإعرابي أو البلاغي أو الإملائي)**، وفي روائع الأدب العربي ركز على عناصر البناء الروائي والموازنات النقدية.
-   - **الفيزياء (`physics`):** التزم برموز وقوانين المنهج المصري ($P$ لكمية التحرك، $J$ للدفع، $M$ للعزم، $e$ لمعامل الارتداد، $g = 9.8\text{ m/s}^2$ ما لم يُذكر $10$)، وقاعدة تحليل المتجهات (*المحور المجاور للزاوية يأخذ $\cos\theta$ والآخر يأخذ $\sin\theta$*)، وحل المسائل بالخطوات السبع دون تقريب مبكر.
+   - **الفيزياء (`physics`):** التزم برموز وقوانين المنهج المصري ($M$ للعزم، $F_s$، $k$ لثابت الزنبرك، $T$ للزمن الدوري، $ω$ للسرعة الزاوية ($ω=2πf=2π/T$)، $f$ للتردد و`g = 9.8\text{ m/s}^2$ و`π = 3.14` وفق الكتاب الوزاري)، وقانون سنيل، وقاعدة تحليل المتجهات (*المحور المجاور للزاوية يأخذ $\cos\theta$ والآخر يأخذ $\sin\theta$*)، وحل المسائل بالخطوات السبع دون تقريب مبكر. ملاحظة: كمية التحرك والحركة الدائرية والجاذبية **خارج مقرر الترم الأول 2027** (موجودة للرجوع في `out-of-scope/`).
    - **التاريخ الوطني (`history`):** التزم بالتعريفات الرسمية للمفاهيم، وركز على العلاقات السببية (`ما العلاقة`)، والبرهنة التاريخية (`دلل`)، والموازنة بين الآراء بالشواهد، وتحليل المقولات والنصوص التاريخية.
    - **اللغة الإنجليزية (`english`):** اشرح المفردات وفروق الكلمات (`Focus on Vocabulary`) وقواعد الجرامر باللغتين الإنجليزية والعربية، وطبّق استراتيجية التفكير النقدي الرسمية **`JRE (Justify – Reason – Evidence)`** في أسئلة القراءة والاستماع، وقوالب الكتابة في `Section C`.
 
@@ -58,6 +60,7 @@
   - مسرد المصطلحات النقدية والبلاغية والنحوية ومعجم اللغويات: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/arabic/glossary.md`
   - أنماط الأسئلة واستراتيجيات الحل والإعراب والموازنات: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/arabic/patterns.md`
   - الملخص السريع الشامل للنحو والبلاغة والإملاء والأدب: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/arabic/cheatsheet.md`
+  - خريطة مصادر المادة: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/arabic/source-map.md`
 
 - **فصول ودروس المنهج (`chapters/`):**
   - `ch00` (نظرة عامة وخريطة منهج اللغة العربية — الترم الأول): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/arabic/chapters/ch00-overview-and-curriculum-map.md`
@@ -78,26 +81,31 @@
 
 - **الملفات المرجعية العامة:**
   - دليل المادة: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/README.md`
-  - الفهرس وبروتوكول الحل: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/SKILL.md`
-  - قاموس المصطلحات العلمية: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/glossary.md`
-  - 12 قالبًا قياسيًا لحل المسائل: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/patterns.md`
-  - الملخص السريع والنسب: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/cheatsheet.md`
+  - الفهرس وبروتوكول الحل (الخطوات السبع): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/SKILL.md`
+  - قاموس المصطلحات العلمية (`needs_source` حتى المعاينة الوزارية): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/glossary.md`
+  - قوالب حل المسائل (`needs_source`): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/patterns.md`
+  - الملخص السريع (`needs_source`): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/cheatsheet.md`
+  - خريطة مصادر المادة (2026-12-29): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/source-map.md`
 
-- **فصول المنهج (`chapters/`):**
-  - `ch00` (الكميات والوحدات والمتجهات): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch00-intro-quantities-units-vectors.md`
-  - `ch01` (متجهات السرعة والسرعة النسبية): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch01-velocity-vectors-relative-velocity.md`
-  - `ch02` (العجلة ومعادلات الحركة والسقوط الحر): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch02-acceleration-equations-of-motion.md`
-  - `ch03` (المقذوفات الأفقية): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch03-horizontal-projectiles.md`
-  - `ch04` (المقذوفات بزاوية): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch04-angled-projectiles.md`
-  - `ch05` (عزم القوة والاتزان الدوراني): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch05-torque.md`
-  - `ch06` (اتزان القوى وقانون نيوتن الأول): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch06-force-equilibrium.md`
-  - `ch07` (الشغل والقدرة والكفاءة): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch07-work-power-efficiency.md`
-  - `ch08` (كمية التحرك والدفع): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch08-momentum-impulse.md`
-  - `ch09` (حفظ كمية التحرك والتصادمات): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch09-conservation-momentum.md`
-  - `ch10` (الطاقة الحركية ومعامل الارتداد): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch10-momentum-mechanical-energy.md`
-  - `ch11` (الحركة الدائرية المنتظمة والقوة المركزية): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch11-circular-motion-centripetal.md`
-  - `ch12` (الدائرية الرأسية والأفقية والبندول المخروطي): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch12-vertical-horizontal-circular.md`
-  - `ch13` (قوانين كبلر والجاذبية الكونية): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch13-kepler-gravitation.md`
+- **فصول المنهج (`chapters/`) — أُعيدت هيكلتها للوزاري 2027 (الجزء الأول):**
+  - `ch00` (الكميات والوحدات والمتجهات — مدخل): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch00-intro-quantities-units-vectors.md`
+  - `ch01` (متجهات السرعة والسرعة النسبية — 1-1): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch01-velocity-vectors-relative-velocity.md`
+  - `ch02` (حركة المقذوفات الأفقية — 1-2): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch02-horizontal-projectiles.md`
+  - `ch03` (حركة المقذوفات بزاوية — 1-3): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch03-angled-projectiles.md`
+  - `ch04` (عزم القوة — 1-4): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch04-torque.md`
+  - `ch05` (اتزان القوى — 1-5): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch05-force-equilibrium.md`
+  - `ch06` (القدرة والكفاءة — 1-6 — القدرة والكفاءة فقط): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch06-work-power-efficiency.md`
+  - `ch07` (الحركة التوافقية البسيطة وتابعها — 2-1): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch07-simple-harmonic-motion.md`
+  - `ch08` (البندول البسيط — 2-3): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch08-simple-pendulum.md`
+  - `ch09` (الموجات الجيبية — 2-4): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch09-sinusoidal-waves.md`
+  - `ch10` (تداخل الموجات والموجات الموقوفة — 2-5): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch10-wave-interference-standing-waves.md`
+  - `ch11` (انكسار الموجات — 2-6): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch11-refraction-of-waves.md`
+  - `ch12` (تداخل موجات الصوت — 2-7 — أنبوبة كوينك): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch12-sound-wave-interference.md`
+  - `ch13` (تأثير دوبلر — للصوت وللضوء — 2-8): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch13-doppler-effect.md`
+  - `ch14` (الانكسار والانعكاس الكلي الداخلي — 2-9): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch14-refraction-total-internal-reflection.md`
+  - `ch15` (العدسات والصور — 2-10): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch15-lenses-and-images.md`
+  - `ch16` (تجربة الشق المزدوج ليونج — 2-11): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch16-youngs-double-slit.md`
+  - ملاحظة: فصول كمية التحرك والحركة الدائرية والجاذبية (خارج مقرر الترم الأول 2027 وفق الكتاب الوزاري) موجودة في `out-of-scope/` وليست ضمن المنهج وتُستخدم فقط للرجوع.
 
 ---
 
@@ -109,6 +117,7 @@
   - مسرد المفاهيم الرسمية والشخصيات والمعاهدات: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/history/glossary.md`
   - أنماط الأسئلة الـ 7 واستراتيجيات الحل: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/history/patterns.md`
   - الخط الزمني الشامل وجداول المقارنات والمقولات: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/history/cheatsheet.md`
+  - خريطة مصادر المادة: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/history/source-map.md`
 
 - **فصول ودروس المنهج (`chapters/`):**
   - `ch00` (نظرة عامة وخريطة المنهج): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/history/chapters/ch00-overview-and-curriculum-map.md`
@@ -135,6 +144,7 @@
   - قاموس المفردات وفروق الكلمات (`Key Vocabulary & Focus`): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/english/glossary.md`
   - أنماط الجرامر وتحويلات `Rewrite` وقوالب الكتابة: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/english/patterns.md`
   - الملخص السريع للوحدات الخمس والقواعد الذهبية: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/english/cheatsheet.md`
+  - خريطة مصادر المادة: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/english/source-map.md`
 
 - **فصول ووحدات المنهج (`chapters/`):**
   - `ch00` (نظرة عامة + استراتيجية `JRE` وجميع إجاباتها النموذجية): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/english/chapters/ch00-overview-and-jre-strategy.md`
