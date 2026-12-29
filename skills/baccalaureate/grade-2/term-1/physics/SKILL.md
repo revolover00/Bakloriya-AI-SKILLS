@@ -1,13 +1,13 @@
 ---
 name: baccalaureate-grade2-term1-physics
-description: "Egyptian Baccalaureate — Grade 2 — Term 1 (نظام البكالوريا المصرية — الصف الثاني بكالوريا — الفصل الدراسي الأول) Physics curriculum skill in Arabic. Use when teaching, explaining, quizzing, or solving problems on quantities & units, vector & relative velocity, acceleration & equations of motion, horizontal & angled projectiles, torque, force equilibrium, work-power-efficiency, momentum & impulse, collisions & coefficient of restitution, uniform & vertical/horizontal circular motion, conical pendulum, Kepler's laws, and universal gravitation."
+description: "Egyptian Baccalaureate — Grade 2 — Term 1 (نظام البكالوريا المصرية — الصف الثاني بكالوريا — الفصل الدراسي الأول) Physics curriculum skill in Arabic. Use when teaching, explaining, quizzing, or solving problems on quantities & units, vector & relative velocity, acceleration & equations of motion, horizontal & angled projectiles, torque, force equilibrium, work-power-efficiency, momentum & impulse, collisions & coefficient of restitution, uniform & vertical/horizontal circular motion, conical pendulum, Kepler's laws, universal gravitation, simple harmonic motion, spring & simple pendulums, sinusoidal waves, wave interference & standing waves, wave refraction, sound interference, Doppler effect, refraction of light & total internal reflection, lenses & images, and Young's double-slit experiment."
 ---
 
 <!-- argument-hint: [سؤال، مسألة، اسم درس، أو رقم فصل ch00..ch13] -->
 
 # الفيزياء — نظام البكالوريا المصرية — الصف الثاني بكالوريا (الفصل الدراسي الأول / الترم الأول)
 
-مهارة تعليمية ومرجعية متكاملة تغطي المنهج المصري المقرر (14 فصلاً). تضم كافة التعريفات الحرفية («مصطلح علمي»)، القوانين وصيغها، الأمثلة المحلولة خطوة بخطوة، أنماط الاختيار من متعدد، وأسئلة «فسّر / ماذا يحدث / قارن».
+مهارة تعليمية ومرجعية متكاملة تغطي المنهج المصري المقرر (25 فصلاً). تضم كافة التعريفات الحرفية («مصطلح علمي»)، القوانين وصيغها، الأمثلة المحلولة خطوة بخطوة، أنماط الاختيار من متعدد، وأسئلة «فسّر / ماذا يحدث / قارن».
 
 ---
 
@@ -73,6 +73,17 @@ description: "Egyptian Baccalaureate — Grade 2 — Term 1 (نظام البكا
 | **ch11** | الحركة الدائرية المنتظمة والقوة المركزية | [ch11-circular-motion-centripetal.md](chapters/ch11-circular-motion-centripetal.md) | $T, f, \omega = 2\pi f, l = r\theta, v = \omega r$، علاقة هويغنس $a_C = v^2/r = r\omega^2$، $F_C = mv^2/r$ |
 | **ch12** | الدائرية الرأسية والأفقية والبندول المخروطي | [ch12-vertical-horizontal-circular.md](chapters/ch12-vertical-horizontal-circular.md) | شد القمة/القاع/الجانب، السرعة الحرجة $v_{\min}=\sqrt{gr}$، البندول المخروطي، المخروط الدوار، حلقة الملاهي |
 | **ch13** | قوانين كبلر والجاذبية الكونية | [ch13-kepler-gravitation.md](chapters/ch13-kepler-gravitation.md) | قوانين كبلر الثلاثة ($r_1v_1=r_2v_2$, $T^2\propto a^3$)، $F=G\frac{m_1m_2}{r^2}$، السرعة المدارية، $g=GM/r^2$، المدار الجغرافي الثابت |
+| **ch14** | الحركة التوافقية البسيطة (SHM) | [ch14-shm-simple-harmonic-motion.md](chapters/ch14-shm-simple-harmonic-motion.md) | $F=-kx$، $a=-\omega^2x$، $T=2\pi\sqrt{m/k}$، $\omega=\sqrt{k/m}$، $v_{\max}=A\omega$، $a_{\max}=\omega^2A$، $E=\frac{1}{2}kA^2$ |
+| **ch15** | البندول الزنبركي | [ch15-spring-pendulum.md](chapters/ch15-spring-pendulum.md) | $T=2\pi\sqrt{m/k}$ (لا يعتمد على $g$ ولا السعة)، $v_{\max}=A\omega$، $a_{\max}=\omega^2A$ |
+| **ch16** | البندول البسيط | [ch16-simple-pendulum.md](chapters/ch16-simple-pendulum.md) | $T=2\pi\sqrt{L/g}$ (زوايا صغيرة)، $F=-mg\sin\theta$، لا يعتمد على الكتلة ولا السعة |
+| **ch17** | الموجات الجيبية | [ch17-sinusoidal-waves.md](chapters/ch17-sinusoidal-waves.md) | $v=f\lambda$، أنواع الموجات (مستعرضة/طولية/ميكانيكية/كهرومغناطيسية)، قراءة المخططات y–x و y–t |
+| **ch18** | تداخل الموجات والموجات الموقوفة | [ch18-interference-standing-waves.md](chapters/ch18-interference-standing-waves.md) | $\Delta d=n\lambda$ (بنّاء)، $\Delta d=(n+\frac{1}{2})\lambda$ (هدم)، العقد والبطون |
+| **ch19** | انكسار الموجات | [ch19-refraction-of-waves.md](chapters/ch19-refraction-of-waves.md) | $n_1\sin\theta_1=n_2\sin\theta_2$، $n=c/v$، $v=f\lambda$ (التردد ثابت) |
+| **ch20** | تداخل موجات الصوت | [ch20-sound-interference.md](chapters/ch20-sound-interference.md) | $\Delta d=n\lambda$ (بنّاء)، $\Delta d=(n+\frac{1}{2})\lambda$ (هدم)، أنبوب كوينكن |
+| **ch21** | تأثير دوبلر | [ch21-doppler-effect.md](chapters/ch21-doppler-effect.md) | $f'=f_s\frac{v+v_0}{v-v_s}$، الاقتراب=تردد أعلى، الابتعاد=تردد أقل |
+| **ch22** | انكسار الضوء والانعكاس الكلي الداخلي | [ch22-refraction-light-total-internal-reflection.md](chapters/ch22-refraction-light-total-internal-reflection.md) | $n=c/v$، $n_1\sin\theta_1=n_2\sin\theta_2$، $\sin\theta_c=\frac{n_2}{n_1}$ |
+| **ch23** | العدسات والصور | [ch23-lenses-images.md](chapters/ch23-lenses-images.md) | $\frac{1}{a}+\frac{1}{b}=\frac{1}{f}$، $M=\frac{b}{a}$، قواعد الإشارة، حالات العدسة المحدبة والمقعرة |
+| **ch24** | تجربة الشق المزدوج ليونج | [ch24-young-double-slit.md](chapters/ch24-young-double-slit.md) | $\Delta y=\frac{\lambda D}{d}$، $\Delta=n\lambda$ (مضيء)، $\Delta=(n+\frac{1}{2})\lambda$ (مظلم) |
 
 ---
 
@@ -100,3 +111,14 @@ description: "Egyptian Baccalaureate — Grade 2 — Term 1 (نظام البكا
 - **قرص دوار / مروحة / عدد دورات / شد خيط أو نابض في مستوى أفقي** $\leftarrow$ `ch11`
 - **دائرة رأسية (قمة/قاع) / دلو ماء مقلوب / بندول مخروطي / كرة داخل مخروط / قطار ملاهي** $\leftarrow$ `ch12`
 - **كواكب وأقمار صناعية / حضيض وأوج / وحدة فلكية $\text{AU}$ / مدار جغرافي ثابت / شدة مجال $g$** $\leftarrow$ `ch13`
+- **نابض وكتلة / قوة استعادة $F=-kx$ / اهتزاز توافقي / زمن دوري للنابض** $\leftarrow$ `ch14`
+- **نابض رأسي أو أفقي / وزن معلق بنابض / استطالة ساكنة** $\leftarrow$ `ch15`
+- **بنـدول بسيط / خيط وثقل / قياس $g$ ببندول فوكو** $\leftarrow$ `ch16`
+- **موجة جيبية / طول موجي / تردد / سرعة موجة / مخطط y–x أو y–t** $\leftarrow$ `ch17`
+- **تداخل موجتين / فرق مسار / موجات موقوفة / عقد وبطون / وتر العود** $\leftarrow$ `ch18`
+- **انكسار موجة / حد فاصل / قانون سنل / معامل انكسار / تغيير الوسط** $\leftarrow$ `ch19`
+- **تداخل صوت / مكبرين صوت / أنبوب كوينكن / سماعات إلغاء الضوضاء** $\leftarrow$ `ch20`
+- **صفارة إسعاف / نغمة تتغير / دوبلر / مصدر متحرك / مستقبل متحرك** $\leftarrow$ `ch21`
+- **ضوء ينكسر / انعكاس كلي داخلي / زاوية حرجة / ألياف ضوئية** $\leftarrow$ `ch22`
+- **عدسة محدبة أو مقعرة / صورة حقيقية أو تقديرية / بعد بؤري / تكبير** $\leftarrow$ `ch23`
+- **شق مزدوج / أهداب تداخل / تجربة يونج / طبيعة ضوء موجية** $\leftarrow$ `ch24`
