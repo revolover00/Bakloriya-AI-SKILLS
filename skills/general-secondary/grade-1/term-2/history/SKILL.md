@@ -1,3 +1,5 @@
+> **تنبيه مصدر (2026-12-29):** هذا القسم **غير مدقق** — لم تتم مقابلته بأي مصدر موثوق (الكتب الوزارية أو Gem أو غيرها) في فحص 2026-12-29. المحتوى هيكلي فقط وغير معتمد علميًا. `needs_source: unreviewed`. راجع ملاحظة «حالة الإنجاز وحدود التحقق» في README الجذري.
+
 ---
 name: general-secondary-grade1-term2-history
 description: "Egyptian general-secondary Grade 1 Term 2 History (Units 3 & 4, 6 Lessons pp. 68–134 + Activity Book pp. 20–35: Ancient Mesopotamia, Phoenicia, Ancient Greece, Ptolemaic Egypt, Ancient Rome & Roman Egypt)."

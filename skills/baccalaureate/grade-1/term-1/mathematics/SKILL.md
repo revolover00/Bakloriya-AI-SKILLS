@@ -1,3 +1,5 @@
+> **تنبيه مصدر (2026-12-29):** هذا القسم **غير مدقق** — لم تتم مقابلته بأي مصدر موثوق (الكتب الوزارية أو Gem أو غيرها) في فحص 2026-12-29. المحتوى هيكلي فقط وغير معتمد علميًا. `needs_source: unreviewed`. راجع ملاحظة «حالة الإنجاز وحدود التحقق» في README الجذري.
+
 ---
 name: baccalaureate-grade1-term1-mathematics
 description: "Egyptian baccalaureate Grade 1 Term 1 Mathematics (121 pp., 4 Units, 17 Lessons: Unit 1 Algebra, Relations & Functions; Unit 2 Similarity; Unit 3 Proportionality Theorems; Unit 4 Trigonometry)."

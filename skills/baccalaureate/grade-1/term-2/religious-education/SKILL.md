@@ -1,3 +1,5 @@
+> **تنبيه مصدر (2026-12-29):** هذا القسم **غير مدقق** — لم تتم مقابلته بأي مصدر موثوق (الكتب الوزارية أو Gem أو غيرها) في فحص 2026-12-29. المحتوى هيكلي فقط وغير معتمد علميًا. `needs_source: unreviewed`. راجع ملاحظة «حالة الإنجاز وحدود التحقق» في README الجذري.
+
 ---
 name: baccalaureate-grade1-term2-religious-education
 description: "Egyptian baccalaureate Grade 1 Term 2 Religious Education (3 Units, 9 Lessons pp. 2–45: Unit 1 Religion is Good Conduct, Unit 2 Islam Beacon of Science, Unit 3 Ease in Islam + Mim Sakina & Madd)."

@@ -1,3 +1,5 @@
+> **تنبيه مصدر (2026-12-29):** هذا القسم **غير مدقق** — لم تتم مقابلته بأي مصدر موثوق (الكتب الوزارية أو Gem أو غيرها) في فحص 2026-12-29. المحتوى هيكلي فقط وغير معتمد علميًا. `needs_source: unreviewed`. راجع ملاحظة «حالة الإنجاز وحدود التحقق» في README الجذري.
+
 ---
 name: baccalaureate-grade1-term2-programming-ai
 description: "Egyptian baccalaureate Grade 1 Term 2 Programming & AI (Units 8–13, 33 Lessons pp. 108–218: Networks & IP/DNS, Relational Databases, Data Analysis, Modeling & Simulation, Algorithms & Programming, Generative AI & Web/Game Development)."

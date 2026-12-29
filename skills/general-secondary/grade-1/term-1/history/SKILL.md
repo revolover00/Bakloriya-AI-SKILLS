@@ -1,3 +1,5 @@
+> **تنبيه مصدر (2026-12-29):** هذا القسم **غير مدقق** — لم تتم مقابلته بأي مصدر موثوق (الكتب الوزارية أو Gem أو غيرها) في فحص 2026-12-29. المحتوى هيكلي فقط وغير معتمد علميًا. `needs_source: unreviewed`. راجع ملاحظة «حالة الإنجاز وحدود التحقق» في README الجذري.
+
 ---
 name: general-secondary-grade1-term1-history
 description: "Egyptian general-secondary Grade 1 Term 1 History (Units 1 & 2, 9 Lessons pp. 4–67 + Activity Book pp. 2–19: Civilization & History, Sources, Factors, and Pharaonic Egypt Political, Economic, Social, Religious & Cultural Life)."

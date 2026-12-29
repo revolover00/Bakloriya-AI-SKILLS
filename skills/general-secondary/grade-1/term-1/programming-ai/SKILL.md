@@ -1,3 +1,5 @@
+> **تنبيه مصدر (2026-12-29):** هذا القسم **غير مدقق** — لم تتم مقابلته بأي مصدر موثوق (الكتب الوزارية أو Gem أو غيرها) في فحص 2026-12-29. المحتوى هيكلي فقط وغير معتمد علميًا. `needs_source: unreviewed`. راجع ملاحظة «حالة الإنجاز وحدود التحقق» في README الجذري.
+
 ---
 name: general-secondary-grade1-term1-programming-ai
 description: "Egyptian general-secondary Grade 1 Term 1 Programming & AI (Units 1–7, 29 Lessons pp. 8–107: Information & Ethics, Laws & IP, Information Security, IT & Society, Communications, Digital Information Design, Computers & Logic Gates)."

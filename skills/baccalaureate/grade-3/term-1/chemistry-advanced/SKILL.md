@@ -1,3 +1,5 @@
+> **تنبيه مصدر (2026-12-29):** هذا القسم **غير مدقق** — لم تتم مقابلته بأي مصدر موثوق (الكتب الوزارية أو Gem أو غيرها) في فحص 2026-12-29. المحتوى هيكلي فقط وغير معتمد علميًا. `needs_source: unreviewed`. راجع ملاحظة «حالة الإنجاز وحدود التحقق» في README الجذري.
+
 ---
 name: baccalaureate-grade3-term1-chemistry-advanced
 description: "Egyptian Baccalaureate Grade 3 Part 1 Advanced Chemistry (Transition Elements & Iron, Qualitative & Quantitative Chemical Analysis, Chemical Equilibrium & Ionic Equilibrium)."

@@ -1,3 +1,5 @@
+> **تنبيه مصدر (2026-12-29):** هذه المادة ضمن فئة «مواد غير مدققة» — لم تُقابل بعد بأي مصدر موثوق (الكتب الوزارية أو Gem أو أي مصدر). المحتوى الموجود هيكل فقط وغير معتمد علميًا. `needs_source: unreviewed`. راجع ملاحظة «حالة الإنجاز وحدود التحقق» في README الجذري للمستودع.
+
 ---
 name: baccalaureate-grade2-term1-chemistry
 description: "Egyptian Baccalaureate Grade 2 Part 1 Chemistry (146 pp., 26 Lessons across Ch 1 States of Matter [1-1 to 1-13] and Ch 2 Change & Equilibrium in Matter [2-1 to 2-13])."
