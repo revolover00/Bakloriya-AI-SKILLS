@@ -1,3 +1,5 @@
+> **تنبيه مصدر (2026-12-29):** وحدات هذا القسم **مثبتة** في الكتاب الوزاري «التقييم الأول انجلش — الفصل الدراسي الأول (الجزء الأول)» بحسب العناوين الرسمية للوحدة والدروس الأربعة. التفاصيل (مفردات/قواعد/أسئلة) **لم تقابل سطريًا** مع Gem أو الكتاب المدرسي — `needs_source` حتى تلك المقابلة. راجع `../source-map.md`.
+
 # Chapter 0: Curriculum Overview & JRE Strategy (English — 2nd Year Baccalaureate 2027)
 
 ## 1. Curriculum Philosophy (Egyptian Baccalaureate System — Grade 11 / 2nd Secondary)
