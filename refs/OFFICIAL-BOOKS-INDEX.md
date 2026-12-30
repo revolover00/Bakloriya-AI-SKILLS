@@ -1,6 +1,6 @@
 # فهرس الكتب المدرسية الرسمية ٢٠٢٦/٢٠٢٧ — روابط مباشرة من خادم الوزارة
 
-> أُعد في 2026-12-30. الروابط أدناه منشورة على خادم وزارة التربية والتعليم المباشر (`elearnningcontent.blob.core.windows.net`) وقد أُعيد فحصها جميعًا بطلب `Range: bytes=0-10` بتاريخ 2026-12-30 وكانت الاستجابة `206` لكل منها (291 رابطًا). عدد الصفحات والأحجام كما هو معلن في صفحات فهارس مستقلة (تراك أديمي، 2026-12-10) — **ولم تُفتح كل الملفات بعد**، فعدد الصفحات غير مُتحقق منه من داخل الـPDF نفسه إلا فيما ورد في قسم «التحقق المكتمل» من `BOOK-MANIFEST.md`.
+> أُعد في 2026-12-30. الروابط أدناه منشورة على خادم وزارة التربية والتعليم المباشر (`elearnningcontent.blob.core.windows.net`) وقد أُعيد فحصها جميعًا بطلب `Range: bytes=0-10` بتاريخ 2026-12-30 وكانت الاستجابة `206` لكل منها (291 رابطًا). عدد الصفحات والأحجام كما هو معلن في صفحات فهارس مستقلة (تراك أديمي، 2026-12-10)، **ويُستثنى من ذلك وصفّا الأول والثاني الابتدائي (ترم أول) اللذان أُنزلا وفُحصا بالكامل داخليًا بتاريخ 2026-12-30** — انظر قسم «كتب الصف الأول والثاني الابتدائي» في `BOOK-MANIFEST.md`. باقي الأعداد/الأحجام لم تُفتح بعد من داخل ملفاتها، فهي غير مُتحقق منها من داخل الـPDF نفسه إلا فيما ورد في قسم «التحقق المكتمل» من `BOOK-MANIFEST.md`.
 >
 > **الترم الثاني ٢٠٢٦/٢٠٢٧:** لم تُنشر باقي كتب الترم الثاني بعد (عدا كتب البكالوريا المصرية للصف الثاني الثانوي — الجزءان الأول والثاني — التي حُمّلت وفُحصت في `BOOK-MANIFEST.md`). عند النشر ستُضاف هنا ويُعاد الفحص.
 >
@@ -10,24 +10,24 @@
 
 | # | الكتاب | الصفحات/الحجم | الملف |
 |---|---|---|---|
-| 1 | اللغة العربية | 154 صفحة، 70 ميجابايت | [`Arabic_language_prim1_t1.pdf`](https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary1/Term1/StudentBook/Arabic_language_prim1_t1.pdf) |
-| 2 | الرياضيات | 96 صفحة، 30.4 ميجابايت | [`Math_Ar_prim1_t1.pdf`](https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary1/Term1/StudentBook/Math_Ar_prim1_t1.pdf) |
-| 3 | اللغة الإنجليزية | 128 صفحة، 78 ميجابايت | [`English_language_prim1_t1.pdf`](https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary1/Term1/StudentBook/English_language_prim1_t1.pdf) |
+| 1 | اللغة العربية | 154 صفحة، 73.4 ميجابايت (مأخوذة من الملف نفسه) | [`Arabic_language_prim1_t1.pdf`](https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary1/Term1/StudentBook/Arabic_language_prim1_t1.pdf) |
+| 2 | الرياضيات | 96 صفحة، 31.9 ميجابايت (مأخوذة من الملف نفسه) | [`Math_Ar_prim1_t1.pdf`](https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary1/Term1/StudentBook/Math_Ar_prim1_t1.pdf) |
+| 3 | اللغة الإنجليزية | 128 صفحة، 81.8 ميجابايت (مأخوذة من الملف نفسه) | [`English_language_prim1_t1.pdf`](https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary1/Term1/StudentBook/English_language_prim1_t1.pdf) |
 | 4 | الرياضيات (بالإنجليزية) | 98 صفحة، 37.6 ميجابايت | [`Math_EN_P1_T1.pdf`](https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary1/Term1/StudentBook/Math_EN_P1_T1.pdf) |
 | 5 | الرياضيات (بالفرنسية) | 97 صفحة، 24.9 ميجابايت | [`Math_FR_P1_T1.pdf`](https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary1/Term1/StudentBook/Math_FR_P1_T1.pdf) |
-| 6 | التربية الدينية الإسلامية | 88 صفحة، 26.5 ميجابايت | [`Islamic_religion_prim1_t1.pdf`](https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary1/Term1/StudentBook/Islamic_religion_prim1_t1.pdf) |
-| 7 | التربية الدينية المسيحية | 88 صفحة، 17.7 ميجابايت | [`Cristian_religion_prim1_t1.pdf`](https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary1/Term1/StudentBook/Cristian_religion_prim1_t1.pdf) |
+| 6 | التربية الدينية الإسلامية | 88 صفحة، 27.8 ميجابايت (مأخوذة من الملف نفسه) | [`Islamic_religion_prim1_t1.pdf`](https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary1/Term1/StudentBook/Islamic_religion_prim1_t1.pdf) |
+| 7 | التربية الدينية المسيحية | 88 صفحة، 18.5 ميجابايت (مأخوذة من الملف نفسه) | [`Cristian_religion_prim1_t1.pdf`](https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary1/Term1/StudentBook/Cristian_religion_prim1_t1.pdf) |
 
 ## الصف الثاني الابتدائي (6 كتابًا)
 
 | # | الكتاب | الصفحات/الحجم | الملف |
 |---|---|---|---|
-| 1 | اللغة العربية | 120 صفحة، 31.4 ميجابايت | [`Arabic_language_prim2_t1.pdf`](https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary2/Term1/StudentBook/Arabic_language_prim2_t1.pdf) |
-| 2 | الرياضيات | 128 صفحة، 31.2 ميجابايت | [`Math_Ar_prim2_t1.pdf`](https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary2/Term1/StudentBook/Math_Ar_prim2_t1.pdf) |
-| 3 | اللغة الإنجليزية | 104 صفحة، 38.1 ميجابايت | [`English_language_prim2_t1.pdf`](https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary2/Term1/StudentBook/English_language_prim2_t1.pdf) |
+| 1 | اللغة العربية | 120 صفحة، 32.9 ميجابايت (مأخوذة من الملف نفسه) | [`Arabic_language_prim2_t1.pdf`](https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary2/Term1/StudentBook/Arabic_language_prim2_t1.pdf) |
+| 2 | الرياضيات | 128 صفحة، 32.8 ميجابايت (مأخوذة من الملف نفسه) | [`Math_Ar_prim2_t1.pdf`](https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary2/Term1/StudentBook/Math_Ar_prim2_t1.pdf) |
+| 3 | اللغة الإنجليزية | 104 صفحة، 39.9 ميجابايت (مأخوذة من الملف نفسه) | [`English_language_prim2_t1.pdf`](https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary2/Term1/StudentBook/English_language_prim2_t1.pdf) |
 | 4 | الرياضيات (بالإنجليزية) | 128 صفحة، 32.6 ميجابايت | [`Math_EN_P2_T1.pdf`](https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary2/Term1/StudentBook/Math_EN_P2_T1.pdf) |
-| 5 | التربية الدينية الإسلامية | 88 صفحة، 21.2 ميجابايت | [`Islamic_religion_prim2_t1.pdf`](https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary2/Term1/StudentBook/Islamic_religion_prim2_t1.pdf) |
-| 6 | التربية الدينية المسيحية | 88 صفحة، 13.9 ميجابايت | [`Cristian_religion_prim2_t1.pdf`](https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary2/Term1/StudentBook/Cristian_religion_prim2_t1.pdf) |
+| 5 | التربية الدينية الإسلامية | 88 صفحة، 22.2 ميجابايت (مأخوذة من الملف نفسه) | [`Islamic_religion_prim2_t1.pdf`](https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary2/Term1/StudentBook/Islamic_religion_prim2_t1.pdf) |
+| 6 | التربية الدينية المسيحية | 88 صفحة، 14.5 ميجابايت (مأخوذة من الملف نفسه) | [`Cristian_religion_prim2_t1.pdf`](https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary2/Term1/StudentBook/Cristian_religion_prim2_t1.pdf) |
 
 ## الصف الثالث الابتدائي (7 كتابًا)
 

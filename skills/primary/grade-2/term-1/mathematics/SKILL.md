@@ -1,22 +1,29 @@
 ---
 name: primary-grade-2-term-1-mathematics
-description: "Egyptian Primary grade-2 term-1 الرياضيات curriculum skill."
+description: "Egyptian Primary grade-2 term-1 Mathematics skill grounded in the official Ministry 2026/2027 student book (Arabic edition)."
 ---
 
 # الرياضيات — الصف الثاني الابتدائي — الفصل الدراسي الأول
 
-مهارة تعليمية ومرجعية شاملة تغطي **الرياضيات — الصف الثاني الابتدائي — الفصل الدراسي الأول** وفق المنهج المصري المعتمد لعام ٢٠٢٦ / ٢٠٢٧، مع شرح مفصل للوحدات والدروس والقواعد والقوانين، وبنك أسئلة متدرج الصعوبة (سهل، متوسط، متقدم) مع التفسير الكامل للإجابات.
+> **حالة المحتوى:** مبني على فهرس الكتاب الرسمي (عناوين وأرقام صفحات كما وردت فيه)؛ أما الشرح والأنشطة والأمثلة والأسئلة فلم تُنقل من الكتاب.
+> الكتاب: **الرياضيات** — الصف الثاني الابتدائي — الفصل الدراسي الأول (الطبعة العربية) — العام الدراسي ٢٠٢٦/٢٠٢٧ — 128 صفحة — [الرابط الرسمي (خادم الوزارة)](https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary2/Term1/StudentBook/Math_Ar_prim2_t1.pdf).
 
----
+مهارة توجيه تشير إلى الكتاب المدرسي الرسمي بصفته المصدر الوحيد المعتمد. الشرح والأسئلة والإجابات **لم تُنقل من الكتاب بعد**.
 
 ## الملفات المرجعية وفهرس الفصول
 
-| الملف | الوصف | الرابط |
-|---|---|---|
-| **قاموس المصطلحات** | التعريفات والقوانين والمصطلحات المقررة | [glossary.md](glossary.md) |
-| **أنماط الأسئلة** | الأنماط الامتحانية المتكررة ومفاتيح الحل | [patterns.md](patterns.md) |
-| **الملخص السريع** | مراجعة ليلة الامتحان والقوانين والقواعد الذهبية | [cheatsheet.md](cheatsheet.md) |
-| **ch00** | نظرة عامة وخريطة المنهج | [chapters/ch00-overview.md](chapters/ch00-overview.md) |
-| **ch01** | الوحدة الأولى: المفاهيم والقواعد التأسيسية (mathematics — الفصل الدراسي الأول) | [chapters/ch01-unit1-foundations-and-concepts.md](chapters/ch01-unit1-foundations-and-concepts.md) |
-| **ch02** | الوحدة الثانية: القوانين والتطبيقات والتحليل (mathematics — الفصل الدراسي الأول) | [chapters/ch02-unit2-applications-and-laws.md](chapters/ch02-unit2-applications-and-laws.md) |
-| **ch03** | الوحدة الثالثة: المسائل المتقدمة والتدريبات الشاملة (mathematics — الفصل الدراسي الأول) | [chapters/ch03-unit3-advanced-problems-and-exam-bank.md](chapters/ch03-unit3-advanced-problems-and-exam-bank.md) |
+| الملف | الحالة |
+|---|---|
+| [glossary.md](glossary.md) | مسرد — راجع حالته داخل الملف |
+| [patterns.md](patterns.md) | أنماط الأسئلة — راجع حالته داخل الملف |
+| [cheatsheet.md](cheatsheet.md) | خريطة سريعة |
+| [chapters/ch00-overview.md](chapters/ch00-overview.md) | خريطة الكتاب من فهرسه الرسمي |
+| [chapters/ch01-1-charts-and-tables.md](chapters/ch01-1-charts-and-tables.md) | الفصل ١: الرسوم البيانية والجداول — ص 6 |
+| [chapters/ch02-2-vertical-addition.md](chapters/ch02-2-vertical-addition.md) | الفصل ٢: الجمع الرأسي — ص 18 |
+| [chapters/ch03-3-vertical-subtraction.md](chapters/ch03-3-vertical-subtraction.md) | الفصل ٣: الطرح الرأسي — ص 32 |
+| [chapters/ch04-4-time-and-duration.md](chapters/ch04-4-time-and-duration.md) | الفصل ٤: الوقت والمدة الزمنية — ص 50 |
+| [chapters/ch05-5-length-units.md](chapters/ch05-5-length-units.md) | الفصل ٥: وحدات الطول — ص 58 |
+| [chapters/ch06-6-numbers-above-100.md](chapters/ch06-6-numbers-above-100.md) | الفصل ٦: أعداد أكبر من ١٠٠ — ص 70 |
+| [chapters/ch07-7-capacity-units.md](chapters/ch07-7-capacity-units.md) | الفصل ٧: وحدات السعة — ص 100 |
+| [chapters/ch08-8-vertical-add-sub.md](chapters/ch08-8-vertical-add-sub.md) | الفصل ٨: الجمع والطرح الرأسي — ص 106 |
+| [chapters/ch09-9-mental-arithmetic.md](chapters/ch09-9-mental-arithmetic.md) | الفصل ٩: طرق الحساب الذهني — ص 120 |
