@@ -5,7 +5,7 @@
 
 > ملاحظة للمعلم: هذا الفصل يدرس وحدة ch03-resource-depletion-and-environmental-conservation من مادة geology للصف 3 الترم الثاني. لا يحتوي على أي محتوى من فصول أخرى أو ترم آخر أو صف آخر.
 
-## أهداف التعلم (مخصصة لهذا الفصل {chap_id})
+## أهداف التعلم (مخصصة لهذا الفصل ch03-resource-depletion-and-environmental-conservation)
 1. إتقان موضوع الوحدة 2: موضوع متقدم في geology كما يُدرّس حصرياً في هذا الفصل.
 2. تطبيق قواعد هذه الوحدة على حالات عملية من واقع منهج geology.
 3. حل الأسئلة المصنفة حسب الصعوبة مع تبرير كل خيار صحيح وخاطئ في هذا الفصل (ch03-resource-depletion-and-environmental-conservation).
@@ -72,7 +72,7 @@
 
 ---
 
-## بنك الأسئلة المتدرج مع الحلول الشاملة — {chap_id}
+## بنك الأسئلة المتدرج مع الحلول الشاملة — ch03-resource-depletion-and-environmental-conservation
 
 تحتوي هذه الوسيلة على أسئلة مخصصة **فقط** لهذا الفصل (ch03-resource-depletion-and-environmental-conservation)، مصنفة حسب مستوى الصعوبة، مع إجابة دقيقة وشرح لكل خيار.
 
@@ -116,17 +116,17 @@
 
 
 
-## ملخص سريع لهذا الفصل فقط ({chap_id})
+## ملخص سريع لهذا الفصل فقط (ch03-resource-depletion-and-environmental-conservation)
 يغطي هذا الفصل (ch03-resource-depletion-and-environmental-conservation) موضوع "محتوى متقدم للوحدة 2 في مادة geology" داخل مادة geology للصف 3 الترم الثاني في مرحلة الثانوية العامة. يتميز هذا الفصل بأنه:
 - يُدرس وحدة دراسية واحدة فقط (ch03-resource-depletion-and-environmental-conservation) بدون تداخل مع فصول أخرى.
 - يحتوي على أمثلة وتمارين وأسئلة خاصة بهذا الفصل (ch03-resource-depletion-and-environmental-conservation) فقط.
 - محدثًا وفقًا للمنهج الدراسي للعام 2026/2027 في هذا الفصل (ch03-resource-depletion-and-environmental-conservation).
-- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل ({chap_id}).
+- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل (ch03-resource-depletion-and-environmental-conservation).
 
-## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة {chap_id})
+## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة ch03-resource-depletion-and-environmental-conservation)
 - كتاب منهج geology للصف 3 — الترم الثاني — الوحدة ch03-resource-depletion-and-environmental-conservation.
-- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل ({chap_id}).
-- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل ({chap_id}) فقط.
+- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل (ch03-resource-depletion-and-environmental-conservation).
+- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل (ch03-resource-depletion-and-environmental-conservation) فقط.
 
 ---
 

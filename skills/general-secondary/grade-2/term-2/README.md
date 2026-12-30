@@ -8,7 +8,7 @@
 | **arabic** | اللغة العربية — الصف الثاني الثانوي العام — الفصل الدراسي الثاني | 4 فصول + نظرة عامة | [SKILL.md](arabic/SKILL.md) · [README.md](arabic/README.md) |
 | **biology** | الأحياء — الصف الثاني الثانوي العام — الفصل الدراسي الثاني | 3 فصول + نظرة عامة | [SKILL.md](biology/SKILL.md) · [README.md](biology/README.md) |
 | **chemistry** | الكيمياء — الصف الثاني الثانوي العام — الفصل الدراسي الثاني | 4 فصول + نظرة عامة | [SKILL.md](chemistry/SKILL.md) · [README.md](chemistry/README.md) |
-| **english** | اللغة الإنجليزية (New Hello! Year 2 & King Lear) — الصف الثاني الثانوي العام — الفصل الدراسي الثاني | 4 فصول + نظرة عامة | [SKILL.md](english/SKILL.md) · [README.md](english/README.md) |
+| **english** | اللغة الإنجليزية — الصف الثاني الثانوي العام — الفصل الدراسي الثاني (محتوى موّحد ٢٠٢٧، غير متحقق مقابل النصوص الرسمية) | 8 فصول (`ch00`–`ch07`) | [SKILL.md](english/SKILL.md) · [README.md](english/README.md) |
 | **french** | اللغة الفرنسية (لغة ثانية) — الصف الثاني الثانوي العام — الفصل الدراسي الثاني | 3 فصول + نظرة عامة | [SKILL.md](french/SKILL.md) · [README.md](french/README.md) |
 | **geography-of-development** | جغرافية التنمية (الشعبة الأدبية) — الصف الثاني الثانوي العام — الفصل الدراسي الثاني | 3 فصول + نظرة عامة | [SKILL.md](geography-of-development/SKILL.md) · [README.md](geography-of-development/README.md) |
 | **german** | اللغة الألمانية (لغة ثانية) — الصف الثاني الثانوي العام — الفصل الدراسي الثاني | 3 فصول + نظرة عامة | [SKILL.md](german/SKILL.md) · [README.md](german/README.md) |

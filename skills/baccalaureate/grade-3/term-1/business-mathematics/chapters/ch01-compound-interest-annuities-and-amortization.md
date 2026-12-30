@@ -5,7 +5,7 @@
 
 > ملاحظة للمعلم: هذا الفصل يدرس وحدة ch01-compound-interest-annuities-and-amortization من مادة business mathematics للصف 3 الترم الأول. لا يحتوي على أي محتوى من فصول أخرى أو ترم آخر أو صف آخر.
 
-## أهداف التعلم (مخصصة لهذا الفصل {chap_id})
+## أهداف التعلم (مخصصة لهذا الفصل ch01-compound-interest-annuities-and-amortization)
 1. إتقان موضوع الوحدة الأولى: رياضيات الأعمال كما يُدرّس حصرياً في هذا الفصل.
 2. تطبيق قواعد هذه الوحدة على حالات عملية من واقع منهج business mathematics.
 3. حل الأسئلة المصنفة حسب الصعوبة مع تبرير كل خيار صحيح وخاطئ في هذا الفصل (ch01-compound-interest-annuities-and-amortization).
@@ -72,7 +72,7 @@
 
 ---
 
-## بنك الأسئلة المتدرج مع الحلول الشاملة — {chap_id}
+## بنك الأسئلة المتدرج مع الحلول الشاملة — ch01-compound-interest-annuities-and-amortization
 
 تحتوي هذه الوسيلة على أسئلة مخصصة **فقط** لهذا الفصل (ch01-compound-interest-annuities-and-amortization)، مصنفة حسب مستوى الصعوبة، مع إجابة دقيقة وشرح لكل خيار.
 
@@ -116,17 +116,17 @@
 
 
 
-## ملخص سريع لهذا الفصل فقط ({chap_id})
+## ملخص سريع لهذا الفصل فقط (ch01-compound-interest-annuities-and-amortization)
 يغطي هذا الفصل (ch01-compound-interest-annuities-and-amortization) موضوع "الفائدة البسيطة والمركبة، الأقساط، والاستهلاك المحاسبي" داخل مادة business mathematics للصف 3 الترم الأول في مرحلة الثانوية العامة (البكالوريا). يتميز هذا الفصل بأنه:
 - يُدرس وحدة دراسية واحدة فقط (ch01-compound-interest-annuities-and-amortization) بدون تداخل مع فصول أخرى.
 - يحتوي على أمثلة وتمارين وأسئلة خاصة بهذا الفصل (ch01-compound-interest-annuities-and-amortization) فقط.
 - محدثًا وفقًا للمنهج الدراسي للعام 2026/2027 في هذا الفصل (ch01-compound-interest-annuities-and-amortization).
-- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل ({chap_id}).
+- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل (ch01-compound-interest-annuities-and-amortization).
 
-## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة {chap_id})
+## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة ch01-compound-interest-annuities-and-amortization)
 - كتاب منهج business mathematics للصف 3 — الترم الأول — الوحدة ch01-compound-interest-annuities-and-amortization.
-- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل ({chap_id}).
-- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل ({chap_id}) فقط.
+- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل (ch01-compound-interest-annuities-and-amortization).
+- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل (ch01-compound-interest-annuities-and-amortization) فقط.
 
 ---
 

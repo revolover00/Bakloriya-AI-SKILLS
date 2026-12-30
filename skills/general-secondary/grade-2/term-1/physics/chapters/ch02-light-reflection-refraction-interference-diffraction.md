@@ -5,7 +5,7 @@
 
 > ملاحظة للمعلم: هذا الفصل يدرس وحدة ch02-light-reflection-refraction-interference-diffraction من مادة physics للصف 2 الترم الأول. لا يحتوي على أي محتوى من فصول أخرى أو ترم آخر أو صف آخر.
 
-## أهداف التعلم (مخصصة لهذا الفصل {chap_id})
+## أهداف التعلم (مخصصة لهذا الفصل ch02-light-reflection-refraction-interference-diffraction)
 1. إتقان موضوع الوحدة الثانية: الطاقة والحرارة كما يُدرّس حصرياً في هذا الفصل.
 2. تطبيق قواعد هذه الوحدة على حالات عملية من واقع منهج physics.
 3. حل الأسئلة المصنفة حسب الصعوبة مع تبرير كل خيار صحيح وخاطئ في هذا الفصل (ch02-light-reflection-refraction-interference-diffraction).
@@ -72,7 +72,7 @@
 
 ---
 
-## بنك الأسئلة المتدرج مع الحلول الشاملة — {chap_id}
+## بنك الأسئلة المتدرج مع الحلول الشاملة — ch02-light-reflection-refraction-interference-diffraction
 
 تحتوي هذه الوسيلة على أسئلة مخصصة **فقط** لهذا الفصل (ch02-light-reflection-refraction-interference-diffraction)، مصنفة حسب مستوى الصعوبة، مع إجابة دقيقة وشرح لكل خيار.
 
@@ -116,17 +116,17 @@
 
 
 
-## ملخص سريع لهذا الفصل فقط ({chap_id})
+## ملخص سريع لهذا الفصل فقط (ch02-light-reflection-refraction-interference-diffraction)
 يغطي هذا الفصل (ch02-light-reflection-refraction-interference-diffraction) موضوع "أشكال الطاقة، الديناميكا الحرارية، وانتقال الحرارة" داخل مادة physics للصف 2 الترم الأول في مرحلة الثانوية العامة. يتميز هذا الفصل بأنه:
 - يُدرس وحدة دراسية واحدة فقط (ch02-light-reflection-refraction-interference-diffraction) بدون تداخل مع فصول أخرى.
 - يحتوي على أمثلة وتمارين وأسئلة خاصة بهذا الفصل (ch02-light-reflection-refraction-interference-diffraction) فقط.
 - محدثًا وفقًا للمنهج الدراسي للعام 2026/2027 في هذا الفصل (ch02-light-reflection-refraction-interference-diffraction).
-- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل ({chap_id}).
+- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل (ch02-light-reflection-refraction-interference-diffraction).
 
-## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة {chap_id})
+## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة ch02-light-reflection-refraction-interference-diffraction)
 - كتاب منهج physics للصف 2 — الترم الأول — الوحدة ch02-light-reflection-refraction-interference-diffraction.
-- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل ({chap_id}).
-- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل ({chap_id}) فقط.
+- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل (ch02-light-reflection-refraction-interference-diffraction).
+- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل (ch02-light-reflection-refraction-interference-diffraction) فقط.
 
 ---
 
@@ -177,7 +177,7 @@
 ## 🏠 أسئلة الأداء المنزلي (من قسم الأداء المنزلي في كتاب التقييمات)
 
 ### المهمة (١): measuring معامل الانكساس
-**المطلوب:** اشرح كيف يمكنك قياس معامل انكسار مادة شفافة باستخدامしゃمعة ومستطيل زجاجي، مع رسم مسار الشعاع.
+**المطلوب:** اشرح كيف يمكنك قياس معامل انكسار مادة شفافة باستخدامشمعة ومستطيل زجاجي، مع رسم مسار الشعاع.
 
 **معايير التقييم:**
 - وصف الطريقة (٤ درجات)

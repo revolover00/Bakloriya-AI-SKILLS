@@ -356,7 +356,7 @@ Identify the grammar error: 'She a reading passage about analytical and comparis
 | **limitation** | اسم | قيد / حد | restriction, boundary | advantage | "Every method has limitations." | ص ٢١٩ |
 | **royal** | صفة | ملكي / ملكي | regal, kingly | common | "Royal tombs contain treasures." | ص ٢١٩ |
 | **civilian** | اسم | مدني / مدني | non-military person | soldier | "Civilians should be protected in war." | ص ٢١٩ |
-| **lintel** | اسم | عتبة / عتبة门 | beam, threshold | (none) | "The lintel supports the doorway." | ص ٢١٩ |
+| **lintel** | اسم | عتبة / عتبة | beam, threshold | (none) | "The lintel supports the doorway." | ص ٢١٩ |
 | **routine** | صفة | روتيني / روتيني | regular, habitual | unusual | "Daily routines provide structure." | ص ٢١٩ |
 | **colonial** | صفة | استعماري | imperial, overseas | independent | "Colonial architecture is distinctive." | ص ٢١٩ |
 | **masterpiece** | اسم | تحفة / عمل فني magnum opus | masterwork, classic | (none) | "The Mona Lisa is a masterpiece." | ص ٢١٩ |

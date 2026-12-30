@@ -3,6 +3,8 @@ name: baccalaureate-grade2-term1-english
 description: Complete curriculum, teacher guide, and reference for Egyptian Baccalaureate — Grade 2 — Term 1 (نظام البكالوريا المصرية — الصف الثاني بكالوريا — الفصل الدراسي الأول) First Term English (2027 edition). Covers all 5 Units (10 sections, 20 lessons), **The Lost World by Arthur Conan Doyle Chapters 1–5 (ch12 & ch13)**, the JRE (Justify–Reason–Evidence) critical-thinking framework with all official model answers, complete vocabulary, derivatives, synonyms/antonyms, confusable words (Focus on Vocabulary), all 10 grammar topics, and all Section C writing skills.
 ---
 
+> **ملاحظة تحقق (2026-12-30):** محتوى هذا الملف وفصوله مطابق لمنهج البكالوريا المصرية ٢٠٢٧ (النسخة الموّحدة)، وقد نُسخ مؤقتًا لمكانه؛ لا يُمثّل منهج الثانوية العامة الرسمي حتى تُراجَع النصوص الرسمية.
+
 # المنهج الكامل للغة الإنجليزية — الصف الثاني بكالوريا (الترم الأول ٢٠٢٧)
 **Egyptian Baccalaureate — Grade 2 — Term 1 (الصف الثاني بكالوريا — الفصل الدراسي الأول) — English Curriculum & AI Tutor Skill**
 

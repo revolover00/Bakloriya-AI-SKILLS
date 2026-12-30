@@ -5,7 +5,7 @@
 
 > ملاحظة للمعلم: هذا الفصل يدرس وحدة ch02-statics-parallel-forces-and-general-equilibrium من مادة applied mathematics للصف 3 الترم الأول. لا يحتوي على أي محتوى من فصول أخرى أو ترم آخر أو صف آخر.
 
-## أهداف التعلم (مخصصة لهذا الفصل {chap_id})
+## أهداف التعلم (مخصصة لهذا الفصل ch02-statics-parallel-forces-and-general-equilibrium)
 1. إتقان موضوع الوحدة 1: موضوع متقدم في applied-mathematics كما يُدرّس حصرياً في هذا الفصل.
 2. تطبيق قواعد هذه الوحدة على حالات عملية من واقع منهج applied mathematics.
 3. حل الأسئلة المصنفة حسب الصعوبة مع تبرير كل خيار صحيح وخاطئ في هذا الفصل (ch02-statics-parallel-forces-and-general-equilibrium).
@@ -72,7 +72,7 @@
 
 ---
 
-## بنك الأسئلة المتدرج مع الحلول الشاملة — {chap_id}
+## بنك الأسئلة المتدرج مع الحلول الشاملة — ch02-statics-parallel-forces-and-general-equilibrium
 
 تحتوي هذه الوسيلة على أسئلة مخصصة **فقط** لهذا الفصل (ch02-statics-parallel-forces-and-general-equilibrium)، مصنفة حسب مستوى الصعوبة، مع إجابة دقيقة وشرح لكل خيار.
 
@@ -116,17 +116,17 @@
 
 
 
-## ملخص سريع لهذا الفصل فقط ({chap_id})
+## ملخص سريع لهذا الفصل فقط (ch02-statics-parallel-forces-and-general-equilibrium)
 يغطي هذا الفصل (ch02-statics-parallel-forces-and-general-equilibrium) موضوع "محتوى متقدم للوحدة 1 في مادة applied-mathematics" داخل مادة applied mathematics للصف 3 الترم الأول في مرحلة الثانوية العامة. يتميز هذا الفصل بأنه:
 - يُدرس وحدة دراسية واحدة فقط (ch02-statics-parallel-forces-and-general-equilibrium) بدون تداخل مع فصول أخرى.
 - يحتوي على أمثلة وتمارين وأسئلة خاصة بهذا الفصل (ch02-statics-parallel-forces-and-general-equilibrium) فقط.
 - محدثًا وفقًا للمنهج الدراسي للعام 2026/2027 في هذا الفصل (ch02-statics-parallel-forces-and-general-equilibrium).
-- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل ({chap_id}).
+- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل (ch02-statics-parallel-forces-and-general-equilibrium).
 
-## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة {chap_id})
+## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة ch02-statics-parallel-forces-and-general-equilibrium)
 - كتاب منهج applied mathematics للصف 3 — الترم الأول — الوحدة ch02-statics-parallel-forces-and-general-equilibrium.
-- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل ({chap_id}).
-- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل ({chap_id}) فقط.
+- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل (ch02-statics-parallel-forces-and-general-equilibrium).
+- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل (ch02-statics-parallel-forces-and-general-equilibrium) فقط.
 
 ---
 

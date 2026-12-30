@@ -1,13 +1,16 @@
-# اللغة الإنجليزية (New Hello! Year 2 & King Lear) — الصف الثاني الثانوي العام — الفصل الدراسي الثاني
+# اللغة الإنجليزية (المحتوى الموّحد ٢٠٢٧ (قيد التحقق مقابل النصوص الرسمية)) — الصف الثاني الثانوي العام — الفصل الدراسي الثاني
 
-دليل المعلم الذكي الشامل لمنهج **اللغة الإنجليزية (New Hello! Year 2 & King Lear) — الصف الثاني الثانوي العام — الفصل الدراسي الثاني** (المنهج الرسمي المعتمد ٢٠٢٦ / ٢٠٢٧).
+دليل المعلم الذكي الشامل لمنهج **اللغة الإنجليزية (المحتوى الموّحد ٢٠٢٧ (قيد التحقق مقابل النصوص الرسمية)) — الصف الثاني الثانوي العام — الفصل الدراسي الثاني** (المنهج الرسمي المعتمد ٢٠٢٦ / ٢٠٢٧).
 
 ---
+
+
+> **ملاحظة تحقق (2026-12-30):** محتوى هذه المادة مطابق للمنهج الموّحد ٢٠٢٧؛ وليس منهج الثانوية العامة الرسمي حتى تُراجَع النصوص الرسمية. وقد أُصلحت روابط الفصول لتطابق الملفات المنشورة فعليًا في `chapters/`.
 
 ## برومبت التفعيل الفوري (انسخ والصق في أي ذكاء اصطناعي)
 
 ```text
-أنت معلمي الخبير في اللغة الإنجليزية (New Hello! Year 2 & King Lear) — الصف الثاني الثانوي العام — الفصل الدراسي الثاني.
+أنت معلمي الخبير في اللغة الإنجليزية (المحتوى الموّحد ٢٠٢٧ (قيد التحقق مقابل النصوص الرسمية)) — الصف الثاني الثانوي العام — الفصل الدراسي الثاني.
 اقرأ دليل التوجيه الرئيسي للمستودع من الرابط التالي لتصل تلقائيًا إلى مهارة المادة وجميع فصولها:
 https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/AGENTS.md
 
@@ -22,7 +25,7 @@ https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/AGENTS.md
 - [أنماط الأسئلة (`patterns.md`)](patterns.md)
 - [الملخص السريع (`cheatsheet.md`)](cheatsheet.md)
 - [خريطة المنهج (`chapters/ch00-overview.md`)](chapters/ch00-overview.md)
-- [Units 7 & 8: Living Abroad (Stative/Dynamic Verbs) & High-Tech Transport (Future Perfect) (`chapters/ch01-units7-and-8-living-abroad-and-high-tech-transport.md`)](chapters/ch01-units7-and-8-living-abroad-and-high-tech-transport.md)
-- [Units 9 & 10: Conservation (Past Habits) & The News (Past Perfect Simple/Continuous) (`chapters/ch02-units9-and-10-conservation-and-the-news.md`)](chapters/ch02-units9-and-10-conservation-and-the-news.md)
-- [Units 11 & 12: What a Performance! (Question Tags) & Achievements (Relative Clauses) (`chapters/ch03-units11-and-12-films-and-achievements.md`)](chapters/ch03-units11-and-12-films-and-achievements.md)
-- [King Lear — Acts III, IV & V (The Storm, Dover Cliffs & Tragic Resolution) (`chapters/ch04-king-lear-acts-3-to-5.md`)](chapters/ch04-king-lear-acts-3-to-5.md)
+- [Unit 6: The Space We Share (CONCEPT 6) (`chapters/ch01-unit6-the-space-we-share.md`)](chapters/ch01-unit6-the-space-we-share.md)
+- [Unit 7: Discovering Your Passion (CONCEPT 7) (`chapters/ch02-unit7-discovering-your-passion.md`)](chapters/ch02-unit7-discovering-your-passion.md)
+- [Unit 8: Pathways to Progress (CONCEPT 8) (`chapters/ch03-unit8-pathways-to-progress.md`)](chapters/ch03-unit8-pathways-to-progress.md)
+- [Unit 9: Circles of Belonging (CONCEPT 9) (`chapters/ch04-unit9-circles-of-belonging.md`)](chapters/ch04-unit9-circles-of-belonging.md)

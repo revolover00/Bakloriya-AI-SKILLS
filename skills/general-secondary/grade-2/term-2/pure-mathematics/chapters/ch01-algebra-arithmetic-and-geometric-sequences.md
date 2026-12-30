@@ -5,7 +5,7 @@
 
 > ملاحظة للمعلم: هذا الفصل يدرس وحدة ch01-algebra-arithmetic-and-geometric-sequences من مادة pure mathematics للصف 2 الترم الثاني. لا يحتوي على أي محتوى من فصول أخرى أو ترم آخر أو صف آخر.
 
-## أهداف التعلم (مخصصة لهذا الفصل {chap_id})
+## أهداف التعلم (مخصصة لهذا الفصل ch01-algebra-arithmetic-and-geometric-sequences)
 1. إتقان موضوع الوحدة الأولى: الجبر الخالص والتحليل كما يُدرّس حصرياً في هذا الفصل.
 2. تطبيق قواعد هذه الوحدة على حالات عملية من واقع منهج pure mathematics.
 3. حل الأسئلة المصنفة حسب الصعوبة مع تبرير كل خيار صحيح وخاطئ في هذا الفصل (ch01-algebra-arithmetic-and-geometric-sequences).
@@ -72,7 +72,7 @@
 
 ---
 
-## بنك الأسئلة المتدرج مع الحلول الشاملة — {chap_id}
+## بنك الأسئلة المتدرج مع الحلول الشاملة — ch01-algebra-arithmetic-and-geometric-sequences
 
 تحتوي هذه الوسيلة على أسئلة مخصصة **فقط** لهذا الفصل (ch01-algebra-arithmetic-and-geometric-sequences)، مصنفة حسب مستوى الصعوبة، مع إجابة دقيقة وشرح لكل خيار.
 
@@ -116,17 +116,17 @@
 
 
 
-## ملخص سريع لهذا الفصل فقط ({chap_id})
+## ملخص سريع لهذا الفصل فقط (ch01-algebra-arithmetic-and-geometric-sequences)
 يغطي هذا الفصل (ch01-algebra-arithmetic-and-geometric-sequences) موضوع "الجبر المجرد، الدوال، والتحليل الرياضي" داخل مادة pure mathematics للصف 2 الترم الثاني في مرحلة الثانوية العامة. يتميز هذا الفصل بأنه:
 - يُدرس وحدة دراسية واحدة فقط (ch01-algebra-arithmetic-and-geometric-sequences) بدون تداخل مع فصول أخرى.
 - يحتوي على أمثلة وتمارين وأسئلة خاصة بهذا الفصل (ch01-algebra-arithmetic-and-geometric-sequences) فقط.
 - محدثًا وفقًا للمنهج الدراسي للعام 2026/2027 في هذا الفصل (ch01-algebra-arithmetic-and-geometric-sequences).
-- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل ({chap_id}).
+- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل (ch01-algebra-arithmetic-and-geometric-sequences).
 
-## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة {chap_id})
+## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة ch01-algebra-arithmetic-and-geometric-sequences)
 - كتاب منهج pure mathematics للصف 2 — الترم الثاني — الوحدة ch01-algebra-arithmetic-and-geometric-sequences.
-- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل ({chap_id}).
-- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل ({chap_id}) فقط.
+- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل (ch01-algebra-arithmetic-and-geometric-sequences).
+- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل (ch01-algebra-arithmetic-and-geometric-sequences) فقط.
 
 ---
 

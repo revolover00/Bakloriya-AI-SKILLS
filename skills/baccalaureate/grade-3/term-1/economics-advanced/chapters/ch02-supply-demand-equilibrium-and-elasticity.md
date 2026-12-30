@@ -5,7 +5,7 @@
 
 > ملاحظة للمعلم: هذا الفصل يدرس وحدة ch02-supply-demand-equilibrium-and-elasticity من مادة economics advanced للصف 3 الترم الأول. لا يحتوي على أي محتوى من فصول أخرى أو ترم آخر أو صف آخر.
 
-## أهداف التعلم (مخصصة لهذا الفصل {chap_id})
+## أهداف التعلم (مخصصة لهذا الفصل ch02-supply-demand-equilibrium-and-elasticity)
 1. إتقان موضوع الوحدة 1: موضوع متقدم في economics-advanced كما يُدرّس حصرياً في هذا الفصل.
 2. تطبيق قواعد هذه الوحدة على حالات عملية من واقع منهج economics advanced.
 3. حل الأسئلة المصنفة حسب الصعوبة مع تبرير كل خيار صحيح وخاطئ في هذا الفصل (ch02-supply-demand-equilibrium-and-elasticity).
@@ -72,7 +72,7 @@
 
 ---
 
-## بنك الأسئلة المتدرج مع الحلول الشاملة — {chap_id}
+## بنك الأسئلة المتدرج مع الحلول الشاملة — ch02-supply-demand-equilibrium-and-elasticity
 
 تحتوي هذه الوسيلة على أسئلة مخصصة **فقط** لهذا الفصل (ch02-supply-demand-equilibrium-and-elasticity)، مصنفة حسب مستوى الصعوبة، مع إجابة دقيقة وشرح لكل خيار.
 
@@ -116,17 +116,17 @@
 
 
 
-## ملخص سريع لهذا الفصل فقط ({chap_id})
+## ملخص سريع لهذا الفصل فقط (ch02-supply-demand-equilibrium-and-elasticity)
 يغطي هذا الفصل (ch02-supply-demand-equilibrium-and-elasticity) موضوع "محتوى متقدم للوحدة 1 في مادة economics-advanced" داخل مادة economics advanced للصف 3 الترم الأول في مرحلة الثانوية العامة (البكالوريا). يتميز هذا الفصل بأنه:
 - يُدرس وحدة دراسية واحدة فقط (ch02-supply-demand-equilibrium-and-elasticity) بدون تداخل مع فصول أخرى.
 - يحتوي على أمثلة وتمارين وأسئلة خاصة بهذا الفصل (ch02-supply-demand-equilibrium-and-elasticity) فقط.
 - محدثًا وفقًا للمنهج الدراسي للعام 2026/2027 في هذا الفصل (ch02-supply-demand-equilibrium-and-elasticity).
-- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل ({chap_id}).
+- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل (ch02-supply-demand-equilibrium-and-elasticity).
 
-## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة {chap_id})
+## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة ch02-supply-demand-equilibrium-and-elasticity)
 - كتاب منهج economics advanced للصف 3 — الترم الأول — الوحدة ch02-supply-demand-equilibrium-and-elasticity.
-- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل ({chap_id}).
-- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل ({chap_id}) فقط.
+- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل (ch02-supply-demand-equilibrium-and-elasticity).
+- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل (ch02-supply-demand-equilibrium-and-elasticity) فقط.
 
 ---
 

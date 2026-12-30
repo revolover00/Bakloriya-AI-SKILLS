@@ -5,7 +5,7 @@
 
 > ملاحظة للمعلم: هذا الفصل يدرس وحدة ch01-logic-foundations-terms-and-intension-extension من مادة philosophy logic للصف 3 الترم الثاني. لا يحتوي على أي محتوى من فصول أخرى أو ترم آخر أو صف آخر.
 
-## أهداف التعلم (مخصصة لهذا الفصل {chap_id})
+## أهداف التعلم (مخصصة لهذا الفصل ch01-logic-foundations-terms-and-intension-extension)
 1. إتقان موضوع الوحدة الأولى: الفلسفة والتفكير كما يُدرّس حصرياً في هذا الفصل.
 2. تطبيق قواعد هذه الوحدة على حالات عملية من واقع منهج philosophy logic.
 3. حل الأسئلة المصنفة حسب الصعوبة مع تبرير كل خيار صحيح وخاطئ في هذا الفصل (ch01-logic-foundations-terms-and-intension-extension).
@@ -72,7 +72,7 @@
 
 ---
 
-## بنك الأسئلة المتدرج مع الحلول الشاملة — {chap_id}
+## بنك الأسئلة المتدرج مع الحلول الشاملة — ch01-logic-foundations-terms-and-intension-extension
 
 تحتوي هذه الوسيلة على أسئلة مخصصة **فقط** لهذا الفصل (ch01-logic-foundations-terms-and-intension-extension)، مصنفة حسب مستوى الصعوبة، مع إجابة دقيقة وشرح لكل خيار.
 
@@ -116,17 +116,17 @@
 
 
 
-## ملخص سريع لهذا الفصل فقط ({chap_id})
+## ملخص سريع لهذا الفصل فقط (ch01-logic-foundations-terms-and-intension-extension)
 يغطي هذا الفصل (ch01-logic-foundations-terms-and-intension-extension) موضوع "تعريف الفلسفة، فروعها، وعلاقتها بالعلوم الأخرى" داخل مادة philosophy logic للصف 3 الترم الثاني في مرحلة الثانوية العامة. يتميز هذا الفصل بأنه:
 - يُدرس وحدة دراسية واحدة فقط (ch01-logic-foundations-terms-and-intension-extension) بدون تداخل مع فصول أخرى.
 - يحتوي على أمثلة وتمارين وأسئلة خاصة بهذا الفصل (ch01-logic-foundations-terms-and-intension-extension) فقط.
 - محدثًا وفقًا للمنهج الدراسي للعام 2026/2027 في هذا الفصل (ch01-logic-foundations-terms-and-intension-extension).
-- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل ({chap_id}).
+- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل (ch01-logic-foundations-terms-and-intension-extension).
 
-## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة {chap_id})
+## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة ch01-logic-foundations-terms-and-intension-extension)
 - كتاب منهج philosophy logic للصف 3 — الترم الثاني — الوحدة ch01-logic-foundations-terms-and-intension-extension.
-- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل ({chap_id}).
-- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل ({chap_id}) فقط.
+- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل (ch01-logic-foundations-terms-and-intension-extension).
+- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل (ch01-logic-foundations-terms-and-intension-extension) فقط.
 
 ---
 

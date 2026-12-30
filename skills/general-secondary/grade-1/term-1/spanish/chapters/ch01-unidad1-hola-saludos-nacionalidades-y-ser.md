@@ -5,7 +5,7 @@
 
 > ملاحظة للمعلم: هذا الفصل يدرس وحدة ch01-unidad1-hola-saludos-nacionalidades-y-ser من مادة spanish للصف 1 الترم الأول. لا يحتوي على أي محتوى من فصول أخرى أو ترم آخر أو صف آخر.
 
-## أهداف التعلم (مخصصة لهذا الفصل {chap_id})
+## أهداف التعلم (مخصصة لهذا الفصل ch01-unidad1-hola-saludos-nacionalidades-y-ser)
 1. إتقان موضوع Unidad 1: Hola, saludos y nacionalidades كما يُدرّس حصرياً في هذا الفصل.
 2. تطبيق قواعد هذه الوحدة على حالات عملية من واقع منهج spanish.
 3. حل الأسئلة المصنفة حسب الصعوبة مع تبرير كل خيار صحيح وخاطئ في هذا الفصل (ch01-unidad1-hola-saludos-nacionalidades-y-ser).
@@ -72,7 +72,7 @@
 
 ---
 
-## بنك الأسئلة المتدرج مع الحلول الشاملة — {chap_id}
+## بنك الأسئلة المتدرج مع الحلول الشاملة — ch01-unidad1-hola-saludos-nacionalidades-y-ser
 
 تحتوي هذه الوسيلة على أسئلة مخصصة **فقط** لهذا الفصل (ch01-unidad1-hola-saludos-nacionalidades-y-ser)، مصنفة حسب مستوى الصعوبة، مع إجابة دقيقة وشرح لكل خيار.
 
@@ -116,17 +116,17 @@
 
 
 
-## ملخص سريع لهذا الفصل فقط ({chap_id})
+## ملخص سريع لهذا الفصل فقط (ch01-unidad1-hola-saludos-nacionalidades-y-ser)
 يغطي هذا الفصل (ch01-unidad1-hola-saludos-nacionalidades-y-ser) موضوع "التحية، التعريف بالجنسية، وفعل ser (أن أكون) بالإسبانية" داخل مادة spanish للصف 1 الترم الأول في مرحلة الثانوية العامة. يتميز هذا الفصل بأنه:
 - يُدرس وحدة دراسية واحدة فقط (ch01-unidad1-hola-saludos-nacionalidades-y-ser) بدون تداخل مع فصول أخرى.
 - يحتوي على أمثلة وتمارين وأسئلة خاصة بهذا الفصل (ch01-unidad1-hola-saludos-nacionalidades-y-ser) فقط.
 - محدثًا وفقًا للمنهج الدراسي للعام 2026/2027 في هذا الفصل (ch01-unidad1-hola-saludos-nacionalidades-y-ser).
-- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل ({chap_id}).
+- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل (ch01-unidad1-hola-saludos-nacionalidades-y-ser).
 
-## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة {chap_id})
+## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة ch01-unidad1-hola-saludos-nacionalidades-y-ser)
 - كتاب منهج spanish للصف 1 — الترم الأول — الوحدة ch01-unidad1-hola-saludos-nacionalidades-y-ser.
-- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل ({chap_id}).
-- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل ({chap_id}) فقط.
+- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل (ch01-unidad1-hola-saludos-nacionalidades-y-ser).
+- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل (ch01-unidad1-hola-saludos-nacionalidades-y-ser) فقط.
 
 ---
 

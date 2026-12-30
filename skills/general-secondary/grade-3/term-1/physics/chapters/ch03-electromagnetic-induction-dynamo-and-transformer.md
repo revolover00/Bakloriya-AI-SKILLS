@@ -5,7 +5,7 @@
 
 > ملاحظة للمعلم: هذا الفصل يدرس وحدة ch03-electromagnetic-induction-dynamo-and-transformer من مادة physics للصف 3 الترم الأول. لا يحتوي على أي محتوى من فصول أخرى أو ترم آخر أو صف آخر.
 
-## أهداف التعلم (مخصصة لهذا الفصل {chap_id})
+## أهداف التعلم (مخصصة لهذا الفصل ch03-electromagnetic-induction-dynamo-and-transformer)
 1. إتقان موضوع الوحدة الثالثة: الكهرباء والمغناطيسية كما يُدرّس حصرياً في هذا الفصل.
 2. تطبيق قواعد هذه الوحدة على حالات عملية من واقع منهج physics.
 3. حل الأسئلة المصنفة حسب الصعوبة مع تبرير كل خيار صحيح وخاطئ في هذا الفصل (ch03-electromagnetic-induction-dynamo-and-transformer).
@@ -72,7 +72,7 @@
 
 ---
 
-## بنك الأسئلة المتدرج مع الحلول الشاملة — {chap_id}
+## بنك الأسئلة المتدرج مع الحلول الشاملة — ch03-electromagnetic-induction-dynamo-and-transformer
 
 تحتوي هذه الوسيلة على أسئلة مخصصة **فقط** لهذا الفصل (ch03-electromagnetic-induction-dynamo-and-transformer)، مصنفة حسب مستوى الصعوبة، مع إجابة دقيقة وشرح لكل خيار.
 
@@ -116,17 +116,17 @@
 
 
 
-## ملخص سريع لهذا الفصل فقط ({chap_id})
+## ملخص سريع لهذا الفصل فقط (ch03-electromagnetic-induction-dynamo-and-transformer)
 يغطي هذا الفصل (ch03-electromagnetic-induction-dynamo-and-transformer) موضوع "التيارات الكهربائية، الدوائر الكهربائية، والمجالات المغناطيسية" داخل مادة physics للصف 3 الترم الأول في مرحلة الثانوية العامة. يتميز هذا الفصل بأنه:
 - يُدرس وحدة دراسية واحدة فقط (ch03-electromagnetic-induction-dynamo-and-transformer) بدون تداخل مع فصول أخرى.
 - يحتوي على أمثلة وتمارين وأسئلة خاصة بهذا الفصل (ch03-electromagnetic-induction-dynamo-and-transformer) فقط.
 - محدثًا وفقًا للمنهج الدراسي للعام 2026/2027 في هذا الفصل (ch03-electromagnetic-induction-dynamo-and-transformer).
-- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل ({chap_id}).
+- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل (ch03-electromagnetic-induction-dynamo-and-transformer).
 
-## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة {chap_id})
+## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة ch03-electromagnetic-induction-dynamo-and-transformer)
 - كتاب منهج physics للصف 3 — الترم الأول — الوحدة ch03-electromagnetic-induction-dynamo-and-transformer.
-- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل ({chap_id}).
-- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل ({chap_id}) فقط.
+- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل (ch03-electromagnetic-induction-dynamo-and-transformer).
+- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل (ch03-electromagnetic-induction-dynamo-and-transformer) فقط.
 
 ---
 

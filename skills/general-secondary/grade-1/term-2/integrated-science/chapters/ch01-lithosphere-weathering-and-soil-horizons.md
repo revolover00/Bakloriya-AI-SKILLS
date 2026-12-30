@@ -5,7 +5,7 @@
 
 > ملاحظة للمعلم: هذا الفصل يدرس وحدة ch01-lithosphere-weathering-and-soil-horizons من مادة integrated science للصف 1 الترم الثاني. لا يحتوي على أي محتوى من فصول أخرى أو ترم آخر أو صف آخر.
 
-## أهداف التعلم (مخصصة لهذا الفصل {chap_id})
+## أهداف التعلم (مخصصة لهذا الفصل ch01-lithosphere-weathering-and-soil-horizons)
 1. إتقان موضوع الوحدة الأولى: المياه والغلاف المائي كما يُدرّس حصرياً في هذا الفصل.
 2. تطبيق قواعد هذه الوحدة على حالات عملية من واقع منهج integrated science.
 3. حل الأسئلة المصنفة حسب الصعوبة مع تبرير كل خيار صحيح وخاطئ في هذا الفصل (ch01-lithosphere-weathering-and-soil-horizons).
@@ -72,7 +72,7 @@
 
 ---
 
-## بنك الأسئلة المتدرج مع الحلول الشاملة — {chap_id}
+## بنك الأسئلة المتدرج مع الحلول الشاملة — ch01-lithosphere-weathering-and-soil-horizons
 
 تحتوي هذه الوسيلة على أسئلة مخصصة **فقط** لهذا الفصل (ch01-lithosphere-weathering-and-soil-horizons)، مصنفة حسب مستوى الصعوبة، مع إجابة دقيقة وشرح لكل خيار.
 
@@ -116,17 +116,17 @@
 
 
 
-## ملخص سريع لهذا الفصل فقط ({chap_id})
+## ملخص سريع لهذا الفصل فقط (ch01-lithosphere-weathering-and-soil-horizons)
 يغطي هذا الفصل (ch01-lithosphere-weathering-and-soil-horizons) موضوع "خصائص المياه، دورة الماء، والغلاف المائي للأرض" داخل مادة integrated science للصف 1 الترم الثاني في مرحلة الثانوية العامة. يتميز هذا الفصل بأنه:
 - يُدرس وحدة دراسية واحدة فقط (ch01-lithosphere-weathering-and-soil-horizons) بدون تداخل مع فصول أخرى.
 - يحتوي على أمثلة وتمارين وأسئلة خاصة بهذا الفصل (ch01-lithosphere-weathering-and-soil-horizons) فقط.
 - محدثًا وفقًا للمنهج الدراسي للعام 2026/2027 في هذا الفصل (ch01-lithosphere-weathering-and-soil-horizons).
-- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل ({chap_id}).
+- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل (ch01-lithosphere-weathering-and-soil-horizons).
 
-## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة {chap_id})
+## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة ch01-lithosphere-weathering-and-soil-horizons)
 - كتاب منهج integrated science للصف 1 — الترم الثاني — الوحدة ch01-lithosphere-weathering-and-soil-horizons.
-- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل ({chap_id}).
-- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل ({chap_id}) فقط.
+- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل (ch01-lithosphere-weathering-and-soil-horizons).
+- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل (ch01-lithosphere-weathering-and-soil-horizons) فقط.
 
 ---
 

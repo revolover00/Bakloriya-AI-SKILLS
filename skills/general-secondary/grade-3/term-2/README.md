@@ -9,7 +9,7 @@
 | **biology** | الأحياء — الصف الثالث الثانوي العام — الجزء الثاني | 4 فصول + نظرة عامة | [SKILL.md](biology/SKILL.md) · [README.md](biology/README.md) |
 | **chemistry** | الكيمياء — الصف الثالث الثانوي العام — الجزء الثاني | 4 فصول + نظرة عامة | [SKILL.md](chemistry/SKILL.md) · [README.md](chemistry/README.md) |
 | **economics** | الاقتصاد — الصف الثالث الثانوي العام — الجزء الثاني | 3 فصول + نظرة عامة | [SKILL.md](economics/SKILL.md) · [README.md](economics/README.md) |
-| **english** | اللغة الإنجليزية (New Hello! Year 3 & Great Expectations) — الصف الثالث الثانوي العام — الجزء الثاني | 4 فصول + نظرة عامة | [SKILL.md](english/SKILL.md) · [README.md](english/README.md) |
+| **english** | اللغة الإنجليزية — الصف الثالث الثانوي العام — الجزء الثاني (محتوى موّحد ٢٠٢٧، غير متحقق مقابل النصوص الرسمية) | 8 فصول (`ch00`–`ch07`) | [SKILL.md](english/SKILL.md) · [README.md](english/README.md) |
 | **french** | اللغة الفرنسية (لغة ثانية) — الصف الثالث الثانوي العام — الجزء الثاني | 3 فصول + نظرة عامة | [SKILL.md](french/SKILL.md) · [README.md](french/README.md) |
 | **geology** | الجيولوجيا والعلوم البيئية — الصف الثالث الثانوي العام — الجزء الثاني | 3 فصول + نظرة عامة | [SKILL.md](geology/SKILL.md) · [README.md](geology/README.md) |
 | **german** | اللغة الألمانية (لغة ثانية) — الصف الثالث الثانوي العام — الجزء الثاني | 3 فصول + نظرة عامة | [SKILL.md](german/SKILL.md) · [README.md](german/README.md) |

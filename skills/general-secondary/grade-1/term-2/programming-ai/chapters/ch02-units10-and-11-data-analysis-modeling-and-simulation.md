@@ -5,7 +5,7 @@
 
 > ملاحظة للمعلم: هذا الفصل يدرس وحدة ch02-units10-and-11-data-analysis-modeling-and-simulation من مادة programming ai للصف 1 الترم الثاني. لا يحتوي على أي محتوى من فصول أخرى أو ترم آخر أو صف آخر.
 
-## أهداف التعلم (مخصصة لهذا الفصل {chap_id})
+## أهداف التعلم (مخصصة لهذا الفصل ch02-units10-and-11-data-analysis-modeling-and-simulation)
 1. إتقان موضوع الوحدة الثانية: أمن المعلومات والشبكات كما يُدرّس حصرياً في هذا الفصل.
 2. تطبيق قواعد هذه الوحدة على حالات عملية من واقع منهج programming ai.
 3. حل الأسئلة المصنفة حسب الصعوبة مع تبرير كل خيار صحيح وخاطئ في هذا الفصل (ch02-units10-and-11-data-analysis-modeling-and-simulation).
@@ -72,7 +72,7 @@
 
 ---
 
-## بنك الأسئلة المتدرج مع الحلول الشاملة — {chap_id}
+## بنك الأسئلة المتدرج مع الحلول الشاملة — ch02-units10-and-11-data-analysis-modeling-and-simulation
 
 تحتوي هذه الوسيلة على أسئلة مخصصة **فقط** لهذا الفصل (ch02-units10-and-11-data-analysis-modeling-and-simulation)، مصنفة حسب مستوى الصعوبة، مع إجابة دقيقة وشرح لكل خيار.
 
@@ -116,17 +116,17 @@
 
 
 
-## ملخص سريع لهذا الفصل فقط ({chap_id})
+## ملخص سريع لهذا الفصل فقط (ch02-units10-and-11-data-analysis-modeling-and-simulation)
 يغطي هذا الفصل (ch02-units10-and-11-data-analysis-modeling-and-simulation) موضوع "أمن المعلومات، تشفير البيانات، وأساسيات شبكات الحاسب" داخل مادة programming ai للصف 1 الترم الثاني في مرحلة الثانوية العامة. يتميز هذا الفصل بأنه:
 - يُدرس وحدة دراسية واحدة فقط (ch02-units10-and-11-data-analysis-modeling-and-simulation) بدون تداخل مع فصول أخرى.
 - يحتوي على أمثلة وتمارين وأسئلة خاصة بهذا الفصل (ch02-units10-and-11-data-analysis-modeling-and-simulation) فقط.
 - محدثًا وفقًا للمنهج الدراسي للعام 2026/2027 في هذا الفصل (ch02-units10-and-11-data-analysis-modeling-and-simulation).
-- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل ({chap_id}).
+- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل (ch02-units10-and-11-data-analysis-modeling-and-simulation).
 
-## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة {chap_id})
+## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة ch02-units10-and-11-data-analysis-modeling-and-simulation)
 - كتاب منهج programming ai للصف 1 — الترم الثاني — الوحدة ch02-units10-and-11-data-analysis-modeling-and-simulation.
-- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل ({chap_id}).
-- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل ({chap_id}) فقط.
+- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل (ch02-units10-and-11-data-analysis-modeling-and-simulation).
+- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل (ch02-units10-and-11-data-analysis-modeling-and-simulation) فقط.
 
 ---
 

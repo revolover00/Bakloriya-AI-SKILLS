@@ -5,7 +5,7 @@
 
 > ملاحظة للمعلم: هذا الفصل يدرس وحدة ch04-alternating-current-circuits-and-resonance من مادة physics advanced للصف 3 الترم الأول. لا يحتوي على أي محتوى من فصول أخرى أو ترم آخر أو صف آخر.
 
-## أهداف التعلم (مخصصة لهذا الفصل {chap_id})
+## أهداف التعلم (مخصصة لهذا الفصل ch04-alternating-current-circuits-and-resonance)
 1. إتقان موضوع الوحدة 3: موضوع متقدم في physics-advanced كما يُدرّس حصرياً في هذا الفصل.
 2. تطبيق قواعد هذه الوحدة على حالات عملية من واقع منهج physics advanced.
 3. حل الأسئلة المصنفة حسب الصعوبة مع تبرير كل خيار صحيح وخاطئ في هذا الفصل (ch04-alternating-current-circuits-and-resonance).
@@ -72,7 +72,7 @@
 
 ---
 
-## بنك الأسئلة المتدرج مع الحلول الشاملة — {chap_id}
+## بنك الأسئلة المتدرج مع الحلول الشاملة — ch04-alternating-current-circuits-and-resonance
 
 تحتوي هذه الوسيلة على أسئلة مخصصة **فقط** لهذا الفصل (ch04-alternating-current-circuits-and-resonance)، مصنفة حسب مستوى الصعوبة، مع إجابة دقيقة وشرح لكل خيار.
 
@@ -116,17 +116,17 @@
 
 
 
-## ملخص سريع لهذا الفصل فقط ({chap_id})
+## ملخص سريع لهذا الفصل فقط (ch04-alternating-current-circuits-and-resonance)
 يغطي هذا الفصل (ch04-alternating-current-circuits-and-resonance) موضوع "محتوى متقدم للوحدة 3 في مادة physics-advanced" داخل مادة physics advanced للصف 3 الترم الأول في مرحلة الثانوية العامة (البكالوريا). يتميز هذا الفصل بأنه:
 - يُدرس وحدة دراسية واحدة فقط (ch04-alternating-current-circuits-and-resonance) بدون تداخل مع فصول أخرى.
 - يحتوي على أمثلة وتمارين وأسئلة خاصة بهذا الفصل (ch04-alternating-current-circuits-and-resonance) فقط.
 - محدثًا وفقًا للمنهج الدراسي للعام 2026/2027 في هذا الفصل (ch04-alternating-current-circuits-and-resonance).
-- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل ({chap_id}).
+- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل (ch04-alternating-current-circuits-and-resonance).
 
-## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة {chap_id})
+## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة ch04-alternating-current-circuits-and-resonance)
 - كتاب منهج physics advanced للصف 3 — الترم الأول — الوحدة ch04-alternating-current-circuits-and-resonance.
-- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل ({chap_id}).
-- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل ({chap_id}) فقط.
+- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل (ch04-alternating-current-circuits-and-resonance).
+- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل (ch04-alternating-current-circuits-and-resonance) فقط.
 
 ---
 

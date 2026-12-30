@@ -5,7 +5,7 @@
 
 > ملاحظة للمعلم: هذا الفصل يدرس وحدة ch03-unit3-shopping-ordering-food-and-holiday-plans من مادة chinese للصف 2 الترم الثاني. لا يحتوي على أي محتوى من فصول أخرى أو ترم آخر أو صف آخر.
 
-## أهداف التعلم (مخصصة لهذا الفصل {chap_id})
+## أهداف التعلم (مخصصة لهذا الفصل ch03-unit3-shopping-ordering-food-and-holiday-plans)
 1. إتقان موضوع 数字和年龄 — Numbers and age كما يُدرّس حصرياً في هذا الفصل.
 2. تطبيق قواعد هذه الوحدة على حالات عملية من واقع منهج chinese.
 3. حل الأسئلة المصنفة حسب الصعوبة مع تبرير كل خيار صحيح وخاطئ في هذا الفصل (ch03-unit3-shopping-ordering-food-and-holiday-plans).
@@ -72,7 +72,7 @@
 
 ---
 
-## بنك الأسئلة المتدرج مع الحلول الشاملة — {chap_id}
+## بنك الأسئلة المتدرج مع الحلول الشاملة — ch03-unit3-shopping-ordering-food-and-holiday-plans
 
 تحتوي هذه الوسيلة على أسئلة مخصصة **فقط** لهذا الفصل (ch03-unit3-shopping-ordering-food-and-holiday-plans)، مصنفة حسب مستوى الصعوبة، مع إجابة دقيقة وشرح لكل خيار.
 
@@ -116,17 +116,17 @@
 
 
 
-## ملخص سريع لهذا الفصل فقط ({chap_id})
+## ملخص سريع لهذا الفصل فقط (ch03-unit3-shopping-ordering-food-and-holiday-plans)
 يغطي هذا الفصل (ch03-unit3-shopping-ordering-food-and-holiday-plans) موضوع "الأرقام، العمر، والحروف الصينية الأساسية بالصينية" داخل مادة chinese للصف 2 الترم الثاني في مرحلة الثانوية العامة (البكالوريا). يتميز هذا الفصل بأنه:
 - يُدرس وحدة دراسية واحدة فقط (ch03-unit3-shopping-ordering-food-and-holiday-plans) بدون تداخل مع فصول أخرى.
 - يحتوي على أمثلة وتمارين وأسئلة خاصة بهذا الفصل (ch03-unit3-shopping-ordering-food-and-holiday-plans) فقط.
 - محدثًا وفقًا للمنهج الدراسي للعام 2026/2027 في هذا الفصل (ch03-unit3-shopping-ordering-food-and-holiday-plans).
-- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل ({chap_id}).
+- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل (ch03-unit3-shopping-ordering-food-and-holiday-plans).
 
-## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة {chap_id})
+## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة ch03-unit3-shopping-ordering-food-and-holiday-plans)
 - كتاب منهج chinese للصف 2 — الترم الثاني — الوحدة ch03-unit3-shopping-ordering-food-and-holiday-plans.
-- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل ({chap_id}).
-- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل ({chap_id}) فقط.
+- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل (ch03-unit3-shopping-ordering-food-and-holiday-plans).
+- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل (ch03-unit3-shopping-ordering-food-and-holiday-plans) فقط.
 
 ---
 

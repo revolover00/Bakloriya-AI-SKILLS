@@ -5,7 +5,7 @@
 
 > ملاحظة للمعلم: هذا الفصل يدرس وحدة ch04-renewable-energy-green-hydrogen-and-biosphere-sustainability من مادة integrated science للصف 1 الترم الثاني. لا يحتوي على أي محتوى من فصول أخرى أو ترم آخر أو صف آخر.
 
-## أهداف التعلم (مخصصة لهذا الفصل {chap_id})
+## أهداف التعلم (مخصصة لهذا الفصل ch04-renewable-energy-green-hydrogen-and-biosphere-sustainability)
 1. إتقان موضوع الوحدة الرابعة: الغلاف الجوي والمناخ كما يُدرّس حصرياً في هذا الفصل.
 2. تطبيق قواعد هذه الوحدة على حالات عملية من واقع منهج integrated science.
 3. حل الأسئلة المصنفة حسب الصعوبة مع تبرير كل خيار صحيح وخاطئ في هذا الفصل (ch04-renewable-energy-green-hydrogen-and-biosphere-sustainability).
@@ -72,7 +72,7 @@
 
 ---
 
-## بنك الأسئلة المتدرج مع الحلول الشاملة — {chap_id}
+## بنك الأسئلة المتدرج مع الحلول الشاملة — ch04-renewable-energy-green-hydrogen-and-biosphere-sustainability
 
 تحتوي هذه الوسيلة على أسئلة مخصصة **فقط** لهذا الفصل (ch04-renewable-energy-green-hydrogen-and-biosphere-sustainability)، مصنفة حسب مستوى الصعوبة، مع إجابة دقيقة وشرح لكل خيار.
 
@@ -116,17 +116,17 @@
 
 
 
-## ملخص سريع لهذا الفصل فقط ({chap_id})
+## ملخص سريع لهذا الفصل فقط (ch04-renewable-energy-green-hydrogen-and-biosphere-sustainability)
 يغطي هذا الفصل (ch04-renewable-energy-green-hydrogen-and-biosphere-sustainability) موضوع "طبقات الغلاف الجوي، عناصر المناخ، والتغيرات المناخية" داخل مادة integrated science للصف 1 الترم الثاني في مرحلة الثانوية العامة (البكالوريا). يتميز هذا الفصل بأنه:
 - يُدرس وحدة دراسية واحدة فقط (ch04-renewable-energy-green-hydrogen-and-biosphere-sustainability) بدون تداخل مع فصول أخرى.
 - يحتوي على أمثلة وتمارين وأسئلة خاصة بهذا الفصل (ch04-renewable-energy-green-hydrogen-and-biosphere-sustainability) فقط.
 - محدثًا وفقًا للمنهج الدراسي للعام 2026/2027 في هذا الفصل (ch04-renewable-energy-green-hydrogen-and-biosphere-sustainability).
-- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل ({chap_id}).
+- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل (ch04-renewable-energy-green-hydrogen-and-biosphere-sustainability).
 
-## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة {chap_id})
+## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة ch04-renewable-energy-green-hydrogen-and-biosphere-sustainability)
 - كتاب منهج integrated science للصف 1 — الترم الثاني — الوحدة ch04-renewable-energy-green-hydrogen-and-biosphere-sustainability.
-- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل ({chap_id}).
-- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل ({chap_id}) فقط.
+- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل (ch04-renewable-energy-green-hydrogen-and-biosphere-sustainability).
+- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل (ch04-renewable-energy-green-hydrogen-and-biosphere-sustainability) فقط.
 
 ---
 

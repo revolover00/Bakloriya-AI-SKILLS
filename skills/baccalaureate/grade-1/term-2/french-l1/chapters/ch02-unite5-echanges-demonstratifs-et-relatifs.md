@@ -5,7 +5,7 @@
 
 > ملاحظة للمعلم: هذا الفصل يدرس وحدة ch02-unite5-echanges-demonstratifs-et-relatifs من مادة french l1 للصف 1 الترم الثاني. لا يحتوي على أي محتوى من فصول أخرى أو ترم آخر أو صف آخر.
 
-## أهداف التعلم (مخصصة لهذا الفصل {chap_id})
+## أهداف التعلم (مخصصة لهذا الفصل ch02-unite5-echanges-demonstratifs-et-relatifs)
 1. إتقان موضوع Unité 2: Sports et manifestations كما يُدرّس حصرياً في هذا الفصل.
 2. تطبيق قواعد هذه الوحدة على حالات عملية من واقع منهج french l1.
 3. حل الأسئلة المصنفة حسب الصعوبة مع تبرير كل خيار صحيح وخاطئ في هذا الفصل (ch02-unite5-echanges-demonstratifs-et-relatifs).
@@ -72,7 +72,7 @@
 
 ---
 
-## بنك الأسئلة المتدرج مع الحلول الشاملة — {chap_id}
+## بنك الأسئلة المتدرج مع الحلول الشاملة — ch02-unite5-echanges-demonstratifs-et-relatifs
 
 تحتوي هذه الوسيلة على أسئلة مخصصة **فقط** لهذا الفصل (ch02-unite5-echanges-demonstratifs-et-relatifs)، مصنفة حسب مستوى الصعوبة، مع إجابة دقيقة وشرح لكل خيار.
 
@@ -116,17 +116,17 @@
 
 
 
-## ملخص سريع لهذا الفصل فقط ({chap_id})
+## ملخص سريع لهذا الفصل فقط (ch02-unite5-echanges-demonstratifs-et-relatifs)
 يغطي هذا الفصل (ch02-unite5-echanges-demonstratifs-et-relatifs) موضوع "الرياضة، المناسبات، وتعبير عن الآراء بالفرنسية" داخل مادة french l1 للصف 1 الترم الثاني في مرحلة الثانوية العامة (البكالوريا). يتميز هذا الفصل بأنه:
 - يُدرس وحدة دراسية واحدة فقط (ch02-unite5-echanges-demonstratifs-et-relatifs) بدون تداخل مع فصول أخرى.
 - يحتوي على أمثلة وتمارين وأسئلة خاصة بهذا الفصل (ch02-unite5-echanges-demonstratifs-et-relatifs) فقط.
 - محدثًا وفقًا للمنهج الدراسي للعام 2026/2027 في هذا الفصل (ch02-unite5-echanges-demonstratifs-et-relatifs).
-- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل ({chap_id}).
+- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل (ch02-unite5-echanges-demonstratifs-et-relatifs).
 
-## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة {chap_id})
+## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة ch02-unite5-echanges-demonstratifs-et-relatifs)
 - كتاب منهج french l1 للصف 1 — الترم الثاني — الوحدة ch02-unite5-echanges-demonstratifs-et-relatifs.
-- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل ({chap_id}).
-- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل ({chap_id}) فقط.
+- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل (ch02-unite5-echanges-demonstratifs-et-relatifs).
+- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل (ch02-unite5-echanges-demonstratifs-et-relatifs) فقط.
 
 ---
 
