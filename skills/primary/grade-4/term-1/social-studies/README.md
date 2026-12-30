@@ -1,27 +1,29 @@
 # الدراسات الاجتماعية — الصف الرابع الابتدائي — الفصل الدراسي الأول
 
-> **حالة:** قالب هيكلي فقط — لا يوجد محتوى منقول من الكتاب المدرسي الرسمي في هذا المجمع؛ راجع `refs/OFFICIAL-BOOKS-INDEX.md` للطبعة الرسمية ٢٠٢٦/٢٠٢٧.
+> **حالة المحتوى:** مبني على فهرس الكتاب الرسمي (عناوين وأرقام صفحات كما وردت فيه)؛ أما الشرح والأنشطة والأمثلة والأسئلة فلم تُنقل من الكتاب.
+> الكتاب: **الدراسات الاجتماعية** — الصف الرابع الابتدائي — الفصل الدراسي الأول — العام الدراسي ٢٠٢٦/٢٠٢٧ — 114 صفحة — [الرابط الرسمي (خادم الوزارة)](https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Social_studies_prim4_t1.pdf).
 
----
+دليل الوصول إلى مهارة هذه المادة. الشرح التفصيلي وبنك الأسئلة لم يُنقلا من الكتاب الرسمي بعد.
 
-## برومبت التفعيل الفوري (انسخ والصق في أي ذكاء اصطناعي)
+## الملفات المرجعية
+
+| الملف | الحالة |
+|---|---|
+| [SKILL.md](SKILL.md) | فهرس المهارة — محدّث 2026-12-30 |
+| [glossary.md](glossary.md) | مسرد — راجع حالته داخل الملف |
+| [patterns.md](patterns.md) | أنماط الأسئلة — راجع حالته داخل الملف |
+| [cheatsheet.md](cheatsheet.md) | خريطة سريعة |
+| [chapters/ch00-overview.md](chapters/ch00-overview.md) | خريطة الكتاب من فهرسه الرسمي |
+| [chapters/ch01-unit-1-directions-draw-steps.md](chapters/ch01-unit-1-directions-draw-steps.md) | الوحدة الأولى: اتجاهاتنا ترسم خطواتنا (ص 8) |
+| [chapters/ch02-unit-2-our-city-daily-life.md](chapters/ch02-unit-2-our-city-daily-life.md) | الوحدة الثانية: مدينتنا وحياتنا اليومية (ص 38) |
+| [chapters/ch03-unit-3-our-homeland-egypt.md](chapters/ch03-unit-3-our-homeland-egypt.md) | الوحدة الثالثة: مصر وطننا (ص 70) |
+
+## برومبت التفعيل (انسخ والصق في أي ذكاء اصطناعي)
 
 ```text
 أنت معلمي الخبير في الدراسات الاجتماعية — الصف الرابع الابتدائي — الفصل الدراسي الأول.
-اقرأ دليل التوجيه الرئيسي للمستودع من الرابط التالي لتصل تلقائيًا إلى مهارة المادة وفصولها:
+اقرأ دليل التوجيه الرئيسي للمستودع من الرابط التالي:
 https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/AGENTS.md
-
-اشرح لي الدروس خطوة بخطوة، واختبرني بأسئلة متدرجة (سهل، متوسط، متقدم) مع تعليل سبب صحة الإجابة وسبب خطأ باقي الاختيارات.
+ثم افتح مهارة هذه المادة من: skills/primary/grade-4/term-1/social-studies/
+التزم بأن الكتاب الرسمي هو المصدر الوحيد، ولا تُجب بمعلومة لا تجدها فيه.
 ```
-
----
-
-## محتويات المهارة والفصول الدراسية
-- [فهرس المهارة (`SKILL.md`)](SKILL.md)
-- [قاموس المصطلحات (`glossary.md`)](glossary.md)
-- [أنماط الأسئلة (`patterns.md`)](patterns.md)
-- [الملخص السريع (`cheatsheet.md`)](cheatsheet.md)
-- [خريطة المنهج (`chapters/ch00-overview.md`)](chapters/ch00-overview.md)
-- [الوحدة الأولى: المفاهيم والقواعد التأسيسية (social-studies — الفصل الدراسي الأول) (`chapters/ch01-unit1-foundations-and-concepts.md`)](chapters/ch01-unit1-foundations-and-concepts.md)
-- [الوحدة الثانية: القوانين والتطبيقات والتحليل (social-studies — الفصل الدراسي الأول) (`chapters/ch02-unit2-applications-and-laws.md`)](chapters/ch02-unit2-applications-and-laws.md)
-- [الوحدة الثالثة: المسائل المتقدمة والتدريبات الشاملة (social-studies — الفصل الدراسي الأول) (`chapters/ch03-unit3-advanced-problems-and-exam-bank.md`)](chapters/ch03-unit3-advanced-problems-and-exam-bank.md)

@@ -1,22 +1,26 @@
 ---
 name: primary-grade-4-term-1-english
-description: "Egyptian Primary grade-4 term-1 اللغة الإنجليزية (Connect) curriculum skill."
+description: "Egyptian Primary grade-4 term-1 English skill grounded in the official Ministry 2026/2027 student book (produced with the British Council)."
 ---
 
-# اللغة الإنجليزية (Connect) — الصف الرابع الابتدائي — الفصل الدراسي الأول
+# English — الصف الرابع الابتدائي — الفصل الدراسي الأول
 
-> **حالة:** قالب هيكلي فقط — لا يوجد محتوى منقول من الكتاب المدرسي الرسمي لهذه المادة في هذا المجمع؛ لا تُعتمد أي معلومة من هذا الملف حتى يُنقل المحتوى يدويًا من الطبعة الرسمية ٢٠٢٦/٢٠٢٧ (انظر `refs/OFFICIAL-BOOKS-INDEX.md`).
+> **حالة المحتوى:** مبني على فهرس الكتاب الرسمي (عناوين وأرقام صفحات كما وردت فيه)؛ أما الشرح والأنشطة والأمثلة والأسئلة فلم تُنقل من الكتاب.
+> الكتاب: **English — Primary 4 — Term 1** — Primary 4 — Term 1 (Ministry of Education and Technical Education) — العام الدراسي ٢٠٢٦/٢٠٢٧ — 121 صفحة — [الرابط الرسمي (خادم الوزارة)](https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/English_language_prim4_t1.pdf).
 
----
+مهارة توجيه تشير إلى الكتاب المدرسي الرسمي بصفته المصدر الوحيد المعتمد. الشرح والأسئلة والإجابات **لم تُنقل من الكتاب بعد**.
 
 ## الملفات المرجعية وفهرس الفصول
 
-| الملف | الوصف | الرابط |
-|---|---|---|
-| **قاموس المصطلحات** | التعريفات والقوانين والمصطلحات المقررة | [glossary.md](glossary.md) |
-| **أنماط الأسئلة** | الأنماط الامتحانية المتكررة ومفاتيح الحل | [patterns.md](patterns.md) |
-| **الملخص السريع** | مراجعة ليلة الامتحان والقوانين والقواعد الذهبية | [cheatsheet.md](cheatsheet.md) |
-| **ch00** | نظرة عامة وخريطة المنهج | [chapters/ch00-overview.md](chapters/ch00-overview.md) |
-| **ch01** | الوحدة الأولى: المفاهيم والقواعد التأسيسية (english — الفصل الدراسي الأول) | [chapters/ch01-unit1-foundations-and-concepts.md](chapters/ch01-unit1-foundations-and-concepts.md) |
-| **ch02** | الوحدة الثانية: القوانين والتطبيقات والتحليل (english — الفصل الدراسي الأول) | [chapters/ch02-unit2-applications-and-laws.md](chapters/ch02-unit2-applications-and-laws.md) |
-| **ch03** | الوحدة الثالثة: المسائل المتقدمة والتدريبات الشاملة (english — الفصل الدراسي الأول) | [chapters/ch03-unit3-advanced-problems-and-exam-bank.md](chapters/ch03-unit3-advanced-problems-and-exam-bank.md) |
+| الملف | الحالة |
+|---|---|
+| [glossary.md](glossary.md) | مسرد — راجع حالته داخل الملف |
+| [patterns.md](patterns.md) | أنماط الأسئلة — راجع حالته داخل الملف |
+| [cheatsheet.md](cheatsheet.md) | خريطة سريعة |
+| [chapters/ch00-overview.md](chapters/ch00-overview.md) | خريطة الكتاب من فهرسه الرسمي |
+| [chapters/ch01-unit-1-the-five-senses.md](chapters/ch01-unit-1-the-five-senses.md) | Unit 1: The Five Senses — ص 7 |
+| [chapters/ch02-unit-2-my-community.md](chapters/ch02-unit-2-my-community.md) | Unit 2: My Community — ص 23 |
+| [chapters/ch03-unit-3-animals-in-our-world.md](chapters/ch03-unit-3-animals-in-our-world.md) | Unit 3: Animals in Our World — ص 39 |
+| [chapters/ch04-unit-4-egypt-my-homeland.md](chapters/ch04-unit-4-egypt-my-homeland.md) | Unit 4: Egypt — My Homeland — ص 61 |
+| [chapters/ch05-unit-5-a-day-at-work.md](chapters/ch05-unit-5-a-day-at-work.md) | Unit 5: A Day at Work — ص 79 |
+| [chapters/ch06-unit-6-the-hundred-dresses.md](chapters/ch06-unit-6-the-hundred-dresses.md) | Unit 6: The Hundred Dresses (Eleanor Estes) — ص 95 |
