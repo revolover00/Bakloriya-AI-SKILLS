@@ -11,6 +11,24 @@ source: كتاب الفيزياء — الصف الثاني الثانوي (ال
 
 > ملاحظة توثيق: الصفحة المحذوفة (PDF p.91) تحوي غالبًا صفحة «تمرين/بأسلوب الامتحان» للدرس 6‑2 ويتعذر استخراجها محليًا — راجع «تعذر الاستخراج محليًا» آخر هذا الفصل.
 
+<figure style="margin:16px auto;text-align:center;max-width:520px">
+<svg width="440" height="220" viewBox="0 0 440 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="لوحان متوازيان">
+<rect x="70" y="40" width="14" height="140" fill="#c33"/>
+<rect x="356" y="40" width="14" height="140" fill="#36c"/>
+<text x="60" y="112" font-size="16" fill="#c33">+</text>
+<text x="376" y="112" font-size="16" fill="#36c">−</text>
+<g stroke="#555" stroke-width="1.6">
+<line x1="95" y1="65" x2="345" y2="65" marker-end="url(#arr)"/>
+<line x1="95" y1="95" x2="345" y2="95" marker-end="url(#arr)"/>
+<line x1="95" y1="125" x2="345" y2="125" marker-end="url(#arr)"/>
+<line x1="95" y1="155" x2="345" y2="155" marker-end="url(#arr)"/>
+</g>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#555"/></marker></defs>
+<text x="130" y="205" font-size="12" fill="#333">مجال منتظم E بين لوحين متوازيين — E = V/d (من اللوح الموجب ← السالب)</text>
+</svg>
+<figcaption>شكل (2‑i): نموذج مبسط لخطوط مجال بين لوحين متوازيين مشحونين — ليست من رسومات الكتاب.</figcaption>
+</figure>
+
 ## الدرس 1‑2 — قانون كولوم
 
 ### سؤال الدرس

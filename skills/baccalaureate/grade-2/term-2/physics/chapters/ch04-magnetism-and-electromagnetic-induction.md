@@ -9,6 +9,22 @@ source: كتاب الفيزياء — الصف الثاني الثانوي (ال
 
 > يُغطّي هذا الفصل الدروس: **1‑4 المجال المغناطيسي الناتج عن تيار كهربي، 2‑4 القوة المغناطيسية المؤثرة على موصل يحمل تيارًا، 3‑4 حركة الجسيمات المشحونة في مجال مغناطيسي منتظم، 4‑4 الحث الكهرومغناطيسي وقانون فاراداي للحث، 5‑4 الحث الذاتي.**
 
+<figure style="margin:16px auto;text-align:center;max-width:520px">
+<svg width="460" height="230" viewBox="0 0 460 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="الحث الكهرومغناطيسي">
+<rect x="60" y="60" width="120" height="90" fill="none" stroke="#333" stroke-width="2.5"/>
+<path d="M 75 78 q 15 22 0 45 q -15 22 0 45" fill="none" stroke="#333" stroke-width="1.6"/>
+<path d="M 105 78 q 15 22 0 45" fill="none" stroke="#333" stroke-width="1.6"/>
+<path d="M 135 78 q 15 22 0 45" fill="none" stroke="#333" stroke-width="1.6"/>
+<text x="95" y="200" font-size="12" fill="#333">ملف (coil) عدد لفاته N</text>
+<rect x="270" y="95" width="120" height="32" fill="#bbb" stroke="#333"/>
+<polygon points="270,111 230,111 240,101 240,121" fill="#999"/>
+<text x="272" y="115" font-size="11" fill="#000">مغناطيس</text>
+<text x="300" y="145" font-size="11" fill="#333">يتحرك ←→</text>
+<text x="38" y="40" font-size="12" fill="#0a6">ΔΦ_B ≠ 0 ⇒ ε = −N ΔΦ_B / Δt</text>
+</svg>
+<figcaption>شكل (4‑i): ملف يتولد فيه EMF عند تحرك المغناطيس بالقرب منه — ε = −NΔΦ/Δt وقاعدة لنز (مخطط مبسط، ليس من رسومات الكتاب).</figcaption>
+</figure>
+
 ## الدرس 1‑4 — المجال المغناطيسي الناتج عن تيار كهربي
 
 ### سؤال الدرس

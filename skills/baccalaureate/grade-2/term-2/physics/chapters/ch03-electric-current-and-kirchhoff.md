@@ -9,6 +9,23 @@ source: كتاب الفيزياء — الصف الثاني الثانوي (ال
 
 > يُغطّي هذا الفصل درسين: **1‑3 الأميتر والفولتميتر، 2‑3 قانونا كيرشوف.**
 
+<figure style="margin:16px auto;text-align:center;max-width:540px">
+<svg width="500" height="230" viewBox="0 0 500 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="دائرة كيرشوف">
+<rect x="30" y="40" width="440" height="150" fill="none" stroke="#333" stroke-width="2" rx="6"/>
+<line x1="110" y1="40" x2="110" y2="-6" stroke="#333" stroke-width="2"/>
+<line x1="90" y1="-6" x2="130" y2="-6" stroke="#c33" stroke-width="3"/>
+<line x1="98" y1="-14" x2="122" y2="-14" stroke="#c33" stroke-width="1.4"/>
+<text x="86" y="-22" font-size="12" fill="#c33">ε (بطارية)</text>
+<path d="M 150 40 q 12 20 0 40 q -12 20 0 40 q 12 20 0 40" fill="none" stroke="#333" stroke-width="2"/>
+<text x="158" y="128" font-size="12" fill="#333">R (مقاومة)</text>
+<circle cx="330" cy="40" r="4" fill="#333"/>
+<circle cx="330" cy="190" r="4" fill="#333"/>
+<text x="342" y="44" font-size="12" fill="#333">وصلة a</text>
+<text x="348" y="216" font-size="11" fill="#555">قانون كيرشوف: Σ I_in = Σ I_out عند كل وصلة ؛ Σ ε = Σ RI حول كل حلقة</text>
+</svg>
+<figcaption>شكل (3‑i): دائرة بسيطة لتوضيح كيرشوف — مقاومة واحدة فوق بطارية واحدة (مخطط مبسط، ليس من رسومات الكتاب).</figcaption>
+</figure>
+
 ## الدرس 1‑3 — الأميتر والفولتميتر
 
 ### سؤال الدرس

@@ -9,6 +9,21 @@ source: كتاب الفيزياء — الصف الثاني الثانوي (ال
 
 > يُغطّي هذا الفصل الدروس: **1‑5 الطبيعة الجسيمية للضوء (التأثير الكهروضوئي), 2‑5 الأشعة السينية, 3‑5 موجات المادة (موجات دي برولي).**
 
+<figure style="margin:16px auto;text-align:center;max-width:520px">
+<svg width="460" height="240" viewBox="0 0 460 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="K_o مقابل التردد">
+<line x1="60" y1="200" x2="430" y2="200" stroke="#333" stroke-width="2"/>
+<line x1="60" y1="200" x2="60" y2="20" stroke="#333" stroke-width="2"/>
+<text x="440" y="204" font-size="13" fill="#333">ν</text>
+<text x="36" y="18" font-size="13" fill="#333">K_o</text>
+<line x1="150" y1="200" x2="400" y2="40" stroke="#a30" stroke-width="2.5"/>
+<line x1="60" y1="200" x2="150" y2="200" stroke="#a30" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="140" y="222" font-size="12" fill="#a30">ν₀ (تردد العتبة)</text>
+<text x="250" y="120" font-size="12" fill="#a30">الميل = h</text>
+<text x="70" y="160" font-size="11" fill="#555">التقاطع الرأسي = −Φ</text>
+</svg>
+<figcaption>شكل (5‑i): الخط البياني K_o ضد ν للمؤثر الكهروضوئي — الميل ثابت h، والتقاطع الأفقي تردد العتبة ν₀ (تمثيل مبسط، ليس من رسومات الكتاب).</figcaption>
+</figure>
+
 ## الدرس 1‑5 — الطبيعة الجسيمية للضوء (التأثير الكهروضوئي)
 
 ### سؤال الدرس
