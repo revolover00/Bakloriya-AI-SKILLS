@@ -1,23 +1,48 @@
 ---
 name: baccalaureate-grade2-term1-chemistry
-description: "Egyptian Baccalaureate Grade 2 Part 1 Chemistry (146 pp., 26 Lessons across Ch 1 States of Matter [1-1 to 1-13] and Ch 2 Change & Equilibrium in Matter [2-1 to 2-13])."
+description: "Egyptian Baccalaureate — Grade 2 — Term 1 (نظام البكالوريا المصرية — الصف الثاني بكالوريا — الفصل الدراسي الأول) Chemistry curriculum in Arabic. Covers Part 1: States of Matter (حالات المادة) and Change & Equilibrium (التغير والاتزان). Use when teaching, explaining, quizzing, or solving problems on gases, solutions, thermochemistry, electrochemistry, kinetics, and ionic equilibrium."
 ---
 
-# الكيمياء — الصف الثاني بكالوريا — الجزء الأول
+<!-- argument-hint: [سؤال، مسألة، اسم درس، أو رقم فصل ch00..ch04] -->
 
-مهارة تعليمية ومرجعية شاملة تغطي **الجزء الأول من كتاب الكيمياء للصف الثاني بكالوريا (١٤٦ صفحة — ٢٦ درسًا في الفصلين الأول والثاني)** لمسار الهندسة وعلوم الحاسب.
+# الكيمياء — نظام البكالوريا المصرية — الصف الثاني بكالوريا (الفصل الدراسي الأول / الترم الأول)
+
+مهارة تعليمية ومرجعية متكاملة تغطي المنهج المصري المقرر للجزء الأول من الكيمياء (فصولان، 52 درسًا). تضم التعريفات العلمية، القوانين والحسابات، الأمثلة المحلولة خطوة بخطوة، أنماط الاختيار من متعدد، وأسئلة التدريب.
+
+> **المصدر:** كتاب الطالب الكيمياء — الجزء الأول (تانية بكالوريا 2027)، من المكتبة الإلكترونية لوزارة التربية والتعليم.
 
 ---
 
-## الملفات المرجعية وفهرس الفصول
+## وضع المعلم الذكي (AI Teacher Protocol)
+
+1. **التوجيه الذكي قبل الإجابة:** حدد موضوع السؤال من الفهرس، واقرأ ملف الفصل المقابل أو المساندة قبل صياغة الشرح.
+2. **أسلوب الشرح:** ابدأ بـ«الفكرة التأسيسية»، ثم «التعريف/القانون»، ثم مثال محلول، ثم تنبيه على فخ امتحاني.
+3. **حل المسائل:** طبّق «بروتوكول الحل العام» بالترتيب دون تقريب مبكر.
+4. **تصحيح الأخطاء:** شخّص من «الأخطاء الشائعة».
+
+## بروتوكول الحل العام
+1. استخراج المعطيات والوحدات. 2. تحديد المعادلة/القانون. 3. التعويض بالوحدات الصحيحة. 4. التبسيط. 5. التحقق من وحدة الناتج ومنطقيته.
+
+## الأخطاء الشائعة
+- **الغازات:** نسيان تحويل الوحدات (°م → كلفن، مل → لتر).
+- **المحاليل:** خطأ في حساب التركيز أو المولارية.
+- **الاتزان:** نسيان ثابت الاتزان $K$ وعدم كتابة تعبير $K$ بالشكل الصحيح.
+- **الحرارة:** خطأ في إشارة $\Delta H$ (طارد/ممتص).
+
+## فهرس الفصول
+
+| الفصل | الموضوع | الملف |
+|---|---|---|
+| **ch00** | نظرة عامة وخريطة المنهج | [chapters/ch00-overview.md](chapters/ch00-overview.md) |
+| **ch01** | الفصل 1: حالات المادة والغازات (1-1..1-13) | [chapters/ch01-states-of-matter-and-gases.md](chapters/ch01-states-of-matter-and-gases.md) |
+| **ch02** | الفصل 2: المحاليل والخواص الجماعية والبلورات (2-1..2-13) | [chapters/ch02-solutions-colligative-and-crystals.md](chapters/ch02-solutions-colligative-and-crystals.md) |
+| **ch03** | الفصل 2: الكيمياء الحرارية والكهروكيمياء (2-1..2-13) | [chapters/ch03-thermochemistry-and-electrochemistry.md](chapters/ch03-thermochemistry-and-electrochemistry.md) |
+| **ch04** | الفصل 2: السرعة الكيميائية والاتزان الأيونات (2-1..2-13) | [chapters/ch04-kinetics-and-chemical-ionic-equilibrium.md](chapters/ch04-kinetics-and-chemical-ionic-equilibrium.md) |
+
+## الملفات المرجعية
 
 | الملف | الوصف | الرابط |
 |---|---|---|
-| **قاموس المصطلحات** | التعريفات والقوانين والمصطلحات المقررة | [glossary.md](glossary.md) |
-| **أنماط الأسئلة** | الأنماط الامتحانية المتكررة ومفاتيح الحل | [patterns.md](patterns.md) |
-| **الملخص السريع** | مراجعة ليلة الامتحان والقوانين والقواعد الذهبية | [cheatsheet.md](cheatsheet.md) |
-| **ch00** | نظرة عامة وخريطة المنهج | [chapters/ch00-overview.md](chapters/ch00-overview.md) |
-| **ch01** | الفصل الأول (ج١): تغيرات الحالة ومخطط الطور وقوانين الغازات (الدروس 1-1 إلى 1-7) | [chapters/ch01-states-of-matter-and-gases.md](chapters/ch01-states-of-matter-and-gases.md) |
-| **ch02** | الفصل الأول (ج٢): المحاليل والخواص الجمعية والغرويات والبلورات (الدروس 1-8 إلى 1-13) | [chapters/ch02-solutions-colligative-and-crystals.md](chapters/ch02-solutions-colligative-and-crystals.md) |
-| **ch03** | الفصل الثاني (ج١): الكيمياء الحرارية وقانون هس والكيمياء الكهربية (الدروس 2-1 إلى 2-6) | [chapters/ch03-thermochemistry-and-electrochemistry.md](chapters/ch03-thermochemistry-and-electrochemistry.md) |
-| **ch04** | الفصل الثاني (ج٢): سرعة التفاعل والاتزان الكيميائي والأيوني وحاصل الإذابة (الدروس 2-7 إلى 2-13) | [chapters/ch04-kinetics-and-chemical-ionic-equilibrium.md](chapters/ch04-kinetics-and-chemical-ionic-equilibrium.md) |
+| **قاموس المصطلحات** | التعريفات العلمية المقررة | [glossary.md](glossary.md) |
+| **أنماط الأسئلة** | الأنماط الامتحانية ومفاتيح الحل | [patterns.md](patterns.md) |
+| **الملخص السريع** | مراجعة ليلة الامتحان والقوانين الذهبية | [cheatsheet.md](cheatsheet.md) |

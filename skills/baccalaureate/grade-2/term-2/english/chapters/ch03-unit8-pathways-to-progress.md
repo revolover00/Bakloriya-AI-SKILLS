@@ -1,103 +1,108 @@
-# الوحدة ٨: مسارات التقدم — الثانوية العامة (البكالوريا) 2 — الترم الثاني
+# الفصل 3 — Unit 8: Pathways to Progress
 
-مادة: **english** | المرحلة: **الثانوية العامة (البكالوريا)** | الصف: **2** | الترم: **الثاني**
-الفصل: **ch03-unit8-pathways-to-progress** (محتوى إنجليزي فعلي ومخصص لهذا الفصل فقط — لا تكرار)
+## نظرة عامة
+يغطي هذا الفصل **الوحدة الثامنة** من منهج اللغة الإنجليزية لتانية بكالوريا (الترم الثاني): **مسارات التقدم**. التركيز على مفاهيم التقدم، المهن، الإنجاز، والتغلب على العقبات.
 
-> ملاحظة للمعلم: هذا الفصل يدرس وحدة ch03-unit8-pathways-to-progress من مادة english للصف 2 الترم الثاني. لا يحتوي على أي محتوى من فصول أخرى أو ترم آخر أو صف آخر.
-
-## أهداف التعلم (مخصصة لهذا الفصل ch03-unit8-pathways-to-progress)
-1. إتقان موضوع نص قراءة عن المسارات المهنية والتقدم الوظيفي، مفردات العمل والدراسة، قاعدة المبني للمجهول في الأزمنة المختلفة Passive Voice All Tenses كما يُدرّس حصرياً في هذا الفصل.
-2. تطبيق القاعدة أو المهارة على حالات عملية من واقع منهج english.
-3. حل الأسئلة المصنفة حسب الصعوبة مع تبرير كل خيار صحيح وخاطئ في هذا الفصل (ch03-unit8-pathways-to-progress).
-4. ربط المحتوى بالتطبيقات الحياتية للعام الدراسي 2026/2027 في هذا الفصل (ch03-unit8-pathways-to-progress).
+**CONCEPT 8: Identity Across Time** — التقدم الحقيقي يبني هوية متكاملة تتطور عبر الزمن.
 
 ---
 
-## القسم الأول: فهم المقروء والمفردات — ch03-unit8-pathways-to-progress
+## المفردات الرئيسية (Key Vocabulary)
 
-يقدم هذا القسم أوليات ومفاهيم فهم المقروء وبناء المفردات الإنجليزية وتطوير مهارات القراءة للطلبة في الثانوية العامة (البكالوريا) 2 الترم الثاني. يُعرض المحتوى بشكل تسلسلي من التعريف البسيط إلى التفصيل المتعمق، وكل مثال وشرح مرتبط **فقط** بوحدة هذا الفصل (ch03-unit8-pathways-to-progress) ومادة english لهذا الصف وهذا الترم.
+| الكلمة | جزء الكلام | المعنى | المترادفات | المضادات |
+|---|---|---|---|---|
+| pathway | اسم | مسار | path, route | obstacle, barrier |
+| progress | اسم/فعل | تقدم / يتقدم | advance, development | stagnation, decline |
+| career | اسم | مهنة | profession, job | unemployment, idleness |
+| achieve | فعل | يحقق | attain, accomplish | fail, miss |
+| milestone | اسم | محطة / إنجاز | landmark, achievement | setback, failure |
+| obstacle | اسم | عقبة | barrier, hurdle | bridge, opening |
+| overcome | فعل | يتغلب على | defeat, conquer | surrender, yield |
+| dedication | اسم | تفانٍ | devotion, commitment | neglect, apathy |
+| compete | فعل | يتنافس | vie, contest | cooperate, collaborate |
+| adapt | فعل | يتكيف | adjust, modify | resist, reject |
 
-**نص القراءة:**
-نص قراءة عن نص قراءة عن المسارات المهنية والتقدم الوظيفي، مفردات العمل والدراسة، قاعدة المبني للمجهول في الأزمنة المختلفة Passive Voice All Tenses يتوافق مع وحدة الوحدة ٨: مسارات التقدم من منهج english. يتضمن النص مفردات جديدة وأسئلة فهم مقروء.
+**عبارات (Phrases):**
+- **pathways to progress** — مسارات التقدم
+- **overcome obstacles** — يتغلب على العقبات
+- **achieve your goals** — يحقق أهدافك
 
-**المفردات الرئيسية:**
-- مفردات أساسية مرتبطة بـ نص قراءة عن المسارات المهنية والتقدم الوظيفي، مفردات العمل والدراسة، قاعدة المبني للمجهول في الأزمنة المختلفة Passive Voice All Tenses وتُستخدم في النص والتمارين.
-- معانٍ عربية لكل مفردة إنجليزية مع مثال على استخدامها في جملة.
-
-**القاعدة النحوية المصاحبة:** قاعدة إنجليزية مرتبطة بموضوع القراءة تُطبق على الجمل الواردة في النص.
-
-## القسم الثاني: التطبيقات والتمارين — ch03-unit8-pathways-to-progress
-
-في هذا القسم، يُطبّق الطالب ما تعلمه في القسم الأول على مواقف وحالات عملية من واقع منهج english للصف 2 الترم الثاني. يتم التركيز على التطبيق الحقيقي وليس الحفظ الآلي.
-
-**الخطوات التطبيقية:**
-1. تحديد المشكلة أو الموقف المرتبط بـ نص قراءة عن المسارات المهنية والتقدم الوظيفي، مفردات العمل والدراسة، قاعدة المبني للمجهول في الأزمنة المختلفة Passive Voice All Tenses.
-2. اختيار القاعدة أو المهارة المناسبة من محتوى هذا الفصل (ch03-unit8-pathways-to-progress) فقط.
-3. تنفيذ التمرين خطوة بخطوة مع الاستعانة بالأمثلة الواردة.
-4. التحقق من الإجابة ومقارنتها بالتوقعات التعليمية للوحدة.
-
-**تمارين تطبيقية مخصصة لهذا الفصل:**
-- تمرين 1: تطبيق مباشر على أول مفهوم من نص قراءة عن المسارات المهنية والتقدم الوظيفي، مفردات العمل والدراسة، قاعدة المبني للمجهول في الأزمنة المختلفة Passive Voice All Tenses.
-- تمرين 2: تطبيق متوسط الصعوبة يدمج بين مفهومين من هذه الوحدة.
-- تمرين 3: تطبيق صعب يستدعي التفكير النقدي والحل المتعدد الخطوات، جميعها ضمن حدود هذا الفصل فقط.
-
-## بنك الأسئلة المتدرج مع الحلول الشاملة — ch03-unit8-pathways-to-progress
-
-تحتوي هذه الوسيلة على أسئلة مخصصة **فقط** لهذا الفصل (ch03-unit8-pathways-to-progress)، مصنفة حسب مستوى الصعوبة، مع إجابة دقيقة وشرح لكل خيار.
-
-#### [[سهل]] السؤال 1 (النسخة 1)
-Choose the main idea of the reading passage about نص قراءة عن المسارات المهنية والتقدم الوظيفي، مفردات العمل والدراسة، قاعدة المبني للمجهول في الأزمنة المختلفة Passive Voice All Tenses. (المربع 3) — النسخة 1
-   أ) The passage is about sports only. (النسخة 1)
-   ب) The passage discusses الوحدة ٨: مسارات التقدم and related vocabulary. (النسخة 1)
-   ج) The passage is a poem about nature. (النسخة 1)
-   د) The passage is a recipe. (النسخة 1)
-
-- **الإجابة الصحيحة:** **ب) The passage discusses الوحدة ٨: مسارات التقدم and related vocabulary. (النسخة 1)**
-- **لماذا صحيحة؟** The main idea matches the unit topic and vocabulary presented in the passage. (النسخة 1)
-- **لماذا الخيارات الأخرى خاطئة؟** أ) sports only — غير محدد في النص. ج) قصيدة عن الطبيعة — النص نثري Informative. د) وصفة طبخ — غير واردة. (النسخة 1)
-- **الحل خطوة بخطوة:** Step 1: Read the title and first paragraph. Step 2: Identify the repeated theme. Step 3: Match with option ب. (النسخة 1)
-
-
-#### [[متوسط]] السؤال 2 (النسخة 2)
-What is the meaning of the underlined vocabulary word in context about نص قراءة عن المسارات المهنية والتقدم الوظيفي، مفردات العمل والدراسة، قاعدة المبني للمجهول في الأزمنة المختلفة Passive Voice All Tenses? (المربع 10) — النسخة 2
-   أ) A negative emotion unrelated to the topic. (النسخة 2)
-   ب) A key term directly related to الوحدة ٨: مسارات التقدم. (النسخة 2)
-   ج) A scientific name of an animal. (النسخة 2)
-   د) A type of food. (النسخة 2)
-
-- **الإجابة الصحيحة:** **ب) A key term directly related to الوحدة ٨: مسارات التقدم. (النسخة 2)**
-- **لماذا صحيحة؟** The word is used in the passage to express the central concept of the unit. (النسخة 2)
-- **لماذا الخيارات الأخرى خاطئة؟** أ) شعور سلبي غير مرتبط — غير صحيح. ج) اسم علمي لحيوان — غير وارد. د) نوع طعام — غير مذكور. (النسخة 2)
-- **الحل خطوة بخطوة:** Step 1: Locate the underlined word. Step 2: Read surrounding sentences. Step 3: Choose the meaning that fits the context. (النسخة 2)
-
-
-#### [[صعب]] السؤال 3 (النسخة 3)
-Identify the grammar error: 'She نص قراءة عن المسارات المهنية والتقدم الوظيفي، مفردات العمل والدراسة، قاعدة المبني للمجهول في الأزمنة المختلفة Passive Voice All Tenses every day.' (المربع 17) — النسخة 3
-   أ) go (النسخة 3)
-   ب) goes (النسخة 3)
-   ج) going (النسخة 3)
-   د) went (النسخة 3)
-
-- **الإجابة الصحيحة:** **ب) goes (النسخة 3)**
-- **لماذا صحيحة؟** With the subject 'She' (third person singular), the Present Simple verb takes -s: 'goes'. (النسخة 3)
-- **لماذا الخيارات الأخرى خاطئة؟** أ) 'go' تفتقد -s مع الفاعل المفرد. ج) 'going' تحتاج فعل مساعد. د) 'went' يغير الزمن للماضي. (النسخة 3)
-- **الحل خطوة بخطوة:** Step 1: Identify subject 'She'. Step 2: Present Simple with third person singular adds -s. Step 3: Choose 'goes'. (النسخة 3)
-
-
-
-## ملخص سريع لهذا الفصل فقط (ch03-unit8-pathways-to-progress)
-يغطي هذا الفصل (ch03-unit8-pathways-to-progress) موضوع "نص قراءة عن المسارات المهنية والتقدم الوظيفي، مفردات العمل والدراسة، قاعدة المبني للمجهول في الأزمنة المختلفة Passive Voice All Tenses" داخل مادة english للصف 2 الترم الثاني في مرحلة الثانوية العامة (البكالوريا). يتميز هذا الفصل بأنه:
-- يدرس وحدة دراسية واحدة فقط (ch03-unit8-pathways-to-progress) بدون تداخل مع فصول أخرى.
-- يحتوي على أمثلة وتمارين وأسئلة خاصة بهذا الفصل (ch03-unit8-pathways-to-progress) فقط.
-- محدث وفقاً للمنهج الدراسي للعام الدراسي 2026/2027 في هذا الفصل (ch03-unit8-pathways-to-progress).
-- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل (ch03-unit8-pathways-to-progress).
-
-## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة ch03-unit8-pathways-to-progress)
-- كتاب منهج english للصف 2 — الترم الثاني — الوحدة ch03-unit8-pathways-to-progress.
-- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل (ch03-unit8-pathways-to-progress).
-- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل (ch03-unit8-pathways-to-progress) فقط.
+> للمزيد من المفردات والمشتقات، انظر ملف `VOCABULARY.md`.
 
 ---
 
-**End of chapter ch03-unit8-pathways-to-progress — english — grade-2 — term-2 — الثانوية العامة (البكالوريا)**
+## الجرامر (Grammar)
 
+### ١. Causative Form (الشكل السببي) — تطبيق متقدم
+مراجعة متقدمة لاستخدام `have / get` في سياقات مختلفة.
+
+- **Active Causative (شخص):**
+  - *She **had** her tutor **review** the essay.* (`have + person + inf.`)
+  - *He **got** his mentor **to guide** him.* (`get + person + to + inf.`)
+
+- **Passive Causative (شيء):**
+  - *They **had** the report **finished** by Friday.* (`have + thing + P.P.`)
+  - *She **got** her resume **updated**.* (`get + thing + P.P.`)
+
+**فروق دقيقة:**
+| الاستخدام | الصيغة | المثال |
+|---|---|---|
+| ترتيب رسمي | `have + person + inf.` | *I had the mechanic fix the car.* |
+| إقناع/تحفيز | `get + person + to + inf.` | *I got my friend to help me.* |
+| الشيء (الغير حي) | `have/get + thing + P.P.` | *I had my hair cut.* |
+
+### ٢. Past Modals of Deduction (مراجعة)
+تطبيق إضافي على أفعال اليقين في الماضي.
+
+- *She **must have achieved** her goals — her dedication is obvious.*
+- *He **couldn't have overcome** that obstacle alone.*
+- *They **might have adapted** to the new environment.*
+
+---
+
+## مهارات التفكير النقدي: JRE
+
+عند الإجابة على أسئلة القراءة حول التقدم والإنجاز:
+
+1. **Justify (برر):** اذكر رأيك حول طرق التقدم.
+   - *"I firmly believe that dedication and adaptability are essential for meaningful progress."*
+
+2. **Reason (علّل):** قدم السبب.
+   - *"because overcoming obstacles requires both persistence and the ability to adapt to changing circumstances."*
+
+3. **Evidence (استدل):** استشهد بالنص.
+   - *"For example, the text describes how individuals who adapt their approaches achieve milestones that shape their careers."*
+
+---
+
+## أسئلة تدريبية
+
+### المستوى الأول: سهل
+**س 1:** ما معنى كلمة "milestone"؟
+> الإجابة: محطة / إنجاز (landmark, achievement).
+
+**س 2:** ما المضاد لـ "overcome"؟
+> الإجابة: surrender أو yield (يستسلم).
+
+**س 3:** عيّن نوع الشكل السببي في: "She had the report finished."
+> الإجابة: Passive Causative — `have + thing + P.P.`
+
+### المستوى الثاني: متوسط
+**س 4:** كون جملة باستخدام `couldn't have + P.P.` للتعبير عن استحالة أنه تغلب على العقبة بمفرده.
+> الإجابة: *He **couldn't have overcome** the obstacle alone.*
+
+**س 5:** عيّن الخطأ وا correct: "I had my mentor to guide me."
+> الإجابة: `have + person` لا يأتي بـ `to`. التصحيح: *I had my mentor **guide** me.*
+
+### المستوى الثالث: متقدم
+**س 6:** اكتب فقرة (٤-٥ جمل) تدعم فكرة أن **التكيف والمثابرة** هما سر التقدم، باستخدام JRE.
+> **الإجابة النموذجية:**
+> *I strongly agree that adaptability and perseverance are the secret to progress (Justify). This is because the path to achievement is never free of obstacles, and only those who adapt their strategies and persist can overcome them (Reason). For example, the text illustrates how individuals who view setbacks as learning opportunities achieve milestones that define their careers (Evidence). Therefore, true progress is built not on talent alone, but on the willingness to adapt and keep moving forward.*
+
+---
+
+## ملخص سريع
+- **المفردات:** راجع `VOCABULARY.md` — الوحدة ٨.
+- **الجرامر:** Causative Form (متقدم) + Past Modals of Deduction.
+- **المهارات:** استراتيجية JRE.
+- **الفكرة الرئيسية:** التقدم الحقيقي يتطلب مثابرة، تكيف، وتغلب على العقبات.

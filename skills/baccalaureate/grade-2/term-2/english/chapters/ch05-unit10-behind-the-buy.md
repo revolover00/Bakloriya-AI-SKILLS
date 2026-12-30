@@ -1,103 +1,97 @@
-# الوحدة ١٠: خلف عملية الشراء — الثانوية العامة (البكالوريا) 2 — الترم الثاني
+# الفصل 5 — Unit 10: Behind the Buy
 
-مادة: **english** | المرحلة: **الثانوية العامة (البكالوريا)** | الصف: **2** | الترم: **الثاني**
-الفصل: **ch05-unit10-behind-the-buy** (محتوى إنجليزي فعلي ومخصص لهذا الفصل فقط — لا تكرار)
+## نظرة عامة
+يغطي هذا الفصل **الوحدة العاشرة** من منهج اللغة الإنجليزية لتانية بكالوريا (الترم الثاني): **وراء الشراء**. التركيز على مفاهيم الاستهلاك، الإعلان، التأثير على المستهلك، واتخاذ قرارات الشراء الذكية.
 
-> ملاحظة للمعلم: هذا الفصل يدرس وحدة ch05-unit10-behind-the-buy من مادة english للصف 2 الترم الثاني. لا يحتوي على أي محتوى من فصول أخرى أو ترم آخر أو صف آخر.
-
-## أهداف التعلم (مخصصة لهذا الفصل ch05-unit10-behind-the-buy)
-1. إتقان موضوع نص قراءة عن سلوك المستهلك والتسويق، مفردات التجارة والاقتصاد، قاعدة الجمل الاستفهامية Questions and Negations كما يُدرّس حصرياً في هذا الفصل.
-2. تطبيق القاعدة أو المهارة على حالات عملية من واقع منهج english.
-3. حل الأسئلة المصنفة حسب الصعوبة مع تبرير كل خيار صحيح وخاطئ في هذا الفصل (ch05-unit10-behind-the-buy).
-4. ربط المحتوى بالتطبيقات الحياتية للعام الدراسي 2026/2027 في هذا الفصل (ch05-unit10-behind-the-buy).
+**CONCEPT 10: Invisible Consumption** — عمليات الاستهلاك والتسويق غير المرئية تؤثر على خياراتنا بطرق خفية.
 
 ---
 
-## القسم الأول: فهم المقروء والمفردات — ch05-unit10-behind-the-buy
+## المفردات الرئيسية (Key Vocabulary)
 
-يقدم هذا القسم أوليات ومفاهيم فهم المقروء وبناء المفردات الإنجليزية وتطوير مهارات القراءة للطلبة في الثانوية العامة (البكالوريا) 2 الترم الثاني. يُعرض المحتوى بشكل تسلسلي من التعريف البسيط إلى التفصيل المتعمق، وكل مثال وشرح مرتبط **فقط** بوحدة هذا الفصل (ch05-unit10-behind-the-buy) ومادة english لهذا الصف وهذا الترم.
+| الكلمة | جزء الكلام | المعنى | المترادفات | المضادات |
+|---|---|---|---|---|
+| purchase | اسم/فعل | شراء / يشتري | buy, acquisition | sell, disposal |
+| consumer | اسم | مستهلك | buyer, customer | seller, producer |
+| advertise | فعل | يُعلن | promote, market | conceal, hide |
+| influence | اسم/فعل | تأثير / يؤثر | affect, sway | ignore, disregard |
+| persuade | فعل | يُقنع | convince, coax | discourage, deter |
+| evaluate | فعل | يُقيّم | assess, judge | neglect, ignore |
+| expense | اسم | مصروف / تكلفة | cost, spending | saving, income |
+| value | اسم/فعل | قيمة / يُقدّر | worth, appreciate | devalue, belittle |
+| budget | اسم/فعل | ميزانية / يُدبّر | plan, allocate | overspend, waste |
+| marketing | اسم | تسويق | promotion, advertising | — |
 
-**نص القراءة:**
-نص قراءة عن نص قراءة عن سلوك المستهلك والتسويق، مفردات التجارة والاقتصاد، قاعدة الجمل الاستفهامية Questions and Negations يتوافق مع وحدة الوحدة ١٠: خلف عملية الشراء من منهج english. يتضمن النص مفردات جديدة وأسئلة فهم مقروء.
+**عبارات (Phrases):**
+- **behind the buy** — وراء الشراء
+- **make a purchase** — يقوم بشراء
+- **influence consumer choice** — يؤثر على اختيار المستهلك
 
-**المفردات الرئيسية:**
-- مفردات أساسية مرتبطة بـ نص قراءة عن سلوك المستهلك والتسويق، مفردات التجارة والاقتصاد، قاعدة الجمل الاستفهامية Questions and Negations وتُستخدم في النص والتمارين.
-- معانٍ عربية لكل مفردة إنجليزية مع مثال على استخدامها في جملة.
-
-**القاعدة النحوية المصاحبة:** قاعدة إنجليزية مرتبطة بموضوع القراءة تُطبق على الجمل الواردة في النص.
-
-## القسم الثاني: التطبيقات والتمارين — ch05-unit10-behind-the-buy
-
-في هذا القسم، يُطبّق الطالب ما تعلمه في القسم الأول على مواقف وحالات عملية من واقع منهج english للصف 2 الترم الثاني. يتم التركيز على التطبيق الحقيقي وليس الحفظ الآلي.
-
-**الخطوات التطبيقية:**
-1. تحديد المشكلة أو الموقف المرتبط بـ نص قراءة عن سلوك المستهلك والتسويق، مفردات التجارة والاقتصاد، قاعدة الجمل الاستفهامية Questions and Negations.
-2. اختيار القاعدة أو المهارة المناسبة من محتوى هذا الفصل (ch05-unit10-behind-the-buy) فقط.
-3. تنفيذ التمرين خطوة بخطوة مع الاستعانة بالأمثلة الواردة.
-4. التحقق من الإجابة ومقارنتها بالتوقعات التعليمية للوحدة.
-
-**تمارين تطبيقية مخصصة لهذا الفصل:**
-- تمرين 1: تطبيق مباشر على أول مفهوم من نص قراءة عن سلوك المستهلك والتسويق، مفردات التجارة والاقتصاد، قاعدة الجمل الاستفهامية Questions and Negations.
-- تمرين 2: تطبيق متوسط الصعوبة يدمج بين مفهومين من هذه الوحدة.
-- تمرين 3: تطبيق صعب يستدعي التفكير النقدي والحل المتعدد الخطوات، جميعها ضمن حدود هذا الفصل فقط.
-
-## بنك الأسئلة المتدرج مع الحلول الشاملة — ch05-unit10-behind-the-buy
-
-تحتوي هذه الوسيلة على أسئلة مخصصة **فقط** لهذا الفصل (ch05-unit10-behind-the-buy)، مصنفة حسب مستوى الصعوبة، مع إجابة دقيقة وشرح لكل خيار.
-
-#### [[سهل]] السؤال 1 (النسخة 1)
-Choose the main idea of the reading passage about نص قراءة عن سلوك المستهلك والتسويق، مفردات التجارة والاقتصاد، قاعدة الجمل الاستفهامية Questions and Negations. (المربع 5) — النسخة 1
-   أ) The passage is about sports only. (النسخة 1)
-   ب) The passage discusses الوحدة ١٠: خلف عملية الشراء and related vocabulary. (النسخة 1)
-   ج) The passage is a poem about nature. (النسخة 1)
-   د) The passage is a recipe. (النسخة 1)
-
-- **الإجابة الصحيحة:** **ب) The passage discusses الوحدة ١٠: خلف عملية الشراء and related vocabulary. (النسخة 1)**
-- **لماذا صحيحة؟** The main idea matches the unit topic and vocabulary presented in the passage. (النسخة 1)
-- **لماذا الخيارات الأخرى خاطئة؟** أ) sports only — غير محدد في النص. ج) قصيدة عن الطبيعة — النص نثري Informative. د) وصفة طبخ — غير واردة. (النسخة 1)
-- **الحل خطوة بخطوة:** Step 1: Read the title and first paragraph. Step 2: Identify the repeated theme. Step 3: Match with option ب. (النسخة 1)
-
-
-#### [[متوسط]] السؤال 2 (النسخة 2)
-What is the meaning of the underlined vocabulary word in context about نص قراءة عن سلوك المستهلك والتسويق، مفردات التجارة والاقتصاد، قاعدة الجمل الاستفهامية Questions and Negations? (المربع 12) — النسخة 2
-   أ) A negative emotion unrelated to the topic. (النسخة 2)
-   ب) A key term directly related to الوحدة ١٠: خلف عملية الشراء. (النسخة 2)
-   ج) A scientific name of an animal. (النسخة 2)
-   د) A type of food. (النسخة 2)
-
-- **الإجابة الصحيحة:** **ب) A key term directly related to الوحدة ١٠: خلف عملية الشراء. (النسخة 2)**
-- **لماذا صحيحة؟** The word is used in the passage to express the central concept of the unit. (النسخة 2)
-- **لماذا الخيارات الأخرى خاطئة؟** أ) شعور سلبي غير مرتبط — غير صحيح. ج) اسم علمي لحيوان — غير وارد. د) نوع طعام — غير مذكور. (النسخة 2)
-- **الحل خطوة بخطوة:** Step 1: Locate the underlined word. Step 2: Read surrounding sentences. Step 3: Choose the meaning that fits the context. (النسخة 2)
-
-
-#### [[صعب]] السؤال 3 (النسخة 3)
-Identify the grammar error: 'She نص قراءة عن سلوك المستهلك والتسويق، مفردات التجارة والاقتصاد، قاعدة الجمل الاستفهامية Questions and Negations every day.' (المربع 19) — النسخة 3
-   أ) go (النسخة 3)
-   ب) goes (النسخة 3)
-   ج) going (النسخة 3)
-   د) went (النسخة 3)
-
-- **الإجابة الصحيحة:** **ب) goes (النسخة 3)**
-- **لماذا صحيحة؟** With the subject 'She' (third person singular), the Present Simple verb takes -s: 'goes'. (النسخة 3)
-- **لماذا الخيارات الأخرى خاطئة؟** أ) 'go' تفتقد -s مع الفاعل المفرد. ج) 'going' تحتاج فعل مساعد. د) 'went' يغير الزمن للماضي. (النسخة 3)
-- **الحل خطوة بخطوة:** Step 1: Identify subject 'She'. Step 2: Present Simple with third person singular adds -s. Step 3: Choose 'goes'. (النسخة 3)
-
-
-
-## ملخص سريع لهذا الفصل فقط (ch05-unit10-behind-the-buy)
-يغطي هذا الفصل (ch05-unit10-behind-the-buy) موضوع "نص قراءة عن سلوك المستهلك والتسويق، مفردات التجارة والاقتصاد، قاعدة الجمل الاستفهامية Questions and Negations" داخل مادة english للصف 2 الترم الثاني في مرحلة الثانوية العامة (البكالوريا). يتميز هذا الفصل بأنه:
-- يدرس وحدة دراسية واحدة فقط (ch05-unit10-behind-the-buy) بدون تداخل مع فصول أخرى.
-- يحتوي على أمثلة وتمارين وأسئلة خاصة بهذا الفصل (ch05-unit10-behind-the-buy) فقط.
-- محدث وفقاً للمنهج الدراسي للعام الدراسي 2026/2027 في هذا الفصل (ch05-unit10-behind-the-buy).
-- غير منقول من أي ترم آخر (ترم أول مقابل ترم ثاني) أو أي صف آخر، ولا يُخلط مع أي فصل (ch05-unit10-behind-the-buy).
-
-## مراجع ومصادر للاستئزادة (مخصصة لهذه الوحدة ch05-unit10-behind-the-buy)
-- كتاب منهج english للصف 2 — الترم الثاني — الوحدة ch05-unit10-behind-the-buy.
-- مصادر وزارة التربية والتعليم المصرية للعام الدراسي 2026/2027 في هذا الفصل (ch05-unit10-behind-the-buy).
-- تدريبات وامتحانات سابقة مختصة بوحدة هذا الفصل (ch05-unit10-behind-the-buy) فقط.
+> للمزيد من المفردات والمشتقات، انظر ملف `VOCABULARY.md`.
 
 ---
 
-**End of chapter ch05-unit10-behind-the-buy — english — grade-2 — term-2 — الثانوية العامة (البكالوريا)**
+## الجرامر (Grammar)
 
+### ١. Causative Form (الشكل السببي) — تطبيق نهائي
+مراجعة نهائية لاستخدام `have / get` في سياقات الاستهلاك والقرارات.
+
+- *I **had** my friend **buy** the ticket for me.* (`have + person + inf.`)
+- *She **got** the salesperson **to recommend** a product.* (`get + person + to + inf.`)
+- *He **had** his purchase **delivered**.* (`have + thing + P.P.`)
+
+### ٢. Wishes & Regrets (مراجعة)
+ندم على قرارات الشراء السابقة.
+
+- *I **wish I had saved** more money.* (ندم على الماضي)
+- *I **wish I could afford** that product.* (تمنّي في الحاضر)
+- *If only I **hadn't bought** that item.* (ندم على الماضي)
+
+---
+
+## مهارات التفكير النقدي: JRE
+
+عند الإجابة على أسئلة القراءة حول الاستهلاك والإعلان:
+
+1. **Justify (برر):** اذكر رأيك حول تأثير الإعلان على المستهلك.
+   - *"I strongly believe that consumers must evaluate advertising claims critically."*
+
+2. **Reason (علّل):** قدم السبب.
+   - *"because advertising often uses persuasive techniques that influence choices without revealing the full picture."*
+
+3. **Evidence (استدل):** استشهد بالنص.
+   - *"For example, the text reveals how marketing strategies shape consumer behavior and encourage purchases that may not be wise."*
+
+---
+
+## أسئلة تدريبية
+
+### المستوى الأول: سهل
+**س 1:** ما معنى كلمة "evaluate"؟
+> الإجابة: يُقيّم (assess, judge).
+
+**س 2:** ما المترادف لـ "purchase"؟
+> الإجابة: buy أو acquisition.
+
+**س 3:** عيّن نوع الشكل السببي في: "I had my purchase delivered."
+> الإجابة: Passive Causative — `have + thing + P.P.`
+
+### المستوى الثاني: متوسط
+**س 4:** كون جملة ندم على قرار شراء باستخدام `wish + Past Perfect`.
+> الإجابة: *I **wish I hadn't bought** that unnecessary item.*
+
+**س 5:** عيّن الخطأ وا correct: "She got her friend buy the product."
+> الإجابة: `get + person` يحتاج `to + inf.`. التصحيح: *She got her friend **to buy** the product.*
+
+### المستوى الثالث: متقدم
+**س 6:** اكتب فقرة (٤-٥ جمل) تدعم فكرة أن **التفكير النقدي في الاستهلاك** مهم، باستخدام JRE.
+> **الإجابة النموذجية:**
+> *I strongly agree that critical thinking is essential when making purchases (Justify). This is because advertising and marketing frequently employ persuasive techniques that can obscure the true value of a product, leading to impulsive and unwise choices (Reason). For example, the text demonstrates how consumers who evaluate claims, compare options, and budget wisely make decisions that reflect genuine need rather than manipulation (Evidence). Therefore, behind every smart purchase lies a critical mind that asks: do I really need this?*
+
+---
+
+## ملخص سريع
+- **المفردات:** راجع `VOCABULARY.md` — الوحدة ١٠.
+- **الجرامر:** Causative Form + Wishes & Regrets (مراجعة).
+- **المهارات:** استراتيجية JRE.
+- **الفكرة الرئيسية:** الاستهلاك الذكي يتطلب تقييمًا نقديًا لخيارات الشراء.
