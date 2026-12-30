@@ -18,12 +18,21 @@ https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/AGENTS.md
 
 ## محتويات المهارة والفصول الدراسية
 - [فهرس المهارة (`SKILL.md`)](SKILL.md)
+- [خريطة المنهج (`chapters/ch00-overview.md`)](chapters/ch00-overview.md)
+- [الفصل الأول: الغازات والحرارة](chapters/ch01-gases-and-heat.md)
+- [الفصل الثاني: الكهرباء الساكنة والمكثفات](chapters/ch02-electrostatics-and-capacitors.md)
+- [الفصل الثالث: التيار والدوائر](chapters/ch03-electric-current-and-kirchhoff.md)
+- [الفصل الرابع: المغناطيسية والحث الكهرومغناطيسي](chapters/ch04-magnetism-and-electromagnetic-induction.md)
+- [الفصل الخامس: الطبيعة الكمية للضوء والمادة](chapters/ch05-quantum-nature-of-light-and-matter.md)
+- [القوانين (LAWS.md)](LAWS.md)
+- [الملخص السريع (`cheatsheet.md`)](cheatsheet.md)
 - [قاموس المصطلحات (`glossary.md`)](glossary.md)
 - [أنماط الأسئلة (`patterns.md`)](patterns.md)
-- [الملخص السريع (`cheatsheet.md`)](cheatsheet.md)
-- [خريطة المنهج (`chapters/ch00-overview.md`)](chapters/ch00-overview.md)
-- [الفصل الأول: الغازات والحرارة (الدروس 1-1 إلى 1-6 — ص 2–37) (`chapters/ch01-gases-and-heat.md`)](chapters/ch01-gases-and-heat.md)
-- [الفصل الثاني: الكهرباء الساكنة والمكثفات (الدروس 2-1 إلى 2-6 — ص 44–78) (`chapters/ch02-electrostatics-and-capacitors.md`)](chapters/ch02-electrostatics-and-capacitors.md)
-- [الفصل الثالث: التيار الكهربي والدوائر — الأميتر والفولتميتر وقانونا كيرشوف (الدرسان 3-1 و3-2 — ص 85–92) (`chapters/ch03-electric-current-and-kirchhoff.md`)](chapters/ch03-electric-current-and-kirchhoff.md)
-- [الفصل الرابع: المغناطيسية والحث الكهرومغناطيسي والحث الذاتي (الدروس 4-1 إلى 4-5 — ص 101–129) (`chapters/ch04-magnetism-and-electromagnetic-induction.md`)](chapters/ch04-magnetism-and-electromagnetic-induction.md)
-- [الفصل الخامس: الطبيعة الكمية للضوء والمادة والأشعة السينية وموجات دي برولي (الدروس 5-1 إلى 5-3 — ص 137–151) (`chapters/ch05-quantum-nature-of-light-and-matter.md`)](chapters/ch05-quantum-nature-of-light-and-matter.md)
+
+---
+
+## مصدر المحتوى
+
+هذا الدليل مبني بالكامل على **الكتاب المدرسي الرسمي — فيزياء الصف الثاني الثانوي (البكالوريا المصرية)، الجزء الثاني، الطبعة الأولى 2026/2027** (164 صفحة).
+
+**ملاحظة توثيق:** صفحتا PDF p.91 وp.136 تتعذر قراءتهما محليًا — لم تُختلق أي معلومات منهما.
