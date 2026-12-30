@@ -1,22 +1,11 @@
 ---
 name: primary-grade-3-term-2-discover-multidisciplinary
-description: "Egyptian Primary grade-3 term-2 متعدد التخصصات (اكتشف) curriculum skill."
+description: "No official 2026/2027 Ministry book is published for this subject; the unit is a placeholder."
 ---
 
-# متعدد التخصصات (اكتشف) — الصف الثالث الابتدائي — الفصل الدراسي الثاني
+# اكتشف متعدد التخصصات — الصف الثالث الابتدائي — الترم الثاني
 
-مهارة تعليمية ومرجعية شاملة تغطي **متعدد التخصصات (اكتشف) — الصف الثالث الابتدائي — الفصل الدراسي الثاني** وفق المنهج المصري المعتمد لعام ٢٠٢٦ / ٢٠٢٧، مع شرح مفصل للوحدات والدروس والقواعد والقوانين، وبنك أسئلة متدرج الصعوبة (سهل، متوسط، متقدم) مع التفسير الكامل للإجابات.
+> **حالة المحتوى: هذا الملف تمهيدي وغير مكتمل — ولا يصلح مصدرًا لمعلومة واحدة.**
+> لا يوجد كتاب مدرسي رسمي منشور للعام الدراسي ٢٠٢٦/٢٠٢٧ بهذا المسمى («اكتشف متعدد التخصصات — الصف الثالث الابتدائي — الترم الثاني») في القائمة المعلنة لكتب المرحلة الابتدائية على خادم الوزارة (فُحصت 2026-12-30 — راجع `refs/OFFICIAL-BOOKS-INDEX.md`). اسم «اكتشف متعدد التخصصات» لم يظهر ضمن كتب 2026/2027 المنشورة.
 
----
-
-## الملفات المرجعية وفهرس الفصول
-
-| الملف | الوصف | الرابط |
-|---|---|---|
-| **قاموس المصطلحات** | التعريفات والقوانين والمصطلحات المقررة | [glossary.md](glossary.md) |
-| **أنماط الأسئلة** | الأنماط الامتحانية المتكررة ومفاتيح الحل | [patterns.md](patterns.md) |
-| **الملخص السريع** | مراجعة ليلة الامتحان والقوانين والقواعد الذهبية | [cheatsheet.md](cheatsheet.md) |
-| **ch00** | نظرة عامة وخريطة المنهج | [chapters/ch00-overview.md](chapters/ch00-overview.md) |
-| **ch01** | الوحدة الأولى: المفاهيم والقواعد التأسيسية (discover-multidisciplinary — الفصل الدراسي الثاني) | [chapters/ch01-unit1-foundations-and-concepts.md](chapters/ch01-unit1-foundations-and-concepts.md) |
-| **ch02** | الوحدة الثانية: القوانين والتطبيقات والتحليل (discover-multidisciplinary — الفصل الدراسي الثاني) | [chapters/ch02-unit2-applications-and-laws.md](chapters/ch02-unit2-applications-and-laws.md) |
-| **ch03** | الوحدة الثالثة: المسائل المتقدمة والتدريبات الشاملة (discover-multidisciplinary — الفصل الدراسي الثاني) | [chapters/ch03-unit3-advanced-problems-and-exam-bank.md](chapters/ch03-unit3-advanced-problems-and-exam-bank.md) |
+لا توجد حتى الآن مواد رسمية تُبنى عليها هذه المهارة. لا تُولّد محتوى من عندك.
