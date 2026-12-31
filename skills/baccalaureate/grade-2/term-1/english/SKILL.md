@@ -3,6 +3,9 @@ name: baccalaureate-grade2-term1-english
 description: Complete curriculum, teacher guide, and reference for Egyptian Baccalaureate — Grade 2 — Term 1 (نظام البكالوريا المصرية — الصف الثاني بكالوريا — الفصل الدراسي الأول) First Term English (2027 edition). Covers all 5 Units (10 sections, 20 lessons), **The Lost World by Arthur Conan Doyle Chapters 1–5 (ch12 & ch13)**, the JRE (Justify–Reason–Evidence) critical-thinking framework with all official model answers, complete vocabulary, derivatives, synonyms/antonyms, confusable words (Focus on Vocabulary), all 10 grammar topics, and all Section C writing skills.
 ---
 
+
+> **حالة المحتوى (2026-12-31):** جدول المحتويات والبنية مُتحقَّقان من الطبعة الرسمية 2026/2027 (`refs/BOOK-MANIFEST.md`)؛ الشرح والنصوص داخل هذا الملف غير مدققين سطرًا بسطر مقابل الكتاب (الاستثناء الوحيد: مادة الفيزياء).
+
 # المنهج الكامل للغة الإنجليزية — الصف الثاني بكالوريا (الترم الأول ٢٠٢٧)
 **Egyptian Baccalaureate — Grade 2 — Term 1 (الصف الثاني بكالوريا — الفصل الدراسي الأول) — English Curriculum & AI Tutor Skill**
 
@@ -32,7 +35,7 @@ description: Complete curriculum, teacher guide, and reference for Egyptian Bacc
 ### ٢. الفصول الدراسية التفصيلية (Chapters `ch00` – `ch11`)
 
 1. **[`chapters/ch00-overview-and-jre-strategy.md`](chapters/ch00-overview-and-jre-strategy.md):**
-   - فلسفة منهج البكالوريا المصرية ٢٠٢٧، الخريطة الكاملة للمنهج (٥ وحدات، ١٠ أقسام، ٢٠ درسًا)، شرح استراتيجية **JRE (Justify – Reason – Evidence)**، و**جميع الإجابات النموذجية الرسمية لأسئلة `JRE` للوحدات الخمس بالكامل**.
+   - فلسفة منهج البكالوريا المصرية ٢٠٢٧، الخريطة الكاملة للمنهج (٥ وحدات، ١٠ أقسام، ٢٠ درسًا)، شرح استراتيجية **JRE (Justify – Reason – Evidence)**، وأمثلة مُقترحة لإجابات `JRE` للوحدات الخمس (**ليست منسوبة رسميًا للكتاب — لم تُدقَّق مقابل الطبعة الرسمية**).
 
 2. **[`chapters/ch01-unit1-secA-social-media-and-lifestyles.md`](chapters/ch01-unit1-secA-social-media-and-lifestyles.md):**
    - **Unit 1 (`Well-being: Living well in a complex world`) — Section A:**

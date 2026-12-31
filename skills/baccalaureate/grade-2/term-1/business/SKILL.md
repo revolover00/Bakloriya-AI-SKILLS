@@ -3,6 +3,9 @@ name: baccalaureate-grade2-term1-business
 description: "Egyptian Baccalaureate — Grade 2 — Term 1 (نظام البكالوريا المصرية — الصف الثاني بكالوريا — الفصل الدراسي الأول) Business curriculum in Arabic. Covers Part 1: Introduction to Business (مدخل إلى الأعمال وغايتها), Types of Business Organizations (أنواع منظمات الأعمال), Business Objectives & Stakeholders (أهداف منظمات الأعمال وأصحاب المصلحة), Internal & External Environment (البيئة الداخلية والخارجية), Management & Leadership (الإدارة والقيادة)."
 ---
 
+
+> **حالة المحتوى (2026-12-31):** جدول المحتويات والبنية مُتحقَّقان من الطبعة الرسمية 2026/2027 (`refs/BOOK-MANIFEST.md`)؛ الشرح والنصوص داخل هذا الملف غير مدققين سطرًا بسطر مقابل الكتاب (الاستثناء الوحيد: مادة الفيزياء).
+
 <!-- argument-hint: [سؤال، مسألة، اسم درس، أو رقم فصل ch00..ch05] -->
 
 # الأعمال — نظام البكالوريا المصرية — الصف الثاني بكالوريا (الفصل الدراسي الأول / الترم الأول)

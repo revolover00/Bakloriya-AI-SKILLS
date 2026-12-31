@@ -3,6 +3,9 @@ name: baccalaureate-grade2-term2-english
 description: "Egyptian Baccalaureate Grade 2 Part 2 English (Units 6–10: The Space We Share, Discovering Your Passion, Pathways to Progress, Circles of Belonging, Behind the Buy + Consolidation Reviews C–E + The Lost World Chapters 6–10 & Final Assessment)."
 ---
 
+
+> **حالة المحتوى (2026-12-31):** جدول المحتويات والبنية مُتحقَّقان من الطبعة الرسمية 2026/2027 (`refs/BOOK-MANIFEST.md`)؛ الشرح والنصوص داخل هذا الملف غير مدققين سطرًا بسطر مقابل الكتاب (الاستثناء الوحيد: مادة الفيزياء).
+
 # اللغة الإنجليزية — الصف الثاني بكالوريا — الجزء الثاني
 
 مهارة تعليمية ومرجعية شاملة تغطي **الجزء الثاني من منهج اللغة الإنجليزية للصف الثاني بكالوريا (الوحدات ٦ إلى ١٠ + المراجعات C وD وE + رواية *The Lost World* الفصول ٦ إلى ١٠ والتقييم الختامي)**.

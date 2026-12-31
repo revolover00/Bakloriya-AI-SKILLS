@@ -3,6 +3,9 @@ name: baccalaureate-grade2-term1-programming-ai
 description: "Egyptian Baccalaureate — Grade 2 — Term 1 (نظام البكالوريا المصرية — الصف الثاني بكالوريا — الفصل الدراسي الأول) Programming & AI curriculum in Arabic. Covers Part 1: Information Technology & Society (تكنولوجيا المعلومات والمجتمع), Cybersecurity (الأمن السيبراني), Web Applications (تطبيقات الويب), and Web Design & Media (تصميم الويب والوسائط)."
 ---
 
+
+> **حالة المحتوى (2026-12-31):** جدول المحتويات والبنية مُتحقَّقان من الطبعة الرسمية 2026/2027 (`refs/BOOK-MANIFEST.md`)؛ الشرح والنصوص داخل هذا الملف غير مدققين سطرًا بسطر مقابل الكتاب (الاستثناء الوحيد: مادة الفيزياء).
+
 <!-- argument-hint: [سؤال، مسألة، اسم درس، أو رقم فصل ch00..ch04] -->
 
 # البرمجة والذكاء الاصطناعي — نظام البكالوريا المصرية — الصف الثاني بكالوريا (الفصل الدراسي الأول / الترم الأول)

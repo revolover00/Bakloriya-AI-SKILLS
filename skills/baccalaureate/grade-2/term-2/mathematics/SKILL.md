@@ -1,7 +1,10 @@
 ---
 name: baccalaureate-grade2-term2-mathematics
-description: "Egyptian Baccalaureate — Grade 2 — Term 2 (نظام البكالوريا المصرية — الصف الثاني بكالوريا — الفصل الدراسي الثاني / الجزء الثاني) Mathematics curriculum skill (89 items across Chapters 5–8). Covers Chapter 5 Trigonometric Functions (5-1 to 5-25: radian measure, trig graphs, addition theorems, double/half-angle formulas, harmonic addition/synthesis), Chapter 6 Exponents & Logarithms (6-1 to 6-22: rational indices, exponential & logarithmic functions, base conversion, common logarithms), Chapter 7 Differentiation & Integration (7-1 to 7-30: limits, derivatives, tangent lines, extrema of cubic & quartic functions, indefinite & definite integrals, area between curves & bisection of area), and Chapter 8 Statistical Inference (8-1 to 8-12: random variables, probability distributions, expected value, variance, standard deviation, linear transformations, sum & product of independent random variables)."
+description: "Egyptian Baccalaureate — Grade 2 — Term 2 (نظام البكالوريا المصرية — الصف الثاني بكالوريا — الفصل الدراسي الثاني / الجزء الثاني) Mathematics curriculum skill (89 items across Chapters 5–8). Covers Chapter 5 Trigonometric Functions (5-1 to 5-25: radian measure, trig graphs, addition theorems, double/half-angle formulas, harmonic addition/synthesis), Chapter 6 Exponents & Logarithms (6-1 to 6-22: rational indices, exponential & logarithmic functions, base conversion, common logarithms), Chapter 7 Differentiation & Integration (7-1 to 7-30: limits, derivatives, tangent lines, extrema of cubic & quartic functions, indefinite & definite integrals, area between curves & bisection of area), and Chapter 8 Random Variables (8-1 to 8-12: random variables, probability distributions, expected value, variance, standard deviation, linear transformations, sum & product of independent random variables)."
 ---
+
+
+> **حالة المحتوى (2026-12-31):** جدول المحتويات والبنية مُتحقَّقان من الطبعة الرسمية 2026/2027 (`refs/BOOK-MANIFEST.md`)؛ الشرح والنصوص داخل هذا الملف غير مدققين سطرًا بسطر مقابل الكتاب (الاستثناء الوحيد: مادة الفيزياء).
 
 # الرياضيات — نظام البكالوريا المصرية — الصف الثاني بكالوريا (الفصل الدراسي الثاني / الجزء الثاني)
 
@@ -17,4 +20,4 @@ description: "Egyptian Baccalaureate — Grade 2 — Term 2 (نظام البكا
 | **ch01** | الفصل الخامس: الدوال المثلثية (Trigonometric Functions) | [chapters/ch01-trigonometric-functions.md](chapters/ch01-trigonometric-functions.md) | البنود ٥-١ إلى ٥-٢٥ (٢٥ بندًا) |
 | **ch02** | الفصل السادس: الأسس واللوغاريتمات (Exponents and Logarithms) | [chapters/ch02-exponents-and-logarithms.md](chapters/ch02-exponents-and-logarithms.md) | البنود ٦-١ إلى ٦-٢٢ (٢٢ بندًا) |
 | **ch03** | الفصل السابع: التفاضل والتكامل (Differentiation and Integration) | [chapters/ch03-differentiation-and-integration.md](chapters/ch03-differentiation-and-integration.md) | البنود ٧-١ إلى ٧-٣٠ (٣٠ بندًا) |
-| **ch04** | الفصل الثامن: الاستدلال الإحصائي والمتغيرات العشوائية (Statistical Inference) | [chapters/ch04-statistical-inference.md](chapters/ch04-statistical-inference.md) | البنود ٨-١ إلى ٨-١٢ (١٢ بندًا) |
+| **ch04** | الفصل الثامن: المتغيرات العشوائية (*Random Variables*) | [chapters/ch04-statistical-inference.md](chapters/ch04-statistical-inference.md) | البنود ٨-١ إلى ٨-١٢ (١٢ بندًا) |

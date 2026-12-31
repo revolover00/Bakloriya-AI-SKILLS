@@ -1,5 +1,8 @@
 # قاموس المصطلحات: English Language — Grade 2 Baccalaureate — Term 2
 
+
+> **حالة المحتوى (2026-12-31):** جدول المحتويات والبنية مُتحقَّقان من الطبعة الرسمية 2026/2027 (`refs/BOOK-MANIFEST.md`)؛ الشرح والنصوص داخل هذا الملف غير مدققين سطرًا بسطر مقابل الكتاب (الاستثناء الوحيد: مادة الفيزياء).
+
 | المصطلح | التعريف والشرح المنهجي |
 |---|---|
 | **Critical Thinking** | التفكير الناقد — The objective analysis and evaluation of an issue in order to form a judgment. |

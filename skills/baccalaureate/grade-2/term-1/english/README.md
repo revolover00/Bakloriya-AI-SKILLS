@@ -1,12 +1,17 @@
 # 🌐 اللغة الإنجليزية — نظام البكالوريا المصرية — الصف الثاني بكالوريا (الفصل الدراسي الأول / الترم الأول)
 
+
+> **حالة المحتوى (2026-12-31):** جدول المحتويات والبنية مُتحقَّقان من الطبعة الرسمية 2026/2027 (`refs/BOOK-MANIFEST.md`)؛ الشرح والنصوص داخل هذا الملف غير مدققين سطرًا بسطر مقابل الكتاب (الاستثناء الوحيد: مادة الفيزياء).
+
 **[⬅️ العودة إلى مواد الترم الأول — ٢ بكالوريا](../README.md) • [🎓 نظام البكالوريا المصرية](../../../README.md) • [🏠 الصفحة الرئيسية للمستودع](../../../../../README.md)**
 
 | المرحلة / النظام التعليمي | الصف الدراسي | الفصل الدراسي (الترم) | المادة الدراسية |
 |---|---|---|---|
 | **نظام البكالوريا المصرية** | **الصف الثاني بكالوريا (`grade-2`)** | **الفصل الدراسي الأول — الترم الأول (`term-1`)** | **اللغة الإنجليزية (`english`)** |
 
-مهارة تعليمية ثنائية اللغة مهيكلة بالكامل لمنهج **اللغة الإنجليزية لنظام البكالوريا المصرية — الصف الثاني بكالوريا — الفصل الدراسي الأول (الترم الأول)**. تغطي المفاهيم الخمسة (`5 Concepts`)، الوحدات الخمس (`Units 1–5`)، الأقسام العشرة (`Sections A & B`)، الدروس العشرين (`20 Lessons`)، القواعد النحوية العشر (`10 Grammar Topics`)، مهارات الكتابة في `Section C`، واستراتيجية التفكير النقدي الرسمية **`JRE (Justify – Reason – Evidence)`**، **مع بنك تدريبات شامل في نهاية كل فصل مرتب حسب الصعوبة (سهل $\leftarrow$ متوسط $\leftarrow$ متقدم/مستويات عليا) يشمل شرح سبب صحة الإجابة وسبب خطأ الاختيارات الأخرى، وحل أسئلة `Rewrite` و`Complete the text` خطوة بخطوة ببساطة**.
+مهارة تعليمية ثنائية اللغة مهيكلة بالكامل لمنهج **اللغة الإنجليزية لنظام البكالوريا المصرية — الصف الثاني بكالوريا — الفصل الدراسي الأول (الترم الأول)**. تغطي المفاهيم الخمسة (`5 Concepts`)، الوحدات الخمس (`Units 1–5`)، الأقسام العشرة (`Sections A & B`)، الدروس العشرين (`20 Lessons`)، القواعد النحوية العشر (`10 Grammar Topics`)، مهارات الكتابة في `Section C`، واستراتيجية التفكير النقدي الرسمية **`JRE (Justify – Reason – Evidence)`**.
+
+> **تنبيه المحتوى (2026-12-31):** ملفات الفصول `ch01`–`ch11` كانت محتوى مُولّدًا آليًا بلا ارتباط بالكتاب الرسمي وقد **حُذفت وحُوّلت إلى ملفات تمهيدية «تمهيدي وغير مكتمل»** تستهدف مواضع الكتاب الرسمي لكل فصل. المحتوى المُعمَّل حاليًا: `ch00` (الخريطة واستراتيجية JRE)، `ch12`–`ch13` (رواية *The Lost World*)، وملفات `SKILL.md` و`glossary.md` و`patterns.md` و`cheatsheet.md` و`VOCABULARY.md` و`VOCABULARY_GUIDE.md` — كلها غير مدققة سطرًا بسطر مقابل الكتاب الرسمي (الذي لا يحمل طبقة نصية — الفهرس قُرئ من النسخة المصورة المذكورة في `refs/BOOK-MANIFEST.md`). وصف كل فصل في الجدول أدناه = **هدف الاستكمال** وليس محتوى قائمًا.
 
 ---
 
@@ -40,7 +45,7 @@ https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/ba
 
 | الكود | المفهوم والوحدة والقسم | الدروس (`Lessons`) | القواعد النحوية (`Grammar`) والمهارات (`Skills`) | تصفح الفصل | رابط `Raw` للـ AI |
 |---|---|---|---|---|---|
-| **`ch00`** | **مدخل المنهج واستراتيجية `JRE`** | خريطة الـ 5 وحدات والـ 20 درسًا | شرح استراتيجية **`JRE (Justify – Reason – Evidence)`** + جميع الإجابات النموذجية الرسمية لأسئلة القراءة والاستماع | [`ch00`](chapters/ch00-overview-and-jre-strategy.md) | [`Raw`](https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/english/chapters/ch00-overview-and-jre-strategy.md) |
+| **`ch00`** | **مدخل المنهج واستراتيجية `JRE`** | خريطة الـ 5 وحدات والـ 20 درسًا | شرح استراتيجية **`JRE (Justify – Reason – Evidence)`** + أمثلة مُقترحة (غير منسوبة للكتاب — لم تُدقَّق) | [`ch00`](chapters/ch00-overview-and-jre-strategy.md) | [`Raw`](https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/english/chapters/ch00-overview-and-jre-strategy.md) |
 | **`ch01`** | **Concept 1 (*Well-being*)**<br>**Unit 1 — Section A:** *Living well in a complex world* | • `1.1` *How Social Media Shapes Teen Life*<br>• `1.2` *Healthy Lifestyles for Teenagers* | • **Participial Phrases** (`V-ing`, `P.P.`, `Having + P.P.`)<br>• **Relative Clauses** (`who, whom, which, that, whose, where, when, what` + قواعد الحذف وحروف الجر) | [`ch01`](chapters/ch01-unit1-secA-social-media-and-lifestyles.md) | [`Raw`](https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/english/chapters/ch01-unit1-secA-social-media-and-lifestyles.md) |
 | **`ch02`** | **Unit 1 — Section B:**<br>*Responsibility & Mental Health* | • `1.3` *Taking Responsibility for Own Well-Being*<br>• `1.4` *Teen Mental Health* (الخط الساخن `16328` و`PFA`) | • **Hedging (`التحوط اللغوي`)**<br>• **Conditionals (`Zero, 1st, 2nd, 3rd`)** وبدائل `If` (`Unless, Provided that, In case, Without, But for`) وحالات الحذف (`Should / Were / Had`) | [`ch02`](chapters/ch02-unit1-secB-responsibility-and-mental-health.md) | [`Raw`](https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/english/chapters/ch02-unit1-secB-responsibility-and-mental-health.md) |
 | **`ch03`** | **Unit 1 — Section C (Skills):**<br>*Analytical & Persuasive Skills* | مهارات الوحدة الأولى المتكاملة | • **Biased vs. Neutral Sentences**<br>• **Persuasive Writing Techniques**<br>• **Analytical Paragraph (`PEEL` Structure)** + قواعد الترجمة والفهم القرائي | [`ch03`](chapters/ch03-unit1-secC-skills.md) | [`Raw`](https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/english/chapters/ch03-unit1-secC-skills.md) |

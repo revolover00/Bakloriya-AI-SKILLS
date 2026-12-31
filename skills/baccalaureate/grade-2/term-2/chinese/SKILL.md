@@ -3,6 +3,9 @@ name: baccalaureate-grade2-term2-chinese
 description: "Egyptian Baccalaureate Grade 2 Part 2 Chinese Second Foreign Language (Book C — 3 Units, 9 Lessons: Time, Hobbies & Clothes; Directions, Transport & Ideal Jobs; Shopping Sizes, Ordering Food & Winter Holiday Plans)."
 ---
 
+
+> **حالة المحتوى (2026-12-31):** جدول المحتويات والبنية مُتحقَّقان من الطبعة الرسمية 2026/2027 (`refs/BOOK-MANIFEST.md`)؛ الشرح والنصوص داخل هذا الملف غير مدققين سطرًا بسطر مقابل الكتاب (الاستثناء الوحيد: مادة الفيزياء).
+
 # اللغة الصينية (لغة ثانية — الكتاب ج) — الصف الثاني بكالوريا — الجزء الثاني
 
 > **حالة:** قالب هيكلي فقط — لا يوجد محتوى منقول من الكتاب المدرسي الرسمي لهذه المادة في هذا المجمع؛ لا تُعتمد أي معلومة من هذا الملف حتى يُنقل المحتوى يدويًا من الطبعة الرسمية ٢٠٢٦/٢٠٢٧ (انظر `refs/OFFICIAL-BOOKS-INDEX.md`).

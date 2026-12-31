@@ -1,5 +1,8 @@
 # Glossary — 2nd Year Secondary (Egyptian Baccalaureate) English (Term 1 — 2027)
 
+
+> **حالة المحتوى (2026-12-31):** جدول المحتويات والبنية مُتحقَّقان من الطبعة الرسمية 2026/2027 (`refs/BOOK-MANIFEST.md`)؛ الشرح والنصوص داخل هذا الملف غير مدققين سطرًا بسطر مقابل الكتاب (الاستثناء الوحيد: مادة الفيزياء).
+
 ## Core Pedagogical & Critical-Thinking Terms
 - **JRE (Justify – Reason – Evidence):** استراتيجية التبرير والسبب والدليل المعتمدة في منهج البكالوريا المصرية للإجابة عن أسئلة التفكير النقدي؛ تتكون من: **Justify** (تحديد الموقف)، **Reason** (تفسير السبب بـ `because/since`)، و**Evidence** (دعم الإجابة بدليل من النص أو الواقع بـ `For example`).
 - **PEEL Structure:** هيكل كتابة الفقرة التحليلية (`Analytical Paragraph`) في الوحدة الأولى: **P**oint (الفكرة الرئيسية)، **E**vidence (الدليل)، **E**xplanation (الشرح)، **L**ink (الربط والخاتمة).

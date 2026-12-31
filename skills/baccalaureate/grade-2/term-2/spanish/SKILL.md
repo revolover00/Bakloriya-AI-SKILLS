@@ -1,7 +1,10 @@
 ---
 name: baccalaureate-grade2-term2-spanish
-description: "Egyptian Baccalaureate Grade 2 Part 2 Spanish Second Foreign Language (Unidades 4, 5, 6: De compras y ropa, Experiencias y pretérito perfecto, Viajes, planes e ir a + infinitivo)."
+description: "Egyptian Baccalaureate Grade 2 Part 2 Spanish Second Foreign Language — Part 2 is NOT officially published yet: no verifiable content. Units 4-6 description is UNVERIFIED (from the original European series only)."
 ---
+
+
+> **حالة المحتوى (2026-12-31):** لا يمكن التحقق من هذا الملف ضد طبعة رسمية — الجزء الثاني من الإسبانية/الإيطالية لم يُنشر رسميًا بعد (انظر `ch00-overview.md` و`refs/BOOK-MANIFEST.md`). لا تُعتمد أي معلومة فيه.
 
 # اللغة الإسبانية (لغة ثانية) — الصف الثاني بكالوريا — الجزء الثاني
 

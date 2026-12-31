@@ -3,6 +3,9 @@ name: baccalaureate-grade2-term2-german
 description: "Egyptian Baccalaureate Grade 2 Part 2 German Second Foreign Language (Dabei! A1.2 Modul 7 Tiere [Lektionen 19–21] & Modul 8 Ferien und Reisen [Lektionen 22–24] + Arbeitsbuch Tests)."
 ---
 
+
+> **حالة المحتوى (2026-12-31):** جدول المحتويات والبنية مُتحقَّقان من الطبعة الرسمية 2026/2027 (`refs/BOOK-MANIFEST.md`)؛ الشرح والنصوص داخل هذا الملف غير مدققين سطرًا بسطر مقابل الكتاب (الاستثناء الوحيد: مادة الفيزياء).
+
 # اللغة الألمانية (لغة ثانية — Dabei! A1.2) — الصف الثاني بكالوريا — الجزء الثاني
 
 > **حالة:** قالب هيكلي فقط — لا يوجد محتوى منقول من الكتاب المدرسي الرسمي لهذه المادة في هذا المجمع؛ لا تُعتمد أي معلومة من هذا الملف حتى يُنقل المحتوى يدويًا من الطبعة الرسمية ٢٠٢٦/٢٠٢٧ (انظر `refs/OFFICIAL-BOOKS-INDEX.md`).

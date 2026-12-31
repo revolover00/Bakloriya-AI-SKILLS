@@ -1,7 +1,10 @@
 ---
 name: baccalaureate-grade2-term2-italian
-description: "Egyptian Baccalaureate Grade 2 Part 2 Italian Second Foreign Language (Unità 4, 5, 6: La famiglia e i possessivi, Fare spese e i partitivi, Viaggi, futuro semplice e pronomi diretti)."
+description: "Egyptian Baccalaureate Grade 2 Part 2 Italian Second Foreign Language — Part 2 is NOT officially published yet: no verifiable content. Unità 4-6 description is UNVERIFIED (from the original European series only)."
 ---
+
+
+> **حالة المحتوى (2026-12-31):** لا يمكن التحقق من هذا الملف ضد طبعة رسمية — الجزء الثاني من الإسبانية/الإيطالية لم يُنشر رسميًا بعد (انظر `ch00-overview.md` و`refs/BOOK-MANIFEST.md`). لا تُعتمد أي معلومة فيه.
 
 # اللغة الإيطالية (لغة ثانية) — الصف الثاني بكالوريا — الجزء الثاني
 

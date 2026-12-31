@@ -1,5 +1,8 @@
 # 📐 الرياضيات — نظام البكالوريا المصرية — الصف الثاني بكالوريا (الفصل الدراسي الثاني / الترم الثاني)
 
+
+> **حالة المحتوى (2026-12-31):** جدول المحتويات والبنية مُتحقَّقان من الطبعة الرسمية 2026/2027 (`refs/BOOK-MANIFEST.md`)؛ الشرح والنصوص داخل هذا الملف غير مدققين سطرًا بسطر مقابل الكتاب (الاستثناء الوحيد: مادة الفيزياء).
+
 **[⬅️ العودة إلى مواد الترم الثاني — ٢ بكالوريا](../README.md) • [🎓 نظام البكالوريا المصرية](../../../README.md) • [🏠 الصفحة الرئيسية للمستودع](../../../../../README.md)**
 
 | المرحلة / النظام التعليمي | الصف الدراسي | الفصل الدراسي (الترم) | المادة الدراسية |
@@ -36,7 +39,7 @@ https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/ba
 | [chapters/ch01-trigonometric-functions.md](chapters/ch01-trigonometric-functions.md) | الفصل 5: الدوال المثلثية |
 | [chapters/ch02-exponents-and-logarithms.md](chapters/ch02-exponents-and-logarithms.md) | الفصل 6: الأسس واللوغاريتمات |
 | [chapters/ch03-differentiation-and-integration.md](chapters/ch03-differentiation-and-integration.md) | الفصل 7: التفاضل والتكامل |
-| [chapters/ch04-statistical-inference.md](chapters/ch04-statistical-inference.md) | الفصل 8: الاستدلال الإحصائي |
+| [chapters/ch04-statistical-inference.md](chapters/ch04-statistical-inference.md) | الفصل 8: المتغيرات العشوائية (Random Variables) |
 | [glossary.md](glossary.md) | قاموس المصطلحات والمفاهيم |
 | [patterns.md](patterns.md) | أنماط الأسئلة الامتحانية ومفاتيح الحل |
 | [cheatsheet.md](cheatsheet.md) | الملخص السريع للقوانين والقواعد الذهبية |

@@ -1,5 +1,8 @@
 # Quick-Reference Cheatsheet — 2nd Year Baccalaureate English (Term 1 — 2027)
 
+
+> **حالة المحتوى (2026-12-31):** جدول المحتويات والبنية مُتحقَّقان من الطبعة الرسمية 2026/2027 (`refs/BOOK-MANIFEST.md`)؛ الشرح والنصوص داخل هذا الملف غير مدققين سطرًا بسطر مقابل الكتاب (الاستثناء الوحيد: مادة الفيزياء).
+
 ## 1. Curriculum Map: Units, Themes, Grammar & Writing Skills
 
 | Unit | Concept & Theme | Section A Grammar | Section B Grammar | Section C Writing Skill |

@@ -3,6 +3,9 @@ name: baccalaureate-grade2-term1-accounting
 description: "Egyptian Baccalaureate — Grade 2 — Term 1 (نظام البكالوريا المصرية — الصف الثاني بكالوريا — الفصل الدراسي الأول) Accounting curriculum in Arabic. Covers Part 1: Why Accounting (لماذا نتعلم المحاسبة), Double-Entry & Ledgers (قاعدة القيد المزدوج وحسابات دفاتر الأستاذ), Subsidiary Journals (دفاتر اليومية المساعدة), Trial Balance & Errors (ميزان المراجعة وتصحيح الأخطاء), and Financial Statements (القوائم المالية — المنشأة الفردية)."
 ---
 
+
+> **حالة المحتوى (2026-12-31):** جدول المحتويات والبنية مُتحقَّقان من الطبعة الرسمية 2026/2027 (`refs/BOOK-MANIFEST.md`)؛ الشرح والنصوص داخل هذا الملف غير مدققين سطرًا بسطر مقابل الكتاب (الاستثناء الوحيد: مادة الفيزياء).
+
 <!-- argument-hint: [سؤال، مسألة، اسم درس، أو رقم فصل ch00..ch05] -->
 
 # المحاسبة — نظام البكالوريا المصرية — الصف الثاني بكالوريا (الفصل الدراسي الأول / الترم الأول)

@@ -3,6 +3,9 @@ name: baccalaureate-grade2-term1-chemistry
 description: "Egyptian Baccalaureate — Grade 2 — Term 1 (نظام البكالوريا المصرية — الصف الثاني بكالوريا — الفصل الدراسي الأول) Chemistry curriculum in Arabic. Covers Part 1: States of Matter (حالات المادة) and Change & Equilibrium (التغير والاتزان). Use when teaching, explaining, quizzing, or solving problems on gases, solutions, thermochemistry, electrochemistry, kinetics, and ionic equilibrium."
 ---
 
+
+> **حالة المحتوى (2026-12-31):** جدول المحتويات والبنية مُتحقَّقان من الطبعة الرسمية 2026/2027 (`refs/BOOK-MANIFEST.md`)؛ الشرح والنصوص داخل هذا الملف غير مدققين سطرًا بسطر مقابل الكتاب (الاستثناء الوحيد: مادة الفيزياء).
+
 <!-- argument-hint: [سؤال، مسألة، اسم درس، أو رقم فصل ch00..ch04] -->
 
 # الكيمياء — نظام البكالوريا المصرية — الصف الثاني بكالوريا (الفصل الدراسي الأول / الترم الأول)

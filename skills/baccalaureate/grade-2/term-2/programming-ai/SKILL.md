@@ -3,6 +3,9 @@ name: baccalaureate-grade2-term2-programming-ai
 description: "Egyptian Baccalaureate Grade 2 Part 2 Programming & AI (Chapters 5, 6, 7: Data Collection, Cleaning & Web APIs; Statistical Inference, Regression & Data Storytelling; Machine Learning, Neural Networks, LLMs & AI Ethics)."
 ---
 
+
+> **حالة المحتوى (2026-12-31):** جدول المحتويات والبنية مُتحقَّقان من الطبعة الرسمية 2026/2027 (`refs/BOOK-MANIFEST.md`)؛ الشرح والنصوص داخل هذا الملف غير مدققين سطرًا بسطر مقابل الكتاب (الاستثناء الوحيد: مادة الفيزياء).
+
 # البرمجة والذكاء الاصطناعي — الصف الثاني بكالوريا — الجزء الثاني
 
 > **حالة:** قالب هيكلي فقط — لا يوجد محتوى منقول من الكتاب المدرسي الرسمي لهذه المادة في هذا المجمع؛ لا تُعتمد أي معلومة من هذا الملف حتى يُنقل المحتوى يدويًا من الطبعة الرسمية ٢٠٢٦/٢٠٢٧ (انظر `refs/OFFICIAL-BOOKS-INDEX.md`).

@@ -3,6 +3,9 @@ name: baccalaureate-grade2-term1-mathematics
 description: "Egyptian Baccalaureate — Grade 2 — Term 1 (نظام البكالوريا المصرية — الصف الثاني بكالوريا — الفصل الدراسي الأول) Mathematics curriculum in Arabic. Covers the 4 chapters of Part 1: Algebraic Proofs (البراهين الجبرية), Sequences (المتتابعات), Complex Numbers & Equations (الأعداد المركبة والمعادلات), and Geometry & Equations (الهندسة والمعادلات). Use when teaching, explaining, quizzing, or solving problems on proofs, sequences, complex numbers, conics, and geometry-equations."
 ---
 
+
+> **حالة المحتوى (2026-12-31):** جدول المحتويات والبنية مُتحقَّقان من الطبعة الرسمية 2026/2027 (`refs/BOOK-MANIFEST.md`)؛ الشرح والنصوص داخل هذا الملف غير مدققين سطرًا بسطر مقابل الكتاب (الاستثناء الوحيد: مادة الفيزياء).
+
 <!-- argument-hint: [سؤال، مسألة، اسم درس، أو رقم فصل ch00..ch04] -->
 
 # الرياضيات — نظام البكالوريا المصرية — الصف الثاني بكالوريا (الفصل الدراسي الأول / الترم الأول)

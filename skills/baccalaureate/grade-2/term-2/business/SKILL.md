@@ -3,6 +3,9 @@ name: baccalaureate-grade2-term2-business
 description: "Egyptian Baccalaureate — Grade 2 — Term 2 (نظام البكالوريا المصرية — الصف الثاني بكالوريا — الفصل الدراسي الثاني) Business curriculum in Arabic. Covers Part 2: Unit 6 (التسويق — Marketing & 4Ps), Unit 7 (إدارة العمليات والإنتاج — Operations & Production), Unit 8 (إدارة الموارد البشرية — HR & Motivation), Unit 9 (المالية وأداء الأعمال — Financial Management), Unit 10 (الاستراتيجية والتحليل واتخاذ القرار — Strategy & Decision Trees)."
 ---
 
+
+> **حالة المحتوى (2026-12-31):** جدول المحتويات والبنية مُتحقَّقان من الطبعة الرسمية 2026/2027 (`refs/BOOK-MANIFEST.md`)؛ الشرح والنصوص داخل هذا الملف غير مدققين سطرًا بسطر مقابل الكتاب (الاستثناء الوحيد: مادة الفيزياء).
+
 <!-- argument-hint: [سؤال، مسألة، اسم درس، أو رقم فصل ch00..ch05] -->
 
 # الأعمال — نظام البكالوريا المصرية — الصف الثاني بكالوريا (الفصل الدراسي الثاني / الترم الثاني)

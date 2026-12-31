@@ -1,5 +1,8 @@
 # Grammar, Vocabulary & Writing Patterns — 2nd Year Baccalaureate English (Term 1 — 2027)
 
+
+> **حالة المحتوى (2026-12-31):** جدول المحتويات والبنية مُتحقَّقان من الطبعة الرسمية 2026/2027 (`refs/BOOK-MANIFEST.md`)؛ الشرح والنصوص داخل هذا الملف غير مدققين سطرًا بسطر مقابل الكتاب (الاستثناء الوحيد: مادة الفيزياء).
+
 This reference provides step-by-step diagnostic and problem-solving patterns for every question type in the **2nd-year Egyptian Baccalaureate English** exam: **Multiple-Choice Vocabulary & Grammar**, **Sentence Rewrite (`Use the word in brackets`)**, **Cloze Text Completion**, **Reading Comprehension**, **JRE Critical Thinking**, and **Essay / Paragraph / Diary / Leaflet Writing**.
 
 ---
