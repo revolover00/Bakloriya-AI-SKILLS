@@ -1,27 +1,29 @@
-# التربية الدينية — الصف الأول الإعدادي — الفصل الدراسي الأول
+# التربية الدينية — الصف الأول الإعدادي — الفصل الدراسي الأول (الإسلامية والمسيحية)
 
-> **حالة:** قالب هيكلي فقط — لا يوجد محتوى منقول من الكتاب المدرسي الرسمي في هذا المجمع؛ راجع `refs/OFFICIAL-BOOKS-INDEX.md` للطبعة الرسمية ٢٠٢٦/٢٠٢٧.
+> **حالة المحتوى:** مبني على فهرس الكتاب الرسمي (عناوين وأرقام صفحات كما وردت فيه)؛ أما الشرح والأنشطة والأمثلة والأسئلة فلم تُنقل من الكتاب.
+> الكتاب: **التربية الدينية الإسلامية — الصف الأول الإعدادي — الفصل الدراسي الأول** — التربية الدينية الإسلامية — الصف الأول الإعدادي — الفصل الدراسي الأول — العام الدراسي ٢٠٢٦/٢٠٢٧ — 96 صفحة — [الرابط الرسمي (خادم الوزارة)](https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Preparatory/Preparatory1/Term1/StudentBook/Islamic_Education_Prep1_T1.pdf).
 
----
+دليل الوصول إلى مهارة هذه المادة. الشرح التفصيلي وبنك الأسئلة لم يُنقلا من الكتاب الرسمي بعد.
 
-## برومبت التفعيل الفوري (انسخ والصق في أي ذكاء اصطناعي)
+## الملفات المرجعية
+
+| الملف | الحالة |
+|---|---|
+| [SKILL.md](SKILL.md) | فهرس المهارة — محدّث 2026-12-30 |
+| [glossary.md](glossary.md) | مسرد — راجع حالته داخل الملف |
+| [patterns.md](patterns.md) | أنماط الأسئلة — راجع حالته داخل الملف |
+| [cheatsheet.md](cheatsheet.md) | خريطة سريعة |
+| [chapters/ch00-overview.md](chapters/ch00-overview.md) | خريطة الكتاب من فهرسه الرسمي |
+| [chapters/ch01-unit-1-al-islam-din-al-rahma-wal-salam.md](chapters/ch01-unit-1-al-islam-din-al-rahma-wal-salam.md) | الوحدة الأولى: الإسلام دين الرحمة والسلام (ص 6) |
+| [chapters/ch02-unit-2-al-hifaz-ala-al-biya.md](chapters/ch02-unit-2-al-hifaz-ala-al-biya.md) | الوحدة الثانية: الحفاظ على البيئة والنظافة (ص 34) |
+| [chapters/ch03-unit-3-min-adab-al-islamiya.md](chapters/ch03-unit-3-min-adab-al-islamiya.md) | الوحدة الثالثة: من الآداب الإسلامية (ص 64) |
+
+## برومبت التفعيل (انسخ والصق في أي ذكاء اصطناعي)
 
 ```text
-أنت معلمي الخبير في التربية الدينية — الصف الأول الإعدادي — الفصل الدراسي الأول.
-اقرأ دليل التوجيه الرئيسي للمستودع من الرابط التالي لتصل تلقائيًا إلى مهارة المادة وفصولها:
+أنت معلمي الخبير في التربية الدينية — الصف الأول الإعدادي — الفصل الدراسي الأول (الإسلامية والمسيحية).
+اقرأ دليل التوجيه الرئيسي للمستودع من الرابط التالي:
 https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/AGENTS.md
-
-اشرح لي الدروس خطوة بخطوة، واختبرني بأسئلة متدرجة (سهل، متوسط، متقدم) مع تعليل سبب صحة الإجابة وسبب خطأ باقي الاختيارات.
+ثم افتح مهارة هذه المادة من: skills/preparatory/grade-1/term-1/religious-education/
+التزم بأن الكتاب الرسمي هو المصدر الوحيد، ولا تُجب بمعلومة لا تجدها فيه.
 ```
-
----
-
-## محتويات المهارة والفصول الدراسية
-- [فهرس المهارة (`SKILL.md`)](SKILL.md)
-- [قاموس المصطلحات (`glossary.md`)](glossary.md)
-- [أنماط الأسئلة (`patterns.md`)](patterns.md)
-- [الملخص السريع (`cheatsheet.md`)](cheatsheet.md)
-- [خريطة المنهج (`chapters/ch00-overview.md`)](chapters/ch00-overview.md)
-- [الوحدة الأولى: المفاهيم والقواعد التأسيسية (religious-education — الفصل الدراسي الأول) (`chapters/ch01-unit1-foundations-and-concepts.md`)](chapters/ch01-unit1-foundations-and-concepts.md)
-- [الوحدة الثانية: القوانين والتطبيقات والتحليل (religious-education — الفصل الدراسي الأول) (`chapters/ch02-unit2-applications-and-laws.md`)](chapters/ch02-unit2-applications-and-laws.md)
-- [الوحدة الثالثة: المسائل المتقدمة والتدريبات الشاملة (religious-education — الفصل الدراسي الأول) (`chapters/ch03-unit3-advanced-problems-and-exam-bank.md`)](chapters/ch03-unit3-advanced-problems-and-exam-bank.md)

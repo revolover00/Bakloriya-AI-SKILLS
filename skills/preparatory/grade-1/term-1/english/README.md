@@ -1,27 +1,34 @@
 # اللغة الإنجليزية — الصف الأول الإعدادي — الفصل الدراسي الأول
 
-> **حالة:** قالب هيكلي فقط — لا يوجد محتوى منقول من الكتاب المدرسي الرسمي في هذا المجمع؛ راجع `refs/OFFICIAL-BOOKS-INDEX.md` للطبعة الرسمية ٢٠٢٦/٢٠٢٧.
+> **حالة المحتوى:** مبني على فهرس الكتاب الرسمي (عناوين وأرقام صفحات كما وردت فيه)؛ أما الشرح والأنشطة والأمثلة والأسئلة فلم تُنقل من الكتاب.
+> الكتاب: **ENGLISH — Preparatory Schools, Year One, Term 1** — اللغة الإنجليزية — الصف الأول الإعدادي — الفصل الدراسي الأول (الطبعة الإنجليزية) — العام الدراسي ٢٠٢٦/٢٠٢٧ — 113 صفحة — [الرابط الرسمي (خادم الوزارة)](https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Preparatory/Preparatory1/Term1/StudentBook/English_Prep1_T1.pdf).
 
----
+دليل الوصول إلى مهارة هذه المادة. الشرح التفصيلي وبنك الأسئلة لم يُنقلا من الكتاب الرسمي بعد.
 
-## برومبت التفعيل الفوري (انسخ والصق في أي ذكاء اصطناعي)
+## الملفات المرجعية
+
+| الملف | الحالة |
+|---|---|
+| [SKILL.md](SKILL.md) | فهرس المهارة — محدّث 2026-12-30 |
+| [glossary.md](glossary.md) | مسرد — راجع حالته داخل الملف |
+| [patterns.md](patterns.md) | أنماط الأسئلة — راجع حالته داخل الملف |
+| [cheatsheet.md](cheatsheet.md) | خريطة سريعة |
+| [chapters/ch00-overview.md](chapters/ch00-overview.md) | خريطة الكتاب من فهرسه الرسمي |
+| [chapters/ch01-unit-1-life-in-a-digital-world.md](chapters/ch01-unit-1-life-in-a-digital-world.md) | Unit 1: Life in a Digital World (ص 13) |
+| [chapters/ch02-unit-2-learning-to-learn.md](chapters/ch02-unit-2-learning-to-learn.md) | Unit 2: Learning to Learn (ص 27) |
+| [chapters/ch03-unit-3-role-models.md](chapters/ch03-unit-3-role-models.md) | Unit 3: Role Models (ص 41) |
+| [chapters/ch04-review-1.md](chapters/ch04-review-1.md) | Review 1 (ص 55) |
+| [chapters/ch05-unit-4-smart-choices.md](chapters/ch05-unit-4-smart-choices.md) | Unit 4: Smart Choices (ص 59) |
+| [chapters/ch06-unit-5-future-dreams.md](chapters/ch06-unit-5-future-dreams.md) | Unit 5: Future Dreams (ص 73) |
+| [chapters/ch07-unit-6-global-citizens.md](chapters/ch07-unit-6-global-citizens.md) | Unit 6: Global Citizens (ص 87) |
+| [chapters/ch08-review-2.md](chapters/ch08-review-2.md) | Review 2 (ص 101) |
+
+## برومبت التفعيل (انسخ والصق في أي ذكاء اصطناعي)
 
 ```text
 أنت معلمي الخبير في اللغة الإنجليزية — الصف الأول الإعدادي — الفصل الدراسي الأول.
-اقرأ دليل التوجيه الرئيسي للمستودع من الرابط التالي لتصل تلقائيًا إلى مهارة المادة وفصولها:
+اقرأ دليل التوجيه الرئيسي للمستودع من الرابط التالي:
 https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/AGENTS.md
-
-اشرح لي الدروس خطوة بخطوة، واختبرني بأسئلة متدرجة (سهل، متوسط، متقدم) مع تعليل سبب صحة الإجابة وسبب خطأ باقي الاختيارات.
+ثم افتح مهارة هذه المادة من: skills/preparatory/grade-1/term-1/english/
+التزم بأن الكتاب الرسمي هو المصدر الوحيد، ولا تُجب بمعلومة لا تجدها فيه.
 ```
-
----
-
-## محتويات المهارة والفصول الدراسية
-- [فهرس المهارة (`SKILL.md`)](SKILL.md)
-- [قاموس المصطلحات (`glossary.md`)](glossary.md)
-- [أنماط الأسئلة (`patterns.md`)](patterns.md)
-- [الملخص السريع (`cheatsheet.md`)](cheatsheet.md)
-- [خريطة المنهج (`chapters/ch00-overview.md`)](chapters/ch00-overview.md)
-- [الوحدة الأولى: المفاهيم والقواعد التأسيسية (english — الفصل الدراسي الأول) (`chapters/ch01-unit1-foundations-and-concepts.md`)](chapters/ch01-unit1-foundations-and-concepts.md)
-- [الوحدة الثانية: القوانين والتطبيقات والتحليل (english — الفصل الدراسي الأول) (`chapters/ch02-unit2-applications-and-laws.md`)](chapters/ch02-unit2-applications-and-laws.md)
-- [الوحدة الثالثة: المسائل المتقدمة والتدريبات الشاملة (english — الفصل الدراسي الأول) (`chapters/ch03-unit3-advanced-problems-and-exam-bank.md`)](chapters/ch03-unit3-advanced-problems-and-exam-bank.md)
