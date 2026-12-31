@@ -1,22 +1,24 @@
 ---
 name: preparatory-grade-2-term-1-social-studies
-description: "Egyptian Preparatory grade-2 term-1 الدراسات الاجتماعية (الجغرافيا والتاريخ) curriculum skill."
+description: "Egyptian Preparatory grade-2 term-1 Social Studies skill grounded in the official Ministry 2026/2027 student book."
 ---
 
-# الدراسات الاجتماعية (الجغرافيا والتاريخ) — الصف الثاني الإعدادي — الفصل الدراسي الأول
+# الدراسات الاجتماعية (مصر وعلاقتها بآسيا وأوروبا — الأرض والحضارة والتنمية) — الصف الثاني الإعدادي — الفصل الدراسي الأول
 
-> **حالة:** قالب هيكلي فقط — لا يوجد محتوى منقول من الكتاب المدرسي الرسمي لهذه المادة في هذا المجمع؛ لا تُعتمد أي معلومة من هذا الملف حتى يُنقل المحتوى يدويًا من الطبعة الرسمية ٢٠٢٦/٢٠٢٧ (انظر `refs/OFFICIAL-BOOKS-INDEX.md`).
+> **حالة المحتوى:** مبني على فهرس الكتاب الرسمي (عناوين وأرقام صفحات كما وردت فيه)؛ أما الشرح والأنشطة والأمثلة والأسئلة فلم تُنقل من الكتاب.
+> الكتاب: **الدراسات الاجتماعية — مصر وعلاقتها بآسيا وأوروبا (الأرض والحضارة والتنمية)** — الصف الثاني الإعدادي — الفصل الدراسي الأول — العام الدراسي ٢٠٢٦/٢٠٢٧ — 106 صفحة — [الرابط الرسمي (خادم الوزارة)](https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Preparatory/Preparatory2/Term1/StudentBook/social_studies_prep2_t1.pdf).
 
----
+مهارة توجيه تشير إلى الكتاب المدرسي الرسمي بصفته المصدر الوحيد المعتمد. الشرح والأسئلة والإجابات **لم تُنقل من الكتاب بعد**.
 
 ## الملفات المرجعية وفهرس الفصول
 
-| الملف | الوصف | الرابط |
-|---|---|---|
-| **قاموس المصطلحات** | التعريفات والقوانين والمصطلحات المقررة | [glossary.md](glossary.md) |
-| **أنماط الأسئلة** | الأنماط الامتحانية المتكررة ومفاتيح الحل | [patterns.md](patterns.md) |
-| **الملخص السريع** | مراجعة ليلة الامتحان والقوانين والقواعد الذهبية | [cheatsheet.md](cheatsheet.md) |
-| **ch00** | نظرة عامة وخريطة المنهج | [chapters/ch00-overview.md](chapters/ch00-overview.md) |
-| **ch01** | الوحدة الأولى: المفاهيم والقواعد التأسيسية (social-studies — الفصل الدراسي الأول) | [chapters/ch01-unit1-foundations-and-concepts.md](chapters/ch01-unit1-foundations-and-concepts.md) |
-| **ch02** | الوحدة الثانية: القوانين والتطبيقات والتحليل (social-studies — الفصل الدراسي الأول) | [chapters/ch02-unit2-applications-and-laws.md](chapters/ch02-unit2-applications-and-laws.md) |
-| **ch03** | الوحدة الثالثة: المسائل المتقدمة والتدريبات الشاملة (social-studies — الفصل الدراسي الأول) | [chapters/ch03-unit3-advanced-problems-and-exam-bank.md](chapters/ch03-unit3-advanced-problems-and-exam-bank.md) |
+| الملف | الحالة |
+|---|---|
+| [glossary.md](glossary.md) | مسرد — راجع حالته داخل الملف |
+| [patterns.md](patterns.md) | أنماط الأسئلة — راجع حالته داخل الملف |
+| [cheatsheet.md](cheatsheet.md) | خريطة سريعة |
+| [chapters/ch00-overview.md](chapters/ch00-overview.md) | خريطة الكتاب من فهرسه الرسمي |
+| [chapters/ch01-unit-1-physical-features.md](chapters/ch01-unit-1-physical-features.md) | الوحدة الأولى: الملامح الطبيعية لقارتي آسيا وأوروبا — ص 8 |
+| [chapters/ch02-unit-2-ancient-civilizations-asia.md](chapters/ch02-unit-2-ancient-civilizations-asia.md) | الوحدة الثانية: الحضارات القديمة في قارة آسيا وعلاقتها بمصر — ص 28 |
+| [chapters/ch03-unit-3-ecosystems.md](chapters/ch03-unit-3-ecosystems.md) | الوحدة الثالثة: النُّظم البيئية في قارتي آسيا وأوروبا — ص 58 |
+| [chapters/ch04-unit-4-ancient-civilizations-europe.md](chapters/ch04-unit-4-ancient-civilizations-europe.md) | الوحدة الرابعة: الحضارات القديمة في قارة أوروبا وعلاقتها بمصر — ص 82 |

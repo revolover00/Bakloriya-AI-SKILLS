@@ -1,22 +1,22 @@
 ---
-name: preparatory-grade-2-term-1-ict
-description: "Egyptian Preparatory grade-2 term-1 الكمبيوتر وتكنولوجيا المعلومات والاتصالات curriculum skill."
+name: preparatory-grade-2-term-1-ict-arabic
+description: "Egyptian Preparatory grade-2 term-1 ICT Arabic skill grounded in the official Ministry 2026/2027 student book."
 ---
 
-# الكمبيوتر وتكنولوجيا المعلومات والاتصالات — الصف الثاني الإعدادي — الفصل الدراسي الأول
+# الحاسب وتقنية المعلومات (عربي) — الصف الثاني الإعدادي — الفصل الدراسي الأول
 
-> **حالة:** قالب هيكلي فقط — لا يوجد محتوى منقول من الكتاب المدرسي الرسمي لهذه المادة في هذا المجمع؛ لا تُعتمد أي معلومة من هذا الملف حتى يُنقل المحتوى يدويًا من الطبعة الرسمية ٢٠٢٦/٢٠٢٧ (انظر `refs/OFFICIAL-BOOKS-INDEX.md`).
+> **حالة المحتوى:** مبني على فهرس الكتاب الرسمي (عناوين وأرقام صفحات كما وردت فيه)؛ أما الشرح والأنشطة والأمثلة والأسئلة فلم تُنقل من الكتاب.
+> الكتاب: **الحاسب وتقنية المعلومات (عربي)** — الصف الثاني الإعدادي — الفصل الدراسي الأول — العام 2026/2027 — العام الدراسي ٢٠٢٦/٢٠٢٧ — 93 صفحة — [الرابط الرسمي (خادم الوزارة)](https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Preparatory/Preparatory2/Term1/StudentBook/ICT_ARABIC_Prp2_TR1.pdf).
 
----
+مهارة توجيه تشير إلى الكتاب المدرسي الرسمي بصفته المصدر الوحيد المعتمد. الشرح والأسئلة والإجابات **لم تُنقل من الكتاب بعد**.
 
 ## الملفات المرجعية وفهرس الفصول
 
-| الملف | الوصف | الرابط |
-|---|---|---|
-| **قاموس المصطلحات** | التعريفات والقوانين والمصطلحات المقررة | [glossary.md](glossary.md) |
-| **أنماط الأسئلة** | الأنماط الامتحانية المتكررة ومفاتيح الحل | [patterns.md](patterns.md) |
-| **الملخص السريع** | مراجعة ليلة الامتحان والقوانين والقواعد الذهبية | [cheatsheet.md](cheatsheet.md) |
-| **ch00** | نظرة عامة وخريطة المنهج | [chapters/ch00-overview.md](chapters/ch00-overview.md) |
-| **ch01** | الوحدة الأولى: المفاهيم والقواعد التأسيسية (ict — الفصل الدراسي الأول) | [chapters/ch01-unit1-foundations-and-concepts.md](chapters/ch01-unit1-foundations-and-concepts.md) |
-| **ch02** | الوحدة الثانية: القوانين والتطبيقات والتحليل (ict — الفصل الدراسي الأول) | [chapters/ch02-unit2-applications-and-laws.md](chapters/ch02-unit2-applications-and-laws.md) |
-| **ch03** | الوحدة الثالثة: المسائل المتقدمة والتدريبات الشاملة (ict — الفصل الدراسي الأول) | [chapters/ch03-unit3-advanced-problems-and-exam-bank.md](chapters/ch03-unit3-advanced-problems-and-exam-bank.md) |
+| الملف | الحالة |
+|---|---|
+| [glossary.md](glossary.md) | مسرد — راجع حالته داخل الملف |
+| [patterns.md](patterns.md) | أنماط الأسئلة — راجع حالته داخل الملف |
+| [cheatsheet.md](cheatsheet.md) | خريطة سريعة |
+| [chapters/ch00-overview.md](chapters/ch00-overview.md) | خريطة الكتاب من فهرسه الرسمي |
+| [chapters/ch01-unit-1-ai-and-digital-data.md](chapters/ch01-unit-1-ai-and-digital-data.md) | الوحدة الأولى: الذكاء الاصطناعي وحماية بياناتنا الرقمية (Artificial Intelligence and Protecting Our Digital Data) — ص 4 |
+| [chapters/ch02-unit-2-website-design.md](chapters/ch02-unit-2-website-design.md) | الوحدة الثانية: تصميم وإنشاء مواقع الويب (Website Design and Creation) — ص 44 |
