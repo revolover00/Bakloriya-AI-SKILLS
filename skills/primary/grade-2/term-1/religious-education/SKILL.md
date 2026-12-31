@@ -19,5 +19,5 @@ description: "Egyptian Primary grade-2 term-1 religious education skill grounded
 | [cheatsheet.md](cheatsheet.md) | خريطة سريعة |
 | [chapters/ch00-overview.md](chapters/ch00-overview.md) | خريطة الكتاب من فهرسه الرسمي |
 | [chapters/ch01-unit-1-al-tawakkul-ala-allah.md](chapters/ch01-unit-1-al-tawakkul-ala-allah.md) | الوحدة الأولى: التوكل على الله (تعالى) — ص 8 |
-| [chapters/ch02-unit-2-min-ni'am-allah.md](chapters/ch02-unit-2-min-ni'am-allah.md) | الوحدة الثانية: من نعم الله (تعالى) — ص 36 |
+| [chapters/ch02-unit-2-min-niyam-allah.md](chapters/ch02-unit-2-min-niyam-allah.md) | الوحدة الثانية: من نعم الله (تعالى) — ص 36 |
 | [chapters/ch03-unit-3-al-shukr-lillah.md](chapters/ch03-unit-3-al-shukr-lillah.md) | الوحدة الثالثة: الشكر لله (تعالى) — ص 63 |

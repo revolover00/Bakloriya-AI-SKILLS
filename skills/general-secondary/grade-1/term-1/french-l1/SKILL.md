@@ -1,3 +1,5 @@
+> **تنبيه مصدر (2026-12-29):** هذا القسم **غير مدقق** — لم تتم مقابلته بأي مصدر موثوق (الكتب الوزارية أو Gem أو غيرها) في فحص 2026-12-29. المحتوى هيكلي فقط وغير معتمد علميًا. `needs_source: unreviewed`. راجع ملاحظة «حالة الإنجاز وحدود التحقق» في README الجذري.
+
 ---
 name: general-secondary-grade1-term1-french-l1
 description: "Egyptian General Secondary Grade 1 term-1 French First Foreign Language (Champion 1 & Deux ans de vacances)."

@@ -1,3 +1,5 @@
+> **تنبيه مصدر (2026-12-29):** هذا القسم **غير مدقق** — لم تتم مقابلته بأي مصدر موثوق (الكتب الوزارية أو Gem أو غيرها) في فحص 2026-12-29. المحتوى هيكلي فقط وغير معتمد علميًا. `needs_source: unreviewed`. راجع ملاحظة «حالة الإنجاز وحدود التحقق» في README الجذري.
+
 ---
 name: general-secondary-grade1-term2-french
 description: "Egyptian general-secondary Grade 1 Term 2 French Second Foreign Language (Club @dos plus 1 Unités 3 & 4 pp. 38–69 + DELF pp. 107–123)."

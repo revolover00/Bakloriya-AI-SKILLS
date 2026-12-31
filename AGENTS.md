@@ -4,8 +4,8 @@
 تم تنظيم المستودع هرميًّا بدقة حسب:
 **المرحلة / النظام التعليمي (`baccalaureate` البكالوريا المصرية | `general-secondary` الثانوية العامة | `preparatory` الإعدادية | `primary` الابتدائية) $\leftarrow$ الصف الدراسي (`grade-1` | `grade-2` | `grade-3`) $\leftarrow$ الفصل الدراسي / الترم (`term-1` الترم الأول | `term-2` الترم الثاني) $\leftarrow$ المادة الدراسية.**
 
-> **تنبيه حالة المحتوى (2026-12-31):** لا توجد أي مادة «مكتملة المحتوى» في هذا المستودع. المادة الوحيدة التي روجعت على مستوى المحتوى سطرًا بسطر مقابل الكتب المدرسية الرسمية 2026/2027 هي **فيزياء الصف الثاني بكالوريا (الترم الأول والثاني)**. باقي مواد ثاني بكالوريا (٣٠ مادة): البنية والفهارس مُتحقَّقة من كتب الوزارة الرسمية — والنصوص غير مدققة سطرًا بسطر، وكل ملف يحمل سطر «حالة المحتوى» يبين درجته. **2026-12-31:** حُذفت فصول «الإنجليزية ترم أول» (ch01–ch11) وفصول «العربية ترم ثاني» (ch01–ch06) ومسانداتها «المولّدة آليًا / المزاعمة لإجابات رسمية» واستُبدلت بملفات تمهيدية تستهدف مواطن الكتاب الرسمي (وسم «تمهيدي وغير مكتمل») — والفيزياء مستثناة. فصول العربية ترم ثاني `ch00-overview` تنقل فهرسي الجزء الثاني والقصة فقط. **الإسبانية والإيطالية — الترم الثاني:** الجزء الثاني غير منشور رسميًا — لا يمكن التحقق منه. **837 فصلاً (2026-12-30)** كانت محتوى مُولّدًا آليًا وحُذفت واستُبدلت بملفات «تمهيدي وغير مكتمل» — **العدد الحالي للوسم داخل `skills/`: 2235 ملفًا من أصل 2989** (راجع `refs/VERIFICATION-REPORT-2027-OFFICIAL.md` و`refs/BOOK-MANIFEST.md`). لا تعتمد على أي شرح أو مثال في هذا المستودع كمصدر علمي حتى تُقرأ المادة من الكتاب الرسمي.
-**الفيزياء:** أُضيفت مادة **الفيزياء الترم الثاني** (الأبواب كما في الكتاب الرسمي — انظر القسم «٢-ثانيًا» بالأسفل)، ووُسِّعت فيزياء الترم الأول لتشمل فصل الموجات (`ch13`–`ch23`) بجانب الميكانيكا (`ch00`–`ch12`) — انظر القسم «٢».
+> **تنبيه حالة المحتوى (2026-12-31):** لا توجد أي مادة «مكتملة المحتوى» في هذا المستودع. المادة الوحيدة التي روجعت على مستوى المحتوى سطرًا بسطر مقابل الكتب المدرسية الرسمية ٢٠٢٦/٢٠٢٧ هي **فيزياء الصف الثاني بكالوريا (الترم الأول والثاني)**. باقي مواد ثاني بكالوريا (٣٠ مادة): البنية والفهارس مُتحقَّقة من كتب الوزارة الرسمية — والنصوص غير مدققة سطرًا بسطر، وكل ملف يحمل سطر «حالة المحتوى» يبين درجته. **2026-12-31:** حُذفت فصول «الإنجليزية ترم أول» (ch01–ch11) وفصول «العربية ترم ثاني» (ch01–ch06) ومسانداتها «المولّدة آليًا / المزاعمة لإجابات رسمية» واستُبدلت بملفات تمهيدية تستهدف مواطن الكتاب الرسمي (وسم «تمهيدي وغير مكتمل») — والفيزياء مستثناة. فصول العربية ترم ثاني `ch00-overview` تنقل فهرسي الجزء الثاني والقصة فقط. **الإسبانية والإيطالية — الترم الثاني:** الجزء الثاني غير منشور رسميًا — لا يمكن التحقق منه. **837 فصلاً (2026-12-30)** كانت محتوى مُولّدًا آليًا وحُذفت واستُبدلت بملفات «تمهيدي وغير مكتمل» — **العدد الحالي للوسم داخل `skills/`: 2235 ملفًا من أصل 2989** (راجع `refs/VERIFICATION-REPORT-2027-OFFICIAL.md` و`refs/BOOK-MANIFEST.md`). لا تعتمد على أي شرح أو مثال في هذا المستودع كمصدر علمي حتى تُقرأ المادة من الكتاب الرسمي.
+**الفيزياء:** أُضيفت مادة **الفيزياء الترم الثاني** (الأبواب كما في الكتاب الرسمي — انظر القسم «٢-ثانيًا» بالأسفل)، ووُسِّعت فيزياء الترم الأول لتشمل فصل الموجات (`ch13`–`ch23`) بجانب الميكانيكا (`ch00`–`ch12`) — انظر القسم «٢». خرائط المصادر التفصيلية (كتاب الوزارة الحاكم وتواريخ الفحص وحالة كل ملف) في `source-map.md` داخل مادة الفيزياء (الترمان) والعربية والإنجليزية والتاريخ — وهي تسجّل موقف المصادر وقت كتابة هذا الملف، وقد استُكملت بعدها مراجعة الفيزياء سطرًا بسطر مقابل الكتاب المدرسي الرسمي الكامل.
 
 ---
 
@@ -18,7 +18,7 @@
 
 2. **قواعد الشرح والحل حسب المادة (الصف الثاني بكالوريا — الفصل الدراسي الأول `term-1`):**
    - **اللغة العربية (`arabic`):** اشرح النصوص المعلوماتية والنثرية والشعرية من خلال البنية الفكرية والحجاجية (الأطروحة، الزعم، التفنيد، العلاقات الضمنية، الصور الحسية والبيانية والكلية والممتدة)، وفي أسئلة النحو والبلاغة والإملاء التزم بعرض **خطوات الحل ببساطة (تحديد نوع الجملة وموقع الكلمة $\leftarrow$ فحص الشروط $\leftarrow$ الحكم الإعرابي أو البلاغي أو الإملائي)**، وفي روائع الأدب العربي ركز على عناصر البناء الروائي والموازنات النقدية.
-   - **الفيزياء (`physics`):** التزم برموز وقوانين المنهج المصري ($P$ لكمية التحرك، $J$ للدفع، $M$ للعزم، $e$ لمعامل الارتداد، $g = 9.8\text{ m/s}^2$ ما لم يُذكر $10$)، وقاعدة تحليل المتجهات (*المحور المجاور للزاوية يأخذ $\cos\theta$ والآخر يأخذ $\sin\theta$*)، وحل المسائل بالخطوات السبع دون تقريب مبكر.
+   - **الفيزياء (`physics`):** التزم برموز وقوانين المنهج المصري ($M$ للعزم، $F_s$، $k$ لثابت الزنبرك، $T$ للزمن الدوري، $ω$ للسرعة الزاوية ($ω=2πf=2π/T$)، $f$ للتردد و`g = 9.8\text{ m/s}^2$ و`π = 3.14` وفق الكتاب الوزاري)، وقانون سنيل، وقاعدة تحليل المتجهات (*المحور المجاور للزاوية يأخذ $\cos\theta$ والآخر يأخذ $\sin\theta$*)، وحل المسائل بالخطوات السبع دون تقريب مبكر. ملاحظة: الكتاب المدرسي «الفيزياء — الجزء الأول» يغطي الدروس **1-1 حتى 12-1** (الميكانيكا: السرعة النسبية، المقذوفات، عزم القوة، الاتزان، القدرة والكفاءة، كمية التحرك والدفع وحفظ كمية التحرك، الطاقة الميكانيكية للمقذوف، الحركة الدائرية، قوانين كبلر والجاذبية) والدروس **1-2 حتى 11-2** (الاهتزازات والموجات والبصريات) — وقد بنيت الفصول عليه وراجعته سطرًا بسطر. أما مجلد `out-of-scope/` فهو نسخة قديمة من المستودع (غير مدققة، `needs_source`) ولا تُعتمد بدلًا من الفصول المراجعة.
    - **التاريخ الوطني (`history`):** التزم بالتعريفات الرسمية للمفاهيم، وركز على العلاقات السببية (`ما العلاقة`)، والبرهنة التاريخية (`دلل`)، والموازنة بين الآراء بالشواهد، وتحليل المقولات والنصوص التاريخية.
    - **اللغة الإنجليزية (`english`):** اشرح المفردات وفروق الكلمات (`Focus on Vocabulary`) وقواعد الجرامر باللغتين الإنجليزية والعربية، وطبّق استراتيجية التفكير النقدي الرسمية **`JRE (Justify – Reason – Evidence)`** في أسئلة القراءة والاستماع، وقوالب الكتابة في `Section C`.
 
@@ -58,6 +58,7 @@
   - مسرد المصطلحات النقدية والبلاغية والنحوية ومعجم اللغويات: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/arabic/glossary.md`
   - أنماط الأسئلة واستراتيجيات الحل والإعراب والموازنات: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/arabic/patterns.md`
   - الملخص السريع الشامل للنحو والبلاغة والإملاء والأدب: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/arabic/cheatsheet.md`
+  - خريطة مصادر المادة: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/arabic/source-map.md`
 
 - **فصول ودروس المنهج (`chapters/`):**
   - `ch00` (نظرة عامة وخريطة منهج اللغة العربية — الترم الأول): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/arabic/chapters/ch00-overview-and-curriculum-map.md`
@@ -79,6 +80,7 @@
 - **الملفات المرجعية العامة:**
   - دليل المادة: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/README.md`
   - الفهرس وبروتوكول الحل (٧ خطوات): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/SKILL.md`
+  - خريطة مصادر المادة (2026-12-29 — تسجل موقف المصادر وقتها؛ استُكملت بعدها مراجعة الفيزياء سطرًا بسطر مقابل الكتاب المدرسي الرسمي): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/source-map.md`
   - **كل القوانين مرتبة حسب الدروس:** `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/LAWS.md`
   - قاموس المصطلحات العلمية: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/glossary.md`
   - قوالب قياسية لحل المسائل: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/patterns.md`
@@ -120,6 +122,7 @@
   - مسرد المفاهيم الرسمية والشخصيات والمعاهدات: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/history/glossary.md`
   - أنماط الأسئلة الـ 7 واستراتيجيات الحل: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/history/patterns.md`
   - الخط الزمني الشامل وجداول المقارنات والمقولات: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/history/cheatsheet.md`
+  - خريطة مصادر المادة: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/history/source-map.md`
 
 - **فصول ودروس المنهج (`chapters/`):**
   - `ch00` (نظرة عامة وخريطة المنهج): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/history/chapters/ch00-overview-and-curriculum-map.md`
@@ -146,6 +149,7 @@
   - قاموس المفردات وفروق الكلمات (`Key Vocabulary & Focus`): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/english/glossary.md`
   - أنماط الجرامر وتحويلات `Rewrite` وقوالب الكتابة: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/english/patterns.md`
   - الملخص السريع للوحدات الخمس والقواعد الذهبية: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/english/cheatsheet.md`
+  - خريطة مصادر المادة: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/english/source-map.md`
 
 - **فصول ووحدات المنهج (`chapters/`):**
   - `ch00` (نظرة عامة + استراتيجية `JRE` — بدون إجابات «رسمية»): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/english/chapters/ch00-overview-and-jre-strategy.md`

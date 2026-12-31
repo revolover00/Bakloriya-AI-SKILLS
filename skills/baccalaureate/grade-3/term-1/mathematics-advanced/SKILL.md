@@ -1,3 +1,5 @@
+> **تنبيه مصدر (2026-12-29):** هذا القسم **غير مدقق** — لم تتم مقابلته بأي مصدر موثوق (الكتب الوزارية أو Gem أو غيرها) في فحص 2026-12-29. المحتوى هيكلي فقط وغير معتمد علميًا. `needs_source: unreviewed`. راجع ملاحظة «حالة الإنجاز وحدود التحقق» في README الجذري.
+
 ---
 name: baccalaureate-grade3-term1-mathematics-advanced
 description: "Egyptian Baccalaureate Grade 3 Part 1 Advanced Mathematics (Algebra & Complex Numbers, 3D Solid Analytic Geometry & Matrices, Differential & Integral Calculus)."

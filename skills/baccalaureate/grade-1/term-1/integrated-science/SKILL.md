@@ -1,3 +1,5 @@
+> **تنبيه مصدر (2026-12-29):** هذا القسم **غير مدقق** — لم تتم مقابلته بأي مصدر موثوق (الكتب الوزارية أو Gem أو غيرها) في فحص 2026-12-29. المحتوى هيكلي فقط وغير معتمد علميًا. `needs_source: unreviewed`. راجع ملاحظة «حالة الإنجاز وحدود التحقق» في README الجذري.
+
 ---
 name: baccalaureate-grade1-term1-integrated-science
 description: "Egyptian baccalaureate Grade 1 Term 1 Integrated Science (114 pp., 2 Units, 14 Lessons: Unit 1 Aquatic Ecosystem [Lessons 1–10, pp. 5–67] & Unit 2 The Atmosphere [Lessons 1–4, pp. 68–114])."

@@ -1,3 +1,5 @@
+> **تنبيه مصدر (2026-12-29):** هذا القسم **غير مدقق** — لم تتم مقابلته بأي مصدر موثوق (الكتب الوزارية أو Gem أو غيرها) في فحص 2026-12-29. المحتوى هيكلي فقط وغير معتمد علميًا. `needs_source: unreviewed`. راجع ملاحظة «حالة الإنجاز وحدود التحقق» في README الجذري.
+
 ---
 name: general-secondary-grade1-term2-philosophy-logic
 description: "Egyptian general-secondary Grade 1 Term 2 Logic (Unit 2 Logic, Chapters 1 & 2, 11 Topics pp. 47–102: Definition & Importance of Logic, Thinking Errors, Logic & Language, Logical Terms, Intension & Extension, Propositions, Square of Opposition & Aristotelean Syllogism)."

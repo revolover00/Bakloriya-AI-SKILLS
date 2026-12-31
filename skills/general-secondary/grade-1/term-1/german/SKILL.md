@@ -1,3 +1,5 @@
+> **تنبيه مصدر (2026-12-29):** هذا القسم **غير مدقق** — لم تتم مقابلته بأي مصدر موثوق (الكتب الوزارية أو Gem أو غيرها) في فحص 2026-12-29. المحتوى هيكلي فقط وغير معتمد علميًا. `needs_source: unreviewed`. راجع ملاحظة «حالة الإنجاز وحدود التحقق» في README الجذري.
+
 ---
 name: general-secondary-grade1-term1-german
 description: "Egyptian general-secondary Grade 1 Term 1 German Second Foreign Language (Schritte international 1 Lektionen 1 & 2 pp. 8–27 + Arbeitsbuch pp. 52–70)."

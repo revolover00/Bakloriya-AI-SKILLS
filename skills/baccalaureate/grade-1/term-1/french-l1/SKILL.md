@@ -1,3 +1,5 @@
+> **تنبيه مصدر (2026-12-29):** هذا القسم **غير مدقق** — لم تتم مقابلته بأي مصدر موثوق (الكتب الوزارية أو Gem أو غيرها) في فحص 2026-12-29. المحتوى هيكلي فقط وغير معتمد علميًا. `needs_source: unreviewed`. راجع ملاحظة «حالة الإنجاز وحدود التحقق» في README الجذري.
+
 ---
 name: baccalaureate-grade1-term1-french-l1
 description: "Egyptian baccalaureate Grade 1 Term 1 French First Foreign Language (Champion 1 Unités 1–3 + Bilan 1 pp. 8–47 + Jules Verne's Deux ans de vacances Chapitres I–IV)."
