@@ -85,7 +85,7 @@
   - قاموس المصطلحات العلمية (`needs_source` حتى المعاينة الوزارية): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/glossary.md`
   - قوالب حل المسائل (`needs_source`): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/patterns.md`
   - الملخص السريع (`needs_source`): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/cheatsheet.md`
-  - خريطة مصادر المادة (2026-12-29): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/source-map.md`
+  - خريطة مصادر المادة (2026-12-29) — سجل داخلي (لا تُشاركه في النماذج العامة): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/source-map.md`
 
 - **فصول المنهج (`chapters/`) — أُعيدت هيكلتها للوزاري 2027 (الجزء الأول):**
   - `ch00` (الكميات والوحدات والمتجهات — مدخل): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/chapters/ch00-intro-quantities-units-vectors.md`
