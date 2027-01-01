@@ -80,7 +80,7 @@
 - **الملفات المرجعية العامة:**
   - دليل المادة: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/README.md`
   - الفهرس وبروتوكول الحل (٧ خطوات): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/SKILL.md`
-  - خريطة مصادر المادة (2026-12-29 — تسجل موقف المصادر وقتها؛ استُكملت بعدها مراجعة الفيزياء سطرًا بسطر مقابل الكتاب المدرسي الرسمي): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/source-map.md`
+  - خريطة مصادر المادة (2026-12-29 — تسجل موقف المصادر وقتها؛ استُكملت بعدها مراجعة الفيزياء سطرًا بسطر مقابل الكتاب المدرسي الرسمي): `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/source-map.md`
   - **كل القوانين مرتبة حسب الدروس:** `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/LAWS.md`
   - قاموس المصطلحات العلمية: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/glossary.md`
   - قوالب قياسية لحل المسائل: `https://raw.githubusercontent.com/revolover00/Bakloriya-AI-SKILLS/main/skills/baccalaureate/grade-2/term-1/physics/patterns.md`
